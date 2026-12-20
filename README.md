@@ -131,7 +131,8 @@ With the input files named in `inputs/sources.json`, the output matches the publ
 - **Geothermal.** Only New Zealand and the United States have a current national rate. Iceland, Italy and Türkiye use 2013–2014 survey averages; other countries use a global average that single plants exceed or undercut widely.
 - **Plant rates by technology come from US plants.** Each country's coal efficiency and gas technology mix are taken into account; finer differences are not.
 - **Early years are less certain.** Against the EEA's 2010 figures the median gap is 21.0%, and countries with many heat-and-power plants run a median 23% above them.
-- **Bulgaria** sits 36% above the EEA's 2023 figure with nothing flagged; the cause is being investigated. Use the EEA's figure for Bulgaria meanwhile.
+- **Bulgaria** sits 36% above the EEA's 2023 figure with nothing flagged. Part of it is our coal rate (1,195 g/kWh against 1,100–1,130 g per gross kWh reported by Maritsa East 2 for 2022–2024, [doi:10.3390/engproc2026122018](https://doi.org/10.3390/engproc2026122018)); the rest is most likely heat-and-power allocation and the EEA's main-activity boundary. Use the EEA's figure for Bulgaria.
+- **Malaysia** likely leans low: the coal tracker's modelled efficiency gives 899 g/kWh for coal, while the Energy Commission's Peninsular factor (0.74) implies about 1,040 g. Use the Commission's factor for your grid.
 - **Upstream ratios** are UK supply-chain ratios applied worldwide.
 
 ## Sources and licences
