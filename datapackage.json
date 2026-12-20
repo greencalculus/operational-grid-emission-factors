@@ -1,0 +1,343 @@
+{
+  "name": "operational-grid-emission-factors",
+  "title": "Operational Grid Emission Factors by Country, 2000-2025",
+  "version": "1.2.0",
+  "id": "https://doi.org/10.5281/zenodo.25444050",
+  "homepage": "https://greencalculus.com/methodology/operational-grid-emission-factors/",
+  "description": "Grid electricity emission factors for 209 countries and territories, 2000-2025, kg CO2e per kWh generated, one method and one boundary (location-based Scope 2), with uncertainty, upstream (Scope 3 category 3) and loss rates. Checked against government factors and EEA figures.",
+  "keywords": [
+    "grid emission factors",
+    "electricity emission factors",
+    "Scope 2",
+    "location-based",
+    "carbon intensity of electricity",
+    "Ember",
+    "eGRID",
+    "Global Energy Monitor"
+  ],
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "path": "https://creativecommons.org/licenses/by/4.0/",
+      "title": "Creative Commons Attribution 4.0"
+    }
+  ],
+  "contributors": [
+    {
+      "title": "Jeremiah Say",
+      "role": "author",
+      "organization": "GreenCalculus",
+      "path": "https://orcid.org/0009-0009-2025-7691"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Ember, Yearly Electricity Data",
+      "path": "https://ember-energy.org/data/yearly-electricity-data/"
+    },
+    {
+      "title": "US EPA eGRID2023",
+      "path": "https://www.epa.gov/egrid"
+    },
+    {
+      "title": "Global Energy Monitor, Global Coal Plant Tracker",
+      "path": "https://globalenergymonitor.org/projects/global-coal-plant-tracker/"
+    },
+    {
+      "title": "Global Energy Monitor, Global Oil and Gas Plant Tracker",
+      "path": "https://globalenergymonitor.org/projects/global-oil-gas-plant-tracker/"
+    },
+    {
+      "title": "ESMAP (2016), Greenhouse Gases from Geothermal Power Production",
+      "path": "https://doi.org/10.1596/24691"
+    },
+    {
+      "title": "UK DESNZ GHG Conversion Factors 2026",
+      "path": "https://www.gov.uk/government/collections/government-conversion-factors-for-company-reporting"
+    },
+    {
+      "title": "World Bank, EG.ELC.LOSS.ZS",
+      "path": "https://data.worldbank.org/indicator/EG.ELC.LOSS.ZS"
+    },
+    {
+      "title": "New Zealand Greenhouse Gas Inventory 1990-2024",
+      "path": "https://environment.govt.nz/publications/new-zealands-greenhouse-gas-inventory-19902024/"
+    },
+    {
+      "title": "Plamus et al. (2011), Oil Shale 28(1S)",
+      "path": "https://doi.org/10.3176/oil.2011.1S.04"
+    }
+  ],
+  "created": "2026-12-20",
+  "resources": [
+    {
+      "name": "grid-operational-estimates-1.2.0",
+      "path": "data/grid-operational-estimates-1.2.0.csv",
+      "title": "Operational grid emission factors by country and year",
+      "description": "One row per country and year, 2000-2025",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "bytes": 1877023,
+      "hash": "sha256:7b1ef15719a87e27f7aae784c170dbd768219914c5a748a3bfc73686979c4f1d",
+      "schema": {
+        "fields": [
+          {
+            "name": "iso3",
+            "type": "string",
+            "description": "ISO 3166-1 alpha-3 code"
+          },
+          {
+            "name": "country",
+            "type": "string",
+            "description": "Ember's country or territory name"
+          },
+          {
+            "name": "year",
+            "type": "integer",
+            "description": "Data year"
+          },
+          {
+            "name": "operational_kg_co2e_per_kwh",
+            "type": "number",
+            "description": "What power plants emit while they run, per kWh generated: fuel combustion (CO2, CH4, N2O) plus geothermal reservoir gas, kg CO2e/kWh, IPCC AR5 GWP100. Location-based Scope 2 boundary"
+          },
+          {
+            "name": "operational_kg_co2_per_kwh",
+            "type": "number",
+            "description": "The operational factor, CO2 only, kg CO2/kWh"
+          },
+          {
+            "name": "uncertainty_pct",
+            "type": "integer",
+            "description": "± range in percent (12, 15, 20 or 30), set from the government and EEA checks"
+          },
+          {
+            "name": "upstream_kg_co2e_per_kwh",
+            "type": "number",
+            "description": "Well-to-tank emissions of the fuels burned, kg CO2e per kWh generated (Scope 3 category 3; never add to Scope 2)"
+          },
+          {
+            "name": "lifecycle_ember_kg_co2e_per_kwh",
+            "type": "number",
+            "description": "Ember's life-cycle intensity, kg CO2e/kWh, for reference"
+          },
+          {
+            "name": "td_loss_rate_pct_latest_wb",
+            "type": "number",
+            "description": "World Bank transmission and distribution losses, % of output, latest year available"
+          },
+          {
+            "name": "fossil_share_pct",
+            "type": "number",
+            "description": "Fossil share of generation, %"
+          },
+          {
+            "name": "coal_share_pct",
+            "type": "number",
+            "description": "Coal share of generation, %"
+          },
+          {
+            "name": "gas_share_pct",
+            "type": "number",
+            "description": "Gas share of generation, %"
+          },
+          {
+            "name": "oil_share_pct",
+            "type": "number",
+            "description": "Oil and other fossil fuels share of generation, %"
+          },
+          {
+            "name": "bio_share_pct",
+            "type": "number",
+            "description": "Bioenergy share of generation, %"
+          },
+          {
+            "name": "geothermal_share_pct",
+            "type": "number",
+            "description": "Geothermal share of generation, %"
+          },
+          {
+            "name": "geothermal_rate_g",
+            "type": "number",
+            "description": "Geothermal reservoir-gas rate used, g CO2e/kWh"
+          },
+          {
+            "name": "geothermal_rate_basis",
+            "type": "string",
+            "description": "ISO3 code = national figure; default = ESMAP global average"
+          },
+          {
+            "name": "coal_rate_g",
+            "type": "number",
+            "description": "Coal fleet emission rate used, g CO2e/kWh"
+          },
+          {
+            "name": "gas_rate_g",
+            "type": "number",
+            "description": "Gas fleet emission rate used, g CO2e/kWh"
+          },
+          {
+            "name": "oil_rate_g",
+            "type": "number",
+            "description": "Oil (or oil shale) fleet emission rate used, g CO2e/kWh"
+          },
+          {
+            "name": "rate_basis",
+            "type": "string",
+            "description": "Source of each fuel rate: gem = country plants (Global Energy Monitor), us_default = US fleet rate, oil_shale = measured oil shale rate"
+          },
+          {
+            "name": "chp_capacity_share_pct",
+            "type": "number",
+            "description": "Combined heat-and-power share of fossil capacity, %"
+          },
+          {
+            "name": "flags",
+            "type": "string",
+            "description": "Semicolon-separated: chp_not_allocated, geothermal_default_rate, geothermal_dated_rate, us_fleet_default_used, other_renewables_not_modelled"
+          },
+          {
+            "name": "official_kg_per_kwh",
+            "type": "number",
+            "description": "Government grid factor for this country and year, kg/kWh, where one exists"
+          },
+          {
+            "name": "official_gas",
+            "type": "string",
+            "description": "Gas basis of the government factor (CO2 or CO2e)"
+          },
+          {
+            "name": "official_source",
+            "type": "string",
+            "description": "Source id of the government factor"
+          },
+          {
+            "name": "boundary",
+            "type": "string",
+            "description": "Boundary of the row, in words"
+          },
+          {
+            "name": "method",
+            "type": "string",
+            "description": "Method version"
+          },
+          {
+            "name": "licence",
+            "type": "string",
+            "description": "Licence of the row"
+          }
+        ]
+      }
+    },
+    {
+      "name": "validation-1.2.0",
+      "path": "data/validation-1.2.0.csv",
+      "title": "Validation against government grid factors",
+      "description": "Each national government factor beside the estimate on the same basis",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "bytes": 2349,
+      "hash": "sha256:5147fd7781b0b8155fac3f13e0cb2e8f0515421187f0394cbd472a73c05a5fe2",
+      "schema": {
+        "fields": [
+          {
+            "name": "iso3",
+            "type": "string",
+            "description": "ISO 3166-1 alpha-3 code"
+          },
+          {
+            "name": "year",
+            "type": "integer",
+            "description": "Data year"
+          },
+          {
+            "name": "official",
+            "type": "number"
+          },
+          {
+            "name": "gas",
+            "type": "string"
+          },
+          {
+            "name": "official_source",
+            "type": "string",
+            "description": "Source id of the government factor"
+          },
+          {
+            "name": "comparison",
+            "type": "string"
+          },
+          {
+            "name": "note",
+            "type": "string"
+          },
+          {
+            "name": "official_same_basis",
+            "type": "number"
+          },
+          {
+            "name": "estimate",
+            "type": "number"
+          },
+          {
+            "name": "gap_pct",
+            "type": "number"
+          }
+        ]
+      }
+    },
+    {
+      "name": "validation-eea-1.2.0",
+      "path": "data/validation-eea-1.2.0.csv",
+      "title": "Second check against the European Environment Agency",
+      "description": "EEA 2023 and 2010 country intensities beside the estimate (different boundary, reported not scored)",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "bytes": 2523,
+      "hash": "sha256:3bb3bad3ac05d9208fcb069d22603100d1b6f31ec10467f9f8766ee12605cd63",
+      "schema": {
+        "fields": [
+          {
+            "name": "iso3",
+            "type": "string",
+            "description": "ISO 3166-1 alpha-3 code"
+          },
+          {
+            "name": "year",
+            "type": "integer",
+            "description": "Data year"
+          },
+          {
+            "name": "eea_g_co2e_per_kwh",
+            "type": "number"
+          },
+          {
+            "name": "estimate_g",
+            "type": "number"
+          },
+          {
+            "name": "gap_pct",
+            "type": "number"
+          },
+          {
+            "name": "flags",
+            "type": "string",
+            "description": "Semicolon-separated: chp_not_allocated, geothermal_default_rate, geothermal_dated_rate, us_fleet_default_used, other_renewables_not_modelled"
+          },
+          {
+            "name": "uncertainty_pct",
+            "type": "integer",
+            "description": "± range in percent (12, 15, 20 or 30), set from the government and EEA checks"
+          },
+          {
+            "name": "within_range",
+            "type": "string"
+          }
+        ]
+      }
+    }
+  ]
+}

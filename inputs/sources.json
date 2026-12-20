@@ -1,0 +1,57 @@
+{
+ "_about": "Inputs for scripts/build_dataset.py. Save the four downloads in raw/ under file_in_raw (or set GRIDOP_RAW); with these exact files (sha256) the build reproduces data/*.csv byte for byte.",
+ "ember": {
+  "url": "https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_yearly_global.csv",
+  "last_modified": "2026-12-01T19:21:39Z",
+  "file_in_raw": "ember_release_generation_yearly_global_2026-12-01.csv",
+  "sha256": "130295933e12e7918c64a998b71aef07e7c139d470b1c0f520a937a1767b3f81",
+  "bytes": 16149413
+ },
+ "gcpt": {
+  "page": "https://globalenergymonitor.org/projects/global-coal-plant-tracker/",
+  "release": "July 2026",
+  "file_in_raw": "Global-Coal-Plant-Tracker-July-2026.xlsx",
+  "sha256": "621b86568996b8c50724fa3d61acbbd833b796144be7d0e6ce8e411c8dd16a30",
+  "bytes": 3478379
+ },
+ "gogpt": {
+  "page": "https://globalenergymonitor.org/projects/global-oil-gas-plant-tracker/",
+  "release": "August 2026",
+  "file_in_raw": "GOGPT-August-2026.xlsx",
+  "sha256": "920dcf34c6bfc60fa95ba84a8a82e6fd9eb484ee920e3828a9cdb47b2f70b316",
+  "bytes": 3290318
+ },
+ "egrid": {
+  "page": "https://www.epa.gov/egrid/download-data",
+  "release": "eGRID2023 rev2",
+  "file_in_raw": "egrid2023_data_metric_rev2.xlsx",
+  "sha256": "3dfbbcf2f949d58d5b2dbee3aab8150bd04a0c8ebb730ba1cd37a013bd4450ab",
+  "bytes": 24803997
+ },
+ "defra": {
+  "page": "https://www.gov.uk/government/collections/government-conversion-factors-for-company-reporting",
+  "release": "2026"
+ },
+ "nz_inventory": {
+  "page": "https://environment.govt.nz/publications/new-zealands-greenhouse-gas-inventory-19902024/",
+  "release": "1990-2024 (April 2026)"
+ },
+ "esmap_geothermal": {
+  "page": "https://openknowledge.worldbank.org/entities/publication/99ca96a7-6ce4-5cf7-b720-aa1597e2859c",
+  "release": "Technical Report 009/16 (2016)"
+ },
+ "eea_intensity": {
+  "title": "EEA, Greenhouse gas emission intensity of electricity generation, country level (EN 14 / CLIM 054)",
+  "url": "https://www.eea.europa.eu/en/analysis/indicators/greenhouse-gas-emission-intensity-of-1/greenhouse-gas-emission-intensity-of-electricity-generation-country-level",
+  "read": "2026-12-20",
+  "licence": "CC BY 4.0",
+  "use": "second check only (validation-eea), not an input to any factor",
+  "file": "eea_intensity.json"
+ },
+ "oil_shale": {
+  "title": "Plamus, Soosaar, Ots, Neshumayev (2011), Firing Estonian oil shale of higher quality in CFB boilers, Oil Shale 28(1S):113-126",
+  "doi": "10.3176/oil.2011.1S.04",
+  "value": "1.01 t CO2/MWh(e), conventional oil shale, carbonate CO2 included",
+  "use": "one published value, cited as a fact"
+ }
+}

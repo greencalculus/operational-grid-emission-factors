@@ -1,0 +1,96 @@
+cff-version: 1.2.0
+message: "If you use this dataset, please cite it as below. Generation data come from Ember; plant data from US EPA eGRID and Global Energy Monitor."
+type: dataset
+title: "Operational Grid Emission Factors by Country, 2000-2025"
+abstract: >
+  Grid electricity emission factors for 209 countries and territories, every year from 2000 to 2025, in kg CO2e
+  per kWh generated, calculated with one method and one boundary everywhere: what power plants emit while they run
+  (fuel combustion plus geothermal reservoir gas), the location-based Scope 2 boundary of the GHG Protocol. Built
+  from Ember generation by fuel, US EPA eGRID measured plant rates and Global Energy Monitor plant trackers, with an
+  uncertainty range, a separate upstream (Scope 3 category 3) figure and the grid loss rate on every row. Checked
+  against 13 like-for-like government grid factors (median gap 4.0%, 80% within 9.0%) and against the European
+  Environment Agency's figures for every EU country. Every input is openly licensed and the scripts rebuild the
+  published files byte for byte.
+authors:
+  - family-names: Say
+    given-names: Jeremiah
+    affiliation: "GreenCalculus"
+    orcid: "https://orcid.org/0009-0009-2025-7691"
+doi: "10.5281/zenodo.25444050"
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.25444050"
+    description: "Concept DOI (always the latest version)"
+  - type: doi
+    value: "10.5281/zenodo.25444051"
+    description: "Version 1.2.0 (Ember 1 Dec 2026, GEM July/August 2026)"
+  - type: url
+    value: "https://greencalculus.com/methodology/operational-grid-emission-factors/"
+    description: "Method page with country lookup and both accuracy tables"
+version: "1.2.0"
+date-released: "2026-12-20"
+url: "https://greencalculus.com/methodology/operational-grid-emission-factors/"
+repository-code: "https://github.com/greencalculus/operational-grid-emission-factors"
+license: CC-BY-4.0
+keywords:
+  - grid emission factors
+  - grid emission factors by country
+  - electricity emission factors
+  - operational emission factor
+  - Scope 2
+  - location-based Scope 2
+  - GHG Protocol
+  - carbon intensity of electricity
+  - Scope 3 category 3
+  - Ember
+  - eGRID
+  - Global Energy Monitor
+  - geothermal emissions
+  - open data
+references:
+  - type: dataset
+    title: "Yearly Electricity Data"
+    authors:
+      - name: "Ember"
+    url: "https://ember-energy.org/data/yearly-electricity-data/"
+  - type: dataset
+    title: "Emissions & Generation Resource Integrated Database (eGRID2023)"
+    authors:
+      - name: "U.S. Environmental Protection Agency"
+    url: "https://www.epa.gov/egrid"
+  - type: dataset
+    title: "Global Coal Plant Tracker, July 2026"
+    authors:
+      - name: "Global Energy Monitor"
+    url: "https://globalenergymonitor.org/projects/global-coal-plant-tracker/"
+  - type: dataset
+    title: "Global Oil and Gas Plant Tracker, August 2026"
+    authors:
+      - name: "Global Energy Monitor"
+    url: "https://globalenergymonitor.org/projects/global-oil-gas-plant-tracker/"
+  - type: report
+    title: "Greenhouse Gases from Geothermal Power Production"
+    authors:
+      - family-names: Fridriksson
+        given-names: Thráinn
+      - family-names: Mateos
+        given-names: Almudena
+      - family-names: Audinet
+        given-names: Pierre
+      - family-names: Orucu
+        given-names: Yasemin
+    doi: "10.1596/24691"
+    year: 2016
+  - type: article
+    title: "Firing Estonian oil shale of higher quality in CFB boilers: environmental and economic impact"
+    authors:
+      - family-names: Plamus
+        given-names: K.
+      - family-names: Soosaar
+        given-names: S.
+      - family-names: Ots
+        given-names: A.
+      - family-names: Neshumayev
+        given-names: D.
+    doi: "10.3176/oil.2011.1S.04"
+    year: 2011

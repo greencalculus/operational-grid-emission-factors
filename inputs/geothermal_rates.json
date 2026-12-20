@@ -1,0 +1,10 @@
+{
+  "_about": "Direct CO2e from geothermal power plants (non-condensable gas released from the reservoir fluid), grams per kWh of geothermal generation. Applied to Ember's 'Other renewables' generation in the countries listed, where that category is geothermal. Read 20 Dec 2026.",
+  "_default": {"g": 122, "gas": "CO2", "source": "ESMAP Technical Report 009/16 (World Bank, 2016, CC BY 3.0 IGO), global weighted average from Bertani and Thain (2002), 85 plants in 11 countries", "year": 2001},
+  "NZL": {"g": 53.5, "gas": "CO2e", "source": "New Zealand Greenhouse Gas Inventory 1990-2024 (Ministry for the Environment, 2026, CC BY 4.0), category 1.B.2.d geothermal 478 kt CO2e in 2024, divided by Ember geothermal generation 8.93 TWh", "year": 2024},
+  "USA": {"g": 27.5, "gas": "CO2", "source": "EPA eGRID2023 rev2 (public domain), 63 geothermal plants: 452,838 t CO2 over 16,458 GWh", "year": 2023},
+  "ISL": {"g": 36, "gas": "CO2e", "source": "ESMAP Technical Report 009/16 (CC BY 3.0 IGO): Icelandic weighted average 34 g CO2/kWh in 2013, plus about 5% for methane as the report estimates", "year": 2013},
+  "ITA": {"g": 330, "gas": "CO2", "source": "ESMAP Technical Report 009/16 (CC BY 3.0 IGO): Tuscany plants, weighted average 330 g CO2/kWh in 2013 (ARPAT data)", "year": 2013},
+  "TUR": {"g": 1050, "gas": "CO2", "source": "ESMAP Technical Report 009/16 (CC BY 3.0 IGO): nine Turkish plants, capacity-weighted average 1,050 g CO2/kWh (Aksoy 2014)", "year": 2014},
+  "_default_countries": ["IDN", "PHL", "MEX", "KEN", "JPN", "CRI", "SLV", "NIC", "PNG", "GLP", "GTM", "HND", "ETH", "CHL"]
+}

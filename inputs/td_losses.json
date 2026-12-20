@@ -1,0 +1,1055 @@
+{
+ "_about": "World Bank, electric power transmission and distribution losses (% of output), indicator EG.ELC.LOSS.ZS, CC BY 4.0; latest year per country, exported from the GreenCalculus API on 20 Dec 2026.",
+ "factors": [
+  {
+   "key": "transmission_distribution.ago.loss_rate",
+   "factor": {
+    "value": 11.264,
+    "reference_year": null
+   }
+  },
+  {
+   "key": "transmission_distribution.alb.loss_rate",
+   "factor": {
+    "value": 15.6938,
+    "reference_year": null
+   }
+  },
+  {
+   "key": "transmission_distribution.are.loss_rate",
+   "factor": {
+    "value": 4.8166,
+    "reference_year": null
+   }
+  },
+  {
+   "key": "transmission_distribution.arg.loss_rate",
+   "factor": {
+    "value": 19.0396,
+    "reference_year": null
+   }
+  },
+  {
+   "key": "transmission_distribution.arm.loss_rate",
+   "factor": {
+    "value": 6.9191,
+    "reference_year": null
+   }
+  },
+  {
+   "key": "transmission_distribution.aus.loss_rate",
+   "factor": {
+    "value": 4.5904,
+    "reference_year": null
+   }
+  },
+  {
+   "key": "transmission_distribution.aut.loss_rate",
+   "factor": {
+    "value": 4.3244,
+    "reference_year": null
+   }
+  },
+  {
+   "key": "transmission_distribution.aze.loss_rate",
+   "factor": {
+    "value": 7.8587,
+    "reference_year": null
+   }
+  },
+  {
+   "key": "transmission_distribution.bel.loss_rate",
+   "factor": {
+    "value": 3.9255,
+    "reference_year": null
+   }
+  },
+  {
+   "key": "transmission_distribution.ben.loss_rate",
+   "factor": {
+    "value": 45.4742,
+    "reference_year": null
+   }
+  },
+  {
+   "key": "transmission_distribution.bfa.loss_rate",
+   "factor": {
+    "value": 13.2173,
+    "reference_year": null
+   }
+  },
+  {
+   "key": "transmission_distribution.bgd.loss_rate",
+   "factor": {
+    "value": 7.8473,
+    "reference_year": null
+   }
+  },
+  {
+   "key": "transmission_distribution.bgr.loss_rate",
+   "factor": {
+    "value": 5.786,
+    "reference_year": null
+   }
+  },
+  {
+   "key": "transmission_distribution.bhr.loss_rate",
+   "factor": {
+    "value": 3.1738,
+    "reference_year": null
+   }
+  },
+  {
+   "key": "transmission_distribution.bih.loss_rate",
+   "factor": {
+    "value": 7.3251,
+    "reference_year": null
+   }
+  },
+  {
+   "key": "transmission_distribution.blr.loss_rate",
+   "factor": {
+    "value": 6.8808,
+    "reference_year": null
+   }
+  },
+  {
+   "key": "transmission_distribution.bol.loss_rate",
+   "factor": {
+    "value": 8.8087,
+    "reference_year": null
+   }
+  },
+  {
+   "key": "transmission_distribution.bra.loss_rate",
+   "factor": {
+    "value": 15.756,
+    "reference_year": null
+   }
+  },
+  {
+   "key": "transmission_distribution.brn.loss_rate",
+   "factor": {
+    "value": 9.676,
+    "reference_year": null
+   }
+  },
+  {
+   "key": "transmission_distribution.bwa.loss_rate",
+   "factor": {
+    "value": 22.9951,
+    "reference_year": null
+   }
+  },
+  {
+   "key": "transmission_distribution.can.loss_rate",
+   "factor": {
+    "value": 4.2453,
+    "reference_year": null
+   }
+  },
+  {
+   "key": "transmission_distribution.che.loss_rate",
+   "factor": {
+    "value": 5.7678,
+    "reference_year": null
+   }
+  },
+  {
+   "key": "transmission_distribution.chl.loss_rate",
+   "factor": {
+    "value": 5.1085,
+    "reference_year": null
+   }
+  },
+  {
+   "key": "transmission_distribution.chn.loss_rate",
+   "factor": {
+    "value": 3.8478,
+    "reference_year": null
+   }
+  },
+  {
+   "key": "transmission_distribution.civ.loss_rate",
+   "factor": {
+    "value": 14.5761,
+    "reference_year": null
+   }
+  },
+  {
+   "key": "transmission_distribution.cmr.loss_rate",
+   "factor": {
+    "value": 21.9667,
+    "reference_year": null
+   }
+  },
+  {
+   "key": "transmission_distribution.cod.loss_rate",
+   "factor": {
+    "value": 8.9923,
+    "reference_year": null
+   }
+  },
+  {
+   "key": "transmission_distribution.cog.loss_rate",
+   "factor": {
+    "value": 43.8473,
+    "reference_year": null
+   }
+  },
+  {
+   "key": "transmission_distribution.col.loss_rate",
+   "factor": {
+    "value": 7.7884,
+    "reference_year": null
+   }
+  },
+  {
+   "key": "transmission_distribution.cri.loss_rate",
+   "factor": {
+    "value": 8.7511,
+    "reference_year": null
+   }
+  },
+  {
+   "key": "transmission_distribution.cub.loss_rate",
+   "factor": {
+    "value": 17.804,
+    "reference_year": null
+   }
+  },
+  {
+   "key": "transmission_distribution.cuw.loss_rate",
+   "factor": {
+    "value": 10.9297,
+    "reference_year": null
+   }
+  },
+  {
+   "key": "transmission_distribution.cyp.loss_rate",
+   "factor": {
+    "value": 3.72,
+    "reference_year": null
+   }
+  },
+  {
+   "key": "transmission_distribution.cze.loss_rate",
+   "factor": {
+    "value": 4.3087,
+    "reference_year": null
+   }
+  },
+  {
+   "key": "transmission_distribution.deu.loss_rate",
+   "factor": {
+    "value": 4.7725,
+    "reference_year": null
+   }
+  },
+  {
+   "key": "transmission_distribution.dnk.loss_rate",
+   "factor": {
+    "value": 6.3743,
+    "reference_year": null
+   }
+  },
+  {
+   "key": "transmission_distribution.dom.loss_rate",
+   "factor": {
+    "value": 12.9191,
+    "reference_year": null
+   }
+  },
+  {
+   "key": "transmission_distribution.dza.loss_rate",
+   "factor": {
+    "value": 10.5627,
+    "reference_year": null
+   }
+  },
+  {
+   "key": "transmission_distribution.ecu.loss_rate",
+   "factor": {
+    "value": 14.7642,
+    "reference_year": null
+   }
+  },
+  {
+   "key": "transmission_distribution.egy.loss_rate",
+   "factor": {
+    "value": 20.0295,
+    "reference_year": null
+   }
+  },
+  {
+   "key": "transmission_distribution.eri.loss_rate",
+   "factor": {
+    "value": 11.839,
+    "reference_year": null
+   }
+  },
+  {
+   "key": "transmission_distribution.esp.loss_rate",
+   "factor": {
+    "value": 8.9828,
+    "reference_year": null
+   }
+  },
+  {
+   "key": "transmission_distribution.est.loss_rate",
+   "factor": {
+    "value": 15.0026,
+    "reference_year": null
+   }
+  },
+  {
+   "key": "transmission_distribution.eth.loss_rate",
+   "factor": {
+    "value": 21.0317,
+    "reference_year": null
+   }
+  },
+  {
+   "key": "transmission_distribution.fin.loss_rate",
+   "factor": {
+    "value": 4.0188,
+    "reference_year": null
+   }
+  },
+  {
+   "key": "transmission_distribution.fra.loss_rate",
+   "factor": {
+    "value": 6.961,
+    "reference_year": null
+   }
+  },
+  {
+   "key": "transmission_distribution.gab.loss_rate",
+   "factor": {
+    "value": 18.8996,
+    "reference_year": null
+   }
+  },
+  {
+   "key": "transmission_distribution.gbr.loss_rate",
+   "factor": {
+    "value": 9.1289,
+    "reference_year": null
+   }
+  },
+  {
+   "key": "transmission_distribution.geo.loss_rate",
+   "factor": {
+    "value": 7.7388,
+    "reference_year": null
+   }
+  },
+  {
+   "key": "transmission_distribution.gha.loss_rate",
+   "factor": {
+    "value": 11.7563,
+    "reference_year": null
+   }
+  },
+  {
+   "key": "transmission_distribution.gib.loss_rate",
+   "factor": {
+    "value": 16.5415,
+    "reference_year": null
+   }
+  },
+  {
+   "key": "transmission_distribution.gnq.loss_rate",
+   "factor": {
+    "value": 10.632,
+    "reference_year": null
+   }
+  },
+  {
+   "key": "transmission_distribution.grc.loss_rate",
+   "factor": {
+    "value": 10.7511,
+    "reference_year": null
+   }
+  },
+  {
+   "key": "transmission_distribution.gtm.loss_rate",
+   "factor": {
+    "value": 11.8875,
+    "reference_year": null
+   }
+  },
+  {
+   "key": "transmission_distribution.hkg.loss_rate",
+   "factor": {
+    "value": 4.5239,
+    "reference_year": null
+   }
+  },
+  {
+   "key": "transmission_distribution.hnd.loss_rate",
+   "factor": {
+    "value": 32.0354,
+    "reference_year": null
+   }
+  },
+  {
+   "key": "transmission_distribution.hrv.loss_rate",
+   "factor": {
+    "value": 11.7994,
+    "reference_year": null
+   }
+  },
+  {
+   "key": "transmission_distribution.hti.loss_rate",
+   "factor": {
+    "value": 15.0631,
+    "reference_year": null
+   }
+  },
+  {
+   "key": "transmission_distribution.hun.loss_rate",
+   "factor": {
+    "value": 7.8545,
+    "reference_year": null
+   }
+  },
+  {
+   "key": "transmission_distribution.idn.loss_rate",
+   "factor": {
+    "value": 7.1724,
+    "reference_year": null
+   }
+  },
+  {
+   "key": "transmission_distribution.ind.loss_rate",
+   "factor": {
+    "value": 15.9757,
+    "reference_year": null
+   }
+  },
+  {
+   "key": "transmission_distribution.irl.loss_rate",
+   "factor": {
+    "value": 7.569,
+    "reference_year": null
+   }
+  },
+  {
+   "key": "transmission_distribution.irn.loss_rate",
+   "factor": {
+    "value": 9.9686,
+    "reference_year": null
+   }
+  },
+  {
+   "key": "transmission_distribution.irq.loss_rate",
+   "factor": {
+    "value": 61.7317,
+    "reference_year": null
+   }
+  },
+  {
+   "key": "transmission_distribution.isl.loss_rate",
+   "factor": {
+    "value": 2.8478,
+    "reference_year": null
+   }
+  },
+  {
+   "key": "transmission_distribution.isr.loss_rate",
+   "factor": {
+    "value": 4.3135,
+    "reference_year": null
+   }
+  },
+  {
+   "key": "transmission_distribution.ita.loss_rate",
+   "factor": {
+    "value": 6.6979,
+    "reference_year": null
+   }
+  },
+  {
+   "key": "transmission_distribution.jam.loss_rate",
+   "factor": {
+    "value": 27.0348,
+    "reference_year": null
+   }
+  },
+  {
+   "key": "transmission_distribution.jor.loss_rate",
+   "factor": {
+    "value": 10.9571,
+    "reference_year": null
+   }
+  },
+  {
+   "key": "transmission_distribution.jpn.loss_rate",
+   "factor": {
+    "value": 4.6421,
+    "reference_year": null
+   }
+  },
+  {
+   "key": "transmission_distribution.kaz.loss_rate",
+   "factor": {
+    "value": 8.2694,
+    "reference_year": null
+   }
+  },
+  {
+   "key": "transmission_distribution.ken.loss_rate",
+   "factor": {
+    "value": 23.9039,
+    "reference_year": null
+   }
+  },
+  {
+   "key": "transmission_distribution.kgz.loss_rate",
+   "factor": {
+    "value": 17.6041,
+    "reference_year": null
+   }
+  },
+  {
+   "key": "transmission_distribution.khm.loss_rate",
+   "factor": {
+    "value": 12.9925,
+    "reference_year": null
+   }
+  },
+  {
+   "key": "transmission_distribution.kor.loss_rate",
+   "factor": {
+    "value": 3.1935,
+    "reference_year": null
+   }
+  },
+  {
+   "key": "transmission_distribution.kwt.loss_rate",
+   "factor": {
+    "value": 8.9491,
+    "reference_year": null
+   }
+  },
+  {
+   "key": "transmission_distribution.lao.loss_rate",
+   "factor": {
+    "value": 4.9187,
+    "reference_year": null
+   }
+  },
+  {
+   "key": "transmission_distribution.lbn.loss_rate",
+   "factor": {
+    "value": 10.1162,
+    "reference_year": null
+   }
+  },
+  {
+   "key": "transmission_distribution.lby.loss_rate",
+   "factor": {
+    "value": 20.1694,
+    "reference_year": null
+   }
+  },
+  {
+   "key": "transmission_distribution.lka.loss_rate",
+   "factor": {
+    "value": 8.9726,
+    "reference_year": null
+   }
+  },
+  {
+   "key": "transmission_distribution.ltu.loss_rate",
+   "factor": {
+    "value": 15.4693,
+    "reference_year": null
+   }
+  },
+  {
+   "key": "transmission_distribution.lux.loss_rate",
+   "factor": {
+    "value": 5.6422,
+    "reference_year": null
+   }
+  },
+  {
+   "key": "transmission_distribution.lva.loss_rate",
+   "factor": {
+    "value": 6.4052,
+    "reference_year": null
+   }
+  },
+  {
+   "key": "transmission_distribution.mar.loss_rate",
+   "factor": {
+    "value": 17.201,
+    "reference_year": null
+   }
+  },
+  {
+   "key": "transmission_distribution.mda.loss_rate",
+   "factor": {
+    "value": 9.5244,
+    "reference_year": null
+   }
+  },
+  {
+   "key": "transmission_distribution.mdg.loss_rate",
+   "factor": {
+    "value": 5.2841,
+    "reference_year": null
+   }
+  },
+  {
+   "key": "transmission_distribution.mex.loss_rate",
+   "factor": {
+    "value": 11.3352,
+    "reference_year": null
+   }
+  },
+  {
+   "key": "transmission_distribution.mkd.loss_rate",
+   "factor": {
+    "value": 16.9872,
+    "reference_year": null
+   }
+  },
+  {
+   "key": "transmission_distribution.mlt.loss_rate",
+   "factor": {
+    "value": 7.5244,
+    "reference_year": null
+   }
+  },
+  {
+   "key": "transmission_distribution.mmr.loss_rate",
+   "factor": {
+    "value": 7.0437,
+    "reference_year": null
+   }
+  },
+  {
+   "key": "transmission_distribution.mne.loss_rate",
+   "factor": {
+    "value": 13.5427,
+    "reference_year": null
+   }
+  },
+  {
+   "key": "transmission_distribution.mng.loss_rate",
+   "factor": {
+    "value": 13.8943,
+    "reference_year": null
+   }
+  },
+  {
+   "key": "transmission_distribution.moz.loss_rate",
+   "factor": {
+    "value": 15.712,
+    "reference_year": null
+   }
+  },
+  {
+   "key": "transmission_distribution.mus.loss_rate",
+   "factor": {
+    "value": 5.6354,
+    "reference_year": null
+   }
+  },
+  {
+   "key": "transmission_distribution.mys.loss_rate",
+   "factor": {
+    "value": 6.8972,
+    "reference_year": null
+   }
+  },
+  {
+   "key": "transmission_distribution.nam.loss_rate",
+   "factor": {
+    "value": 26.2044,
+    "reference_year": null
+   }
+  },
+  {
+   "key": "transmission_distribution.ner.loss_rate",
+   "factor": {
+    "value": 50.3992,
+    "reference_year": null
+   }
+  },
+  {
+   "key": "transmission_distribution.nga.loss_rate",
+   "factor": {
+    "value": 14.0114,
+    "reference_year": null
+   }
+  },
+  {
+   "key": "transmission_distribution.nic.loss_rate",
+   "factor": {
+    "value": 23.832,
+    "reference_year": null
+   }
+  },
+  {
+   "key": "transmission_distribution.nld.loss_rate",
+   "factor": {
+    "value": 3.9431,
+    "reference_year": null
+   }
+  },
+  {
+   "key": "transmission_distribution.nor.loss_rate",
+   "factor": {
+    "value": 4.5495,
+    "reference_year": null
+   }
+  },
+  {
+   "key": "transmission_distribution.npl.loss_rate",
+   "factor": {
+    "value": 18.179,
+    "reference_year": null
+   }
+  },
+  {
+   "key": "transmission_distribution.nzl.loss_rate",
+   "factor": {
+    "value": 6.7576,
+    "reference_year": null
+   }
+  },
+  {
+   "key": "transmission_distribution.omn.loss_rate",
+   "factor": {
+    "value": 9.1538,
+    "reference_year": null
+   }
+  },
+  {
+   "key": "transmission_distribution.pak.loss_rate",
+   "factor": {
+    "value": 15.3322,
+    "reference_year": null
+   }
+  },
+  {
+   "key": "transmission_distribution.pan.loss_rate",
+   "factor": {
+    "value": 8.8444,
+    "reference_year": null
+   }
+  },
+  {
+   "key": "transmission_distribution.per.loss_rate",
+   "factor": {
+    "value": 11.5601,
+    "reference_year": null
+   }
+  },
+  {
+   "key": "transmission_distribution.phl.loss_rate",
+   "factor": {
+    "value": 9.593,
+    "reference_year": null
+   }
+  },
+  {
+   "key": "transmission_distribution.pol.loss_rate",
+   "factor": {
+    "value": 6.0569,
+    "reference_year": null
+   }
+  },
+  {
+   "key": "transmission_distribution.prk.loss_rate",
+   "factor": {
+    "value": 15.6357,
+    "reference_year": null
+   }
+  },
+  {
+   "key": "transmission_distribution.prt.loss_rate",
+   "factor": {
+    "value": 9.5901,
+    "reference_year": null
+   }
+  },
+  {
+   "key": "transmission_distribution.pry.loss_rate",
+   "factor": {
+    "value": 10.7498,
+    "reference_year": null
+   }
+  },
+  {
+   "key": "transmission_distribution.qat.loss_rate",
+   "factor": {
+    "value": 5.6602,
+    "reference_year": null
+   }
+  },
+  {
+   "key": "transmission_distribution.rou.loss_rate",
+   "factor": {
+    "value": 10.3944,
+    "reference_year": null
+   }
+  },
+  {
+   "key": "transmission_distribution.rus.loss_rate",
+   "factor": {
+    "value": 8.5976,
+    "reference_year": null
+   }
+  },
+  {
+   "key": "transmission_distribution.rwa.loss_rate",
+   "factor": {
+    "value": 18.7266,
+    "reference_year": null
+   }
+  },
+  {
+   "key": "transmission_distribution.sau.loss_rate",
+   "factor": {
+    "value": 8.8556,
+    "reference_year": null
+   }
+  },
+  {
+   "key": "transmission_distribution.sdn.loss_rate",
+   "factor": {
+    "value": 22.8621,
+    "reference_year": null
+   }
+  },
+  {
+   "key": "transmission_distribution.sen.loss_rate",
+   "factor": {
+    "value": 14.501,
+    "reference_year": null
+   }
+  },
+  {
+   "key": "transmission_distribution.sgp.loss_rate",
+   "factor": {
+    "value": 0.7112,
+    "reference_year": null
+   }
+  },
+  {
+   "key": "transmission_distribution.slv.loss_rate",
+   "factor": {
+    "value": 12.0899,
+    "reference_year": null
+   }
+  },
+  {
+   "key": "transmission_distribution.srb.loss_rate",
+   "factor": {
+    "value": 11.3762,
+    "reference_year": null
+   }
+  },
+  {
+   "key": "transmission_distribution.ssd.loss_rate",
+   "factor": {
+    "value": 3.987,
+    "reference_year": null
+   }
+  },
+  {
+   "key": "transmission_distribution.sur.loss_rate",
+   "factor": {
+    "value": 11.5879,
+    "reference_year": null
+   }
+  },
+  {
+   "key": "transmission_distribution.svk.loss_rate",
+   "factor": {
+    "value": 4.4669,
+    "reference_year": null
+   }
+  },
+  {
+   "key": "transmission_distribution.svn.loss_rate",
+   "factor": {
+    "value": 5.2589,
+    "reference_year": null
+   }
+  },
+  {
+   "key": "transmission_distribution.swe.loss_rate",
+   "factor": {
+    "value": 5.6235,
+    "reference_year": null
+   }
+  },
+  {
+   "key": "transmission_distribution.swz.loss_rate",
+   "factor": {
+    "value": 28.9982,
+    "reference_year": null
+   }
+  },
+  {
+   "key": "transmission_distribution.syr.loss_rate",
+   "factor": {
+    "value": 21.6561,
+    "reference_year": null
+   }
+  },
+  {
+   "key": "transmission_distribution.tcd.loss_rate",
+   "factor": {
+    "value": 25.8686,
+    "reference_year": null
+   }
+  },
+  {
+   "key": "transmission_distribution.tgo.loss_rate",
+   "factor": {
+    "value": 37.164,
+    "reference_year": null
+   }
+  },
+  {
+   "key": "transmission_distribution.tha.loss_rate",
+   "factor": {
+    "value": 7.3785,
+    "reference_year": null
+   }
+  },
+  {
+   "key": "transmission_distribution.tjk.loss_rate",
+   "factor": {
+    "value": 15.8959,
+    "reference_year": null
+   }
+  },
+  {
+   "key": "transmission_distribution.tkm.loss_rate",
+   "factor": {
+    "value": 11.3093,
+    "reference_year": null
+   }
+  },
+  {
+   "key": "transmission_distribution.tto.loss_rate",
+   "factor": {
+    "value": 4.6338,
+    "reference_year": null
+   }
+  },
+  {
+   "key": "transmission_distribution.tun.loss_rate",
+   "factor": {
+    "value": 19.0235,
+    "reference_year": null
+   }
+  },
+  {
+   "key": "transmission_distribution.tur.loss_rate",
+   "factor": {
+    "value": 8.9793,
+    "reference_year": null
+   }
+  },
+  {
+   "key": "transmission_distribution.tza.loss_rate",
+   "factor": {
+    "value": 14.7932,
+    "reference_year": null
+   }
+  },
+  {
+   "key": "transmission_distribution.uga.loss_rate",
+   "factor": {
+    "value": 18.9741,
+    "reference_year": null
+   }
+  },
+  {
+   "key": "transmission_distribution.gbr.loss_rate",
+   "factor": {
+    "value": 9.1289,
+    "reference_year": null
+   }
+  },
+  {
+   "key": "transmission_distribution.ukr.loss_rate",
+   "factor": {
+    "value": 10.2296,
+    "reference_year": null
+   }
+  },
+  {
+   "key": "transmission_distribution.ury.loss_rate",
+   "factor": {
+    "value": 8.5481,
+    "reference_year": null
+   }
+  },
+  {
+   "key": "transmission_distribution.usa.loss_rate",
+   "factor": {
+    "value": 5.1163,
+    "reference_year": null
+   }
+  },
+  {
+   "key": "transmission_distribution.uzb.loss_rate",
+   "factor": {
+    "value": 7.0459,
+    "reference_year": null
+   }
+  },
+  {
+   "key": "transmission_distribution.ven.loss_rate",
+   "factor": {
+    "value": 21.7946,
+    "reference_year": null
+   }
+  },
+  {
+   "key": "transmission_distribution.vnm.loss_rate",
+   "factor": {
+    "value": 6.4683,
+    "reference_year": null
+   }
+  },
+  {
+   "key": "transmission_distribution.yem.loss_rate",
+   "factor": {
+    "value": 31.0432,
+    "reference_year": null
+   }
+  },
+  {
+   "key": "transmission_distribution.zaf.loss_rate",
+   "factor": {
+    "value": 9.9929,
+    "reference_year": null
+   }
+  },
+  {
+   "key": "transmission_distribution.zmb.loss_rate",
+   "factor": {
+    "value": 10.0435,
+    "reference_year": null
+   }
+  },
+  {
+   "key": "transmission_distribution.zwe.loss_rate",
+   "factor": {
+    "value": 21.2869,
+    "reference_year": null
+   }
+  }
+ ]
+}
