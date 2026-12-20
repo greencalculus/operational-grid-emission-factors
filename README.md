@@ -115,6 +115,10 @@ Spain's government factor (0.107) is within 1.1% of our measured figure. Nine fa
 - **Scope 3 category 3**: use `upstream_kg_co2e_per_kwh` and the loss rate. Keep both out of the Scope 2 line.
 - **Market-based Scope 2**: use supplier factors, certificates or a residual mix, not a grid average.
 
+## Worked example notebook
+
+[`notebooks/grid-emission-factors-scope-2-guide.ipynb`](notebooks/grid-emission-factors-scope-2-guide.ipynb) works through a one-line country lookup, a Scope 2 calculation for a company with sites in five countries (with low and high bounds and Scope 3 category 3 kept apart), a world map, trends since 2000, what drives each figure, both accuracy checks and the life-cycle comparison. [Run it on Kaggle](https://www.kaggle.com/code/greencalculus/grid-emission-factors-by-country-scope-2-guide) with nothing to install, or locally from a clone with `GRIDOP_DIR=data`. `notebooks/build_notebook.py` writes the notebook from source.
+
 ## Rebuild it yourself
 
 ```bash
