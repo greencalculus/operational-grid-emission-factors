@@ -1,10 +1,10 @@
 {
   "name": "operational-grid-emission-factors",
   "title": "Operational Grid Emission Factors by Country, 2000-2025",
-  "version": "1.2.0",
+  "version": "1.3.0",
   "id": "https://doi.org/10.5281/zenodo.25444050",
   "homepage": "https://greencalculus.com/methodology/operational-grid-emission-factors/",
-  "description": "Grid electricity emission factors for 209 countries and territories, 2000-2025, kg CO2e per kWh generated, one method and one boundary (location-based Scope 2), with uncertainty, upstream (Scope 3 category 3) and loss rates. Checked against government factors and EEA figures.",
+  "description": "Grid electricity emission factors for 209 countries and territories, 2000-2025, kg CO2e per kWh generated, one method and one boundary (location-based Scope 2), with uncertainty, upstream (Scope 3 category 3) and loss rates. European coal, gas and oil rates measured from Eurostat energy balances. Checked against government factors and EEA figures.",
   "keywords": [
     "grid emission factors",
     "electricity emission factors",
@@ -34,6 +34,14 @@
     {
       "title": "Ember, Yearly Electricity Data",
       "path": "https://ember-energy.org/data/yearly-electricity-data/"
+    },
+    {
+      "title": "Eurostat energy balances (nrg_bal_c, nrg_bal_peh)",
+      "path": "https://ec.europa.eu/eurostat/web/energy/database"
+    },
+    {
+      "title": "Commission Implementing Regulation (EU) 2018/2066, Annex VI",
+      "path": "https://eur-lex.europa.eu/eli/reg_impl/2018/2066/oj"
     },
     {
       "title": "US EPA eGRID2023",
@@ -71,15 +79,15 @@
   "created": "2026-12-20",
   "resources": [
     {
-      "name": "grid-operational-estimates-1.2.0",
-      "path": "data/grid-operational-estimates-1.2.0.csv",
+      "name": "grid-operational-estimates-1.3.0",
+      "path": "data/grid-operational-estimates-1.3.0.csv",
       "title": "Operational grid emission factors by country and year",
       "description": "One row per country and year, 2000-2025",
       "format": "csv",
       "mediatype": "text/csv",
       "encoding": "utf-8",
-      "bytes": 1877023,
-      "hash": "sha256:7b1ef15719a87e27f7aae784c170dbd768219914c5a748a3bfc73686979c4f1d",
+      "bytes": 1871745,
+      "hash": "sha256:85ca222eb6de2e0e72d292b08c8048f8a32ac36d1a94a42d5aa71f37e1bcf3ce",
       "schema": {
         "fields": [
           {
@@ -110,7 +118,7 @@
           {
             "name": "uncertainty_pct",
             "type": "integer",
-            "description": "± range in percent (12, 15, 20 or 30), set from the government and EEA checks"
+            "description": "± range in percent (17 where nothing is flagged, 20 or 30 where a flag applies), set from the government and EEA checks"
           },
           {
             "name": "upstream_kg_co2e_per_kwh",
@@ -185,7 +193,7 @@
           {
             "name": "rate_basis",
             "type": "string",
-            "description": "Source of each fuel rate: gem = country plants (Global Energy Monitor), us_default = US fleet rate, oil_shale = measured oil shale rate"
+            "description": "Source of each fuel rate: eurostat = measured from Eurostat energy balances, oil_shale_eurostat = measured oil shale, gem = country plants (Global Energy Monitor), us_default = US fleet rate, oil_shale = published oil shale measurement"
           },
           {
             "name": "chp_capacity_share_pct",
@@ -195,7 +203,7 @@
           {
             "name": "flags",
             "type": "string",
-            "description": "Semicolon-separated: chp_not_allocated, geothermal_default_rate, geothermal_dated_rate, us_fleet_default_used, other_renewables_not_modelled"
+            "description": "Semicolon-separated: chp_not_allocated (only where rates are not measured), geothermal_default_rate, geothermal_dated_rate, us_fleet_default_used, other_renewables_not_modelled"
           },
           {
             "name": "official_kg_per_kwh",
@@ -231,15 +239,15 @@
       }
     },
     {
-      "name": "validation-1.2.0",
-      "path": "data/validation-1.2.0.csv",
+      "name": "validation-1.3.0",
+      "path": "data/validation-1.3.0.csv",
       "title": "Validation against government grid factors",
       "description": "Each national government factor beside the estimate on the same basis",
       "format": "csv",
       "mediatype": "text/csv",
       "encoding": "utf-8",
-      "bytes": 2349,
-      "hash": "sha256:5147fd7781b0b8155fac3f13e0cb2e8f0515421187f0394cbd472a73c05a5fe2",
+      "bytes": 2351,
+      "hash": "sha256:72cc2b89f6dcd0bc6684374250a9b89cc2618aae502ce31434cbd79a206c2427",
       "schema": {
         "fields": [
           {
@@ -289,15 +297,15 @@
       }
     },
     {
-      "name": "validation-eea-1.2.0",
-      "path": "data/validation-eea-1.2.0.csv",
+      "name": "validation-eea-1.3.0",
+      "path": "data/validation-eea-1.3.0.csv",
       "title": "Second check against the European Environment Agency",
       "description": "EEA 2023 and 2010 country intensities beside the estimate (different boundary, reported not scored)",
       "format": "csv",
       "mediatype": "text/csv",
       "encoding": "utf-8",
-      "bytes": 2523,
-      "hash": "sha256:3bb3bad3ac05d9208fcb069d22603100d1b6f31ec10467f9f8766ee12605cd63",
+      "bytes": 1688,
+      "hash": "sha256:66fb18a8e101728c843ad9ad410cce5e0d595bddff7f8979ac8386eb415cfc4f",
       "schema": {
         "fields": [
           {
@@ -325,12 +333,12 @@
           {
             "name": "flags",
             "type": "string",
-            "description": "Semicolon-separated: chp_not_allocated, geothermal_default_rate, geothermal_dated_rate, us_fleet_default_used, other_renewables_not_modelled"
+            "description": "Semicolon-separated: chp_not_allocated (only where rates are not measured), geothermal_default_rate, geothermal_dated_rate, us_fleet_default_used, other_renewables_not_modelled"
           },
           {
             "name": "uncertainty_pct",
             "type": "integer",
-            "description": "± range in percent (12, 15, 20 or 30), set from the government and EEA checks"
+            "description": "± range in percent (17 where nothing is flagged, 20 or 30 where a flag applies), set from the government and EEA checks"
           },
           {
             "name": "within_range",

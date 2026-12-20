@@ -4,7 +4,7 @@ eGRID 2023 rev2 metric (public domain), GEM GCPT July 2026 + GOGPT Aug 2026 (CC 
 Writes data/grid-operational-estimates-<ver>.csv; run validate.py next."""
 import openpyxl, csv, json, os, statistics as st
 from collections import defaultdict
-VER = '1.2.0'
+VER = '1.3.0'
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__))); H = os.path.join(ROOT, 'inputs')
 OUTD = os.path.join(ROOT, 'data'); os.makedirs(OUTD, exist_ok=True)
 R = os.environ.get('GRIDOP_RAW', os.path.join(ROOT, 'raw')) + os.sep  # downloaded inputs, see inputs/sources.json
@@ -166,6 +166,20 @@ def oil_rate(iso, y, of_twh, orr):
     shale = max(0.0, of_twh - OIL_SHALE[iso][1])
     return (shale * OIL_SHALE_G + (of_twh - shale) * orr) / of_twh, shale > 0
 
+# ---------- measured fleet rates (v1.3.0): Eurostat energy balances, 41 European countries incl. Turkey and the
+# Western Balkans. Fuel burnt (TJ) x (EU) 2018/2066 Annex VI factors / electricity produced; heat-and-power plants split by the
+# GHG Protocol efficiency method. Built by scripts/step2c_eurostat.py into inputs/eurostat_rates.json. Replaces the modelled rate wherever it exists.
+ES = json.load(open(os.path.join(H, 'eurostat_rates.json')))['rates']
+def es_rate(iso, y, fu):
+    r = ES.get(iso)
+    if not r: return None
+    for d in (0, -1, 1, -2, 2):          # nearest measured year; 2025 takes 2024
+        v = r.get(str(y + d), {}).get(fu)
+        if v:  # CO2 only from Eurostat x EU MRR factors; CH4 + N2O added with eGRID's measured CO2e/CO2 ratio per fuel
+            k = 'coal' if fu in ('coal', 'oil_shale') else fu
+            return v['g'] * EG[k][0] / EG[k][1]
+    return None
+
 # ---------- build rows
 rows = []
 for (iso, y), g in sorted(gen_e.items()):
@@ -176,6 +190,12 @@ for (iso, y), g in sorted(gen_e.items()):
     orr, os_ = go_rate_fast(iso, 'oil', y) if g.get('Other fossil') else (EG['oil'][0], 'n/a')
     orr, shale = oil_rate(iso, y, g.get('Other fossil', 0), orr)
     if shale: os_ = 'oil_shale'
+    m = es_rate(iso, y, 'coal')
+    if m and g.get('Coal'): cr, cs = m, 'eurostat'
+    m = es_rate(iso, y, 'gas')
+    if m and g.get('Gas'): gr, gs = m, 'eurostat'
+    m = es_rate(iso, y, 'oil_shale') if shale else es_rate(iso, y, 'oil')
+    if m and g.get('Other fossil'): orr, os_ = m, ('oil_shale_eurostat' if shale else 'eurostat')
     parts = {'Coal': cr, 'Gas': gr, 'Other fossil': orr, 'Bioenergy': BIO}
     geo_g, geo_src = geo_rate(iso)
     geo = g.get('Other renewables', 0) if geo_src else 0
@@ -184,14 +204,16 @@ for (iso, y), g in sorted(gen_e.items()):
     fossil = sum(g.get(f, 0) for f in ('Coal', 'Gas', 'Other fossil')) / T
     flags = []
     ch = chp_share(iso, y)
-    if ch > 0.3: flags.append('chp_not_allocated')
+    measured = all(b.startswith(('eurostat', 'oil_shale_eurostat')) for b, f in ((cs, 'Coal'), (gs, 'Gas'), (os_, 'Other fossil')) if g.get(f, 0) / T > 0.05)
+    if ch > 0.3 and not measured: flags.append('chp_not_allocated')   # measured rates already split heat-and-power plants
     if geo / T > 0.05 and geo_src == 'default': flags.append('geothermal_default_rate')
     if geo / T > 0.05 and geo_src not in ('', 'default') and GEO[geo_src]['year'] < 2020: flags.append('geothermal_dated_rate')
     if g.get('Other renewables', 0) / T > 0.05 and not geo_src: flags.append('other_renewables_not_modelled')
     if any(b == 'us_default' and g.get(f, 0) / T > 0.05 for b, f in ((cs, 'Coal'), (gs, 'Gas'), (os_, 'Other fossil'))): flags.append('us_fleet_default_used')
     up = (sum(g.get(f, 0) * r * WTT_RATIO[k] for f, r, k in (('Coal', cr, 'coal'), ('Gas', gr, 'gas'), ('Other fossil', orr, 'oil'))) + g.get('Bioenergy', 0) * BIO_WTT) / T
-    # Ranges from both checks (v1.2.0): 80th-percentile gap of 18 unflagged comparisons 11.2% -> 12; 18 CHP-flagged 28.5% -> 30
-    unc = 30 if ('geothermal_default_rate' in flags or 'chp_not_allocated' in flags) else 20 if 'geothermal_dated_rate' in flags else 15 if flags else 12
+    # Ranges from both checks (v1.3.0): 80th-percentile gap of all 35 unflagged comparisons (12 government, 23 EEA)
+    # 16.5% -> 17; any other flag 20; CHP not allocated (modelled rates only) or default geothermal 30 (v1.2.0: 28.5%)
+    unc = 30 if ('geothermal_default_rate' in flags or 'chp_not_allocated' in flags) else 20 if flags else 17
     lc = life.get((iso, y))
     o = off.get(iso)
     rows.append(dict(iso3=iso, country=iso_name[iso], year=y,

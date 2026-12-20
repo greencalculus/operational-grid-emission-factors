@@ -1,0 +1,14619 @@
+{
+"_about": "Measured fleet emission rates, g CO2/kWh gross (CO2 only), from Eurostat nrg_bal_c + nrg_bal_peh (CC BY 4.0) and the fuel factors of (EU) 2018/2066 Annex VI Table 1; CHP split by the GHG Protocol efficiency method (35% electricity, 80% heat). Built by step2c_eurostat.py.",
+"rates": {
+"ALB": {
+"2000": {
+"oil": {
+"chp_share": 0.22,
+"eff_eo": 0.207,
+"g": 1308,
+"twh": 0.18
+}
+},
+"2001": {
+"oil": {
+"chp_share": 0.22,
+"eff_eo": 0.207,
+"g": 1284,
+"twh": 0.17
+}
+},
+"2002": {
+"oil": {
+"chp_share": 0.23,
+"eff_eo": 0.3,
+"g": 1003,
+"twh": 0.23
+}
+},
+"2004": {
+"oil": {
+"chp_share": 0.0,
+"eff_eo": 0.232,
+"g": 1200,
+"twh": 0.14
+}
+}
+},
+"AUT": {
+"2000": {
+"coal": {
+"chp_share": 0.09,
+"eff_eo": 0.428,
+"g": 799,
+"twh": 5.73
+},
+"gas": {
+"chp_share": 0.4,
+"eff_eo": 0.456,
+"g": 428,
+"twh": 7.85
+},
+"oil": {
+"chp_share": 0.47,
+"eff_eo": 0.452,
+"g": 571,
+"twh": 1.7
+}
+},
+"2001": {
+"coal": {
+"chp_share": 0.06,
+"eff_eo": 0.426,
+"g": 806,
+"twh": 6.89
+},
+"gas": {
+"chp_share": 0.45,
+"eff_eo": 0.493,
+"g": 393,
+"twh": 8.75
+},
+"oil": {
+"chp_share": 0.58,
+"eff_eo": 0.393,
+"g": 620,
+"twh": 1.82
+}
+},
+"2002": {
+"coal": {
+"chp_share": 0.08,
+"eff_eo": 0.432,
+"g": 796,
+"twh": 6.61
+},
+"gas": {
+"chp_share": 0.59,
+"eff_eo": 0.489,
+"g": 383,
+"twh": 9.3
+},
+"oil": {
+"chp_share": 0.88,
+"eff_eo": 0.379,
+"g": 579,
+"twh": 1.45
+}
+},
+"2003": {
+"coal": {
+"chp_share": 0.05,
+"eff_eo": 0.436,
+"g": 789,
+"twh": 8.44
+},
+"gas": {
+"chp_share": 0.42,
+"eff_eo": 0.529,
+"g": 376,
+"twh": 11.16
+},
+"oil": {
+"chp_share": 0.49,
+"eff_eo": 0.415,
+"g": 628,
+"twh": 1.86
+}
+},
+"2004": {
+"coal": {
+"chp_share": 0.05,
+"eff_eo": 0.417,
+"g": 820,
+"twh": 7.91
+},
+"gas": {
+"chp_share": 0.41,
+"eff_eo": 0.532,
+"g": 372,
+"twh": 10.95
+},
+"oil": {
+"chp_share": 0.49,
+"eff_eo": 0.391,
+"g": 645,
+"twh": 1.82
+}
+},
+"2005": {
+"coal": {
+"chp_share": 0.05,
+"eff_eo": 0.413,
+"g": 830,
+"twh": 7.17
+},
+"gas": {
+"chp_share": 0.37,
+"eff_eo": 0.534,
+"g": 376,
+"twh": 13.03
+},
+"oil": {
+"chp_share": 0.53,
+"eff_eo": 0.429,
+"g": 602,
+"twh": 1.64
+}
+},
+"2006": {
+"coal": {
+"chp_share": 0.05,
+"eff_eo": 0.436,
+"g": 787,
+"twh": 7.37
+},
+"gas": {
+"chp_share": 0.45,
+"eff_eo": 0.551,
+"g": 372,
+"twh": 10.67
+},
+"oil": {
+"chp_share": 0.5,
+"eff_eo": 0.44,
+"g": 604,
+"twh": 1.64
+}
+},
+"2007": {
+"coal": {
+"chp_share": 0.04,
+"eff_eo": 0.446,
+"g": 763,
+"twh": 6.6
+},
+"gas": {
+"chp_share": 0.55,
+"eff_eo": 0.516,
+"g": 377,
+"twh": 9.9
+},
+"oil": {
+"chp_share": 0.48,
+"eff_eo": 0.435,
+"g": 623,
+"twh": 1.28
+}
+},
+"2008": {
+"coal": {
+"chp_share": 0.05,
+"eff_eo": 0.436,
+"g": 781,
+"twh": 5.53
+},
+"gas": {
+"chp_share": 0.46,
+"eff_eo": 0.537,
+"g": 367,
+"twh": 11.18
+},
+"oil": {
+"chp_share": 0.46,
+"eff_eo": 0.416,
+"g": 632,
+"twh": 1.25
+}
+},
+"2009": {
+"coal": {
+"chp_share": 0.09,
+"eff_eo": 0.433,
+"g": 783,
+"twh": 3.76
+},
+"gas": {
+"chp_share": 0.46,
+"eff_eo": 0.563,
+"g": 353,
+"twh": 12.34
+},
+"oil": {
+"chp_share": 0.51,
+"eff_eo": 0.397,
+"g": 646,
+"twh": 1.14
+}
+},
+"2010": {
+"coal": {
+"chp_share": 0.07,
+"eff_eo": 0.44,
+"g": 771,
+"twh": 4.92
+},
+"gas": {
+"chp_share": 0.54,
+"eff_eo": 0.558,
+"g": 345,
+"twh": 14.35
+},
+"oil": {
+"chp_share": 0.73,
+"eff_eo": 0.431,
+"g": 594,
+"twh": 1.27
+}
+},
+"2011": {
+"coal": {
+"chp_share": 0.06,
+"eff_eo": 0.44,
+"g": 770,
+"twh": 5.43
+},
+"gas": {
+"chp_share": 0.53,
+"eff_eo": 0.584,
+"g": 341,
+"twh": 12.44
+},
+"oil": {
+"chp_share": 0.65,
+"eff_eo": 0.4,
+"g": 640,
+"twh": 1.02
+}
+},
+"2012": {
+"coal": {
+"chp_share": 0.07,
+"eff_eo": 0.437,
+"g": 773,
+"twh": 4.39
+},
+"gas": {
+"chp_share": 0.68,
+"eff_eo": 0.579,
+"g": 346,
+"twh": 9.71
+},
+"oil": {
+"chp_share": 0.97,
+"eff_eo": null,
+"g": 615,
+"twh": 0.74
+}
+},
+"2013": {
+"coal": {
+"chp_share": 0.09,
+"eff_eo": 0.431,
+"g": 780,
+"twh": 4.21
+},
+"gas": {
+"chp_share": 0.87,
+"eff_eo": 0.561,
+"g": 345,
+"twh": 6.65
+},
+"oil": {
+"chp_share": 0.89,
+"eff_eo": null,
+"g": 658,
+"twh": 0.7
+}
+},
+"2014": {
+"coal": {
+"chp_share": 0.16,
+"eff_eo": 0.446,
+"g": 751,
+"twh": 2.94
+},
+"gas": {
+"chp_share": 0.89,
+"eff_eo": 0.509,
+"g": 353,
+"twh": 5.32
+},
+"oil": {
+"chp_share": 0.99,
+"eff_eo": null,
+"g": 586,
+"twh": 0.67
+}
+},
+"2015": {
+"coal": {
+"chp_share": 0.19,
+"eff_eo": 0.444,
+"g": 746,
+"twh": 2.95
+},
+"gas": {
+"chp_share": 0.62,
+"eff_eo": 0.559,
+"g": 358,
+"twh": 7.66
+},
+"oil": {
+"chp_share": 0.91,
+"eff_eo": null,
+"g": 555,
+"twh": 0.86
+}
+},
+"2016": {
+"coal": {
+"chp_share": 0.26,
+"eff_eo": 0.454,
+"g": 728,
+"twh": 2.04
+},
+"gas": {
+"chp_share": 0.69,
+"eff_eo": 0.508,
+"g": 363,
+"twh": 8.49
+},
+"oil": {
+"chp_share": 0.85,
+"eff_eo": 0.508,
+"g": 486,
+"twh": 1.0
+}
+},
+"2017": {
+"coal": {
+"chp_share": 0.28,
+"eff_eo": 0.466,
+"g": 713,
+"twh": 1.76
+},
+"gas": {
+"chp_share": 0.45,
+"eff_eo": 0.519,
+"g": 376,
+"twh": 10.91
+},
+"oil": {
+"chp_share": 0.81,
+"eff_eo": 0.496,
+"g": 581,
+"twh": 0.85
+}
+},
+"2018": {
+"coal": {
+"chp_share": 0.24,
+"eff_eo": 0.435,
+"g": 754,
+"twh": 1.81
+},
+"gas": {
+"chp_share": 0.54,
+"eff_eo": 0.52,
+"g": 368,
+"twh": 9.92
+},
+"oil": {
+"chp_share": 0.44,
+"eff_eo": 0.341,
+"g": 692,
+"twh": 0.72
+}
+},
+"2019": {
+"coal": {
+"chp_share": 0.25,
+"eff_eo": 0.45,
+"g": 756,
+"twh": 1.5
+},
+"gas": {
+"chp_share": 0.49,
+"eff_eo": 0.571,
+"g": 353,
+"twh": 11.32
+},
+"oil": {
+"chp_share": 0.62,
+"eff_eo": 0.444,
+"g": 607,
+"twh": 0.69
+}
+},
+"2020": {
+"coal": {
+"chp_share": 0.55,
+"eff_eo": 0.546,
+"g": 651,
+"twh": 0.56
+},
+"gas": {
+"chp_share": 0.58,
+"eff_eo": 0.562,
+"g": 356,
+"twh": 9.95
+},
+"oil": {
+"chp_share": 0.51,
+"eff_eo": 0.392,
+"g": 668,
+"twh": 0.73
+}
+},
+"2021": {
+"coal": {
+"chp_share": 0.95,
+"eff_eo": null,
+"g": 603,
+"twh": 0.14
+},
+"gas": {
+"chp_share": 0.73,
+"eff_eo": 0.513,
+"g": 351,
+"twh": 10.62
+},
+"oil": {
+"chp_share": 0.3,
+"eff_eo": 0.273,
+"g": 881,
+"twh": 0.71
+}
+},
+"2022": {
+"gas": {
+"chp_share": 0.58,
+"eff_eo": 0.624,
+"g": 332,
+"twh": 10.85
+},
+"oil": {
+"chp_share": 0.97,
+"eff_eo": null,
+"g": 535,
+"twh": 0.67
+}
+},
+"2023": {
+"gas": {
+"chp_share": 0.69,
+"eff_eo": 0.601,
+"g": 338,
+"twh": 7.5
+},
+"oil": {
+"chp_share": 0.99,
+"eff_eo": null,
+"g": 520,
+"twh": 0.78
+}
+},
+"2024": {
+"gas": {
+"chp_share": 0.7,
+"eff_eo": 0.577,
+"g": 342,
+"twh": 7.54
+},
+"oil": {
+"chp_share": 1.0,
+"eff_eo": null,
+"g": 565,
+"twh": 0.72
+}
+}
+},
+"BEL": {
+"2000": {
+"coal": {
+"chp_share": 0.01,
+"eff_eo": 0.427,
+"g": 796,
+"twh": 12.92
+},
+"gas": {
+"chp_share": 0.29,
+"eff_eo": 0.436,
+"g": 415,
+"twh": 15.98
+},
+"oil": {
+"chp_share": 0.54,
+"eff_eo": 0.361,
+"g": 648,
+"twh": 0.8
+}
+},
+"2001": {
+"coal": {
+"chp_share": 0.01,
+"eff_eo": 0.38,
+"g": 892,
+"twh": 9.94
+},
+"gas": {
+"chp_share": 0.3,
+"eff_eo": 0.482,
+"g": 382,
+"twh": 15.78
+},
+"oil": {
+"chp_share": 0.26,
+"eff_eo": 0.445,
+"g": 663,
+"twh": 1.66
+}
+},
+"2002": {
+"coal": {
+"chp_share": 0.01,
+"eff_eo": 0.381,
+"g": 891,
+"twh": 10.03
+},
+"gas": {
+"chp_share": 0.32,
+"eff_eo": 0.475,
+"g": 376,
+"twh": 17.87
+},
+"oil": {
+"chp_share": 0.25,
+"eff_eo": 0.436,
+"g": 647,
+"twh": 0.97
+}
+},
+"2003": {
+"coal": {
+"chp_share": 0.01,
+"eff_eo": 0.382,
+"g": 888,
+"twh": 9.64
+},
+"gas": {
+"chp_share": 0.28,
+"eff_eo": 0.467,
+"g": 395,
+"twh": 21.61
+},
+"oil": {
+"chp_share": 0.2,
+"eff_eo": 0.351,
+"g": 754,
+"twh": 1.01
+}
+},
+"2004": {
+"coal": {
+"chp_share": 0.01,
+"eff_eo": 0.441,
+"g": 768,
+"twh": 9.15
+},
+"gas": {
+"chp_share": 0.33,
+"eff_eo": 0.446,
+"g": 423,
+"twh": 20.04
+},
+"oil": {
+"chp_share": 0.19,
+"eff_eo": 0.356,
+"g": 739,
+"twh": 1.68
+}
+},
+"2005": {
+"coal": {
+"chp_share": 0.01,
+"eff_eo": 0.388,
+"g": 870,
+"twh": 8.2
+},
+"gas": {
+"chp_share": 0.36,
+"eff_eo": 0.454,
+"g": 411,
+"twh": 21.5
+},
+"oil": {
+"chp_share": 0.09,
+"eff_eo": 0.357,
+"g": 760,
+"twh": 1.74
+}
+},
+"2006": {
+"coal": {
+"chp_share": 0.02,
+"eff_eo": 0.371,
+"g": 908,
+"twh": 6.85
+},
+"gas": {
+"chp_share": 0.41,
+"eff_eo": 0.465,
+"g": 400,
+"twh": 21.99
+},
+"oil": {
+"chp_share": 0.08,
+"eff_eo": 0.368,
+"g": 750,
+"twh": 1.38
+}
+},
+"2007": {
+"coal": {
+"chp_share": 0.02,
+"eff_eo": 0.407,
+"g": 829,
+"twh": 6.47
+},
+"gas": {
+"chp_share": 0.4,
+"eff_eo": 0.46,
+"g": 400,
+"twh": 24.66
+},
+"oil": {
+"chp_share": 0.16,
+"eff_eo": 0.364,
+"g": 728,
+"twh": 0.81
+}
+},
+"2008": {
+"coal": {
+"chp_share": 0.02,
+"eff_eo": 0.408,
+"g": 826,
+"twh": 5.55
+},
+"gas": {
+"chp_share": 0.43,
+"eff_eo": 0.471,
+"g": 390,
+"twh": 24.11
+},
+"oil": {
+"chp_share": 0.26,
+"eff_eo": 0.46,
+"g": 581,
+"twh": 0.41
+}
+},
+"2009": {
+"coal": {
+"chp_share": 0.02,
+"eff_eo": 0.427,
+"g": 789,
+"twh": 5.18
+},
+"gas": {
+"chp_share": 0.4,
+"eff_eo": 0.467,
+"g": 392,
+"twh": 29.25
+},
+"oil": {
+"chp_share": 0.44,
+"eff_eo": 0.375,
+"g": 665,
+"twh": 0.28
+}
+},
+"2010": {
+"coal": {
+"chp_share": 0.02,
+"eff_eo": 0.391,
+"g": 860,
+"twh": 4.2
+},
+"gas": {
+"chp_share": 0.4,
+"eff_eo": 0.483,
+"g": 380,
+"twh": 30.84
+},
+"oil": {
+"chp_share": 0.65,
+"eff_eo": 0.392,
+"g": 541,
+"twh": 0.41
+}
+},
+"2011": {
+"coal": {
+"chp_share": 0.03,
+"eff_eo": 0.382,
+"g": 875,
+"twh": 3.48
+},
+"gas": {
+"chp_share": 0.46,
+"eff_eo": 0.507,
+"g": 363,
+"twh": 25.44
+},
+"oil": {
+"chp_share": 0.61,
+"eff_eo": 0.398,
+"g": 548,
+"twh": 0.29
+}
+},
+"2012": {
+"coal": {
+"chp_share": 0.03,
+"eff_eo": 0.382,
+"g": 878,
+"twh": 3.39
+},
+"gas": {
+"chp_share": 0.53,
+"eff_eo": 0.526,
+"g": 351,
+"twh": 23.57
+},
+"oil": {
+"chp_share": 0.8,
+"eff_eo": null,
+"g": 432,
+"twh": 0.33
+}
+},
+"2013": {
+"coal": {
+"chp_share": 0.03,
+"eff_eo": 0.391,
+"g": 858,
+"twh": 3.01
+},
+"gas": {
+"chp_share": 0.53,
+"eff_eo": 0.518,
+"g": 352,
+"twh": 20.8
+},
+"oil": {
+"chp_share": 0.92,
+"eff_eo": null,
+"g": 394,
+"twh": 0.27
+}
+},
+"2014": {
+"coal": {
+"chp_share": 0.04,
+"eff_eo": 0.365,
+"g": 911,
+"twh": 2.09
+},
+"gas": {
+"chp_share": 0.52,
+"eff_eo": 0.525,
+"g": 348,
+"twh": 19.33
+},
+"oil": {
+"chp_share": 0.96,
+"eff_eo": null,
+"g": 365,
+"twh": 0.22
+}
+},
+"2015": {
+"coal": {
+"chp_share": 0.04,
+"eff_eo": 0.363,
+"g": 916,
+"twh": 2.07
+},
+"gas": {
+"chp_share": 0.49,
+"eff_eo": 0.527,
+"g": 351,
+"twh": 22.02
+},
+"oil": {
+"chp_share": 0.95,
+"eff_eo": null,
+"g": 369,
+"twh": 0.21
+}
+},
+"2016": {
+"coal": {
+"chp_share": 0.23,
+"eff_eo": 0.369,
+"g": 802,
+"twh": 0.39
+},
+"gas": {
+"chp_share": 0.51,
+"eff_eo": 0.523,
+"g": 348,
+"twh": 22.07
+},
+"oil": {
+"chp_share": 0.96,
+"eff_eo": null,
+"g": 391,
+"twh": 0.19
+}
+},
+"2017": {
+"gas": {
+"chp_share": 0.49,
+"eff_eo": 0.539,
+"g": 339,
+"twh": 23.01
+},
+"oil": {
+"chp_share": 0.93,
+"eff_eo": null,
+"g": 405,
+"twh": 0.18
+}
+},
+"2018": {
+"gas": {
+"chp_share": 0.5,
+"eff_eo": 0.537,
+"g": 341,
+"twh": 23.98
+},
+"oil": {
+"chp_share": 0.92,
+"eff_eo": null,
+"g": 402,
+"twh": 0.16
+}
+},
+"2019": {
+"gas": {
+"chp_share": 0.48,
+"eff_eo": 0.54,
+"g": 335,
+"twh": 25.53
+}
+},
+"2020": {
+"gas": {
+"chp_share": 0.47,
+"eff_eo": 0.529,
+"g": 337,
+"twh": 26.77
+},
+"oil": {
+"chp_share": 0.95,
+"eff_eo": null,
+"g": 344,
+"twh": 0.12
+}
+},
+"2021": {
+"gas": {
+"chp_share": 0.53,
+"eff_eo": 0.527,
+"g": 329,
+"twh": 22.52
+},
+"oil": {
+"chp_share": 0.94,
+"eff_eo": null,
+"g": 363,
+"twh": 0.18
+}
+},
+"2022": {
+"gas": {
+"chp_share": 0.49,
+"eff_eo": 0.526,
+"g": 337,
+"twh": 21.94
+},
+"oil": {
+"chp_share": 0.91,
+"eff_eo": null,
+"g": 363,
+"twh": 0.29
+}
+},
+"2023": {
+"gas": {
+"chp_share": 0.57,
+"eff_eo": 0.532,
+"g": 323,
+"twh": 18.29
+},
+"oil": {
+"chp_share": 0.94,
+"eff_eo": null,
+"g": 399,
+"twh": 0.18
+}
+},
+"2024": {
+"gas": {
+"chp_share": 0.69,
+"eff_eo": 0.517,
+"g": 304,
+"twh": 14.19
+},
+"oil": {
+"chp_share": 0.95,
+"eff_eo": null,
+"g": 346,
+"twh": 0.2
+}
+}
+},
+"BGR": {
+"2000": {
+"coal": {
+"chp_share": 0.17,
+"eff_eo": 0.333,
+"g": 1047,
+"twh": 16.94
+},
+"gas": {
+"chp_share": 1.0,
+"eff_eo": null,
+"g": 547,
+"twh": 1.91
+},
+"oil": {
+"chp_share": 0.9,
+"eff_eo": null,
+"g": 717,
+"twh": 0.66
+}
+},
+"2001": {
+"coal": {
+"chp_share": 0.16,
+"eff_eo": 0.324,
+"g": 1078,
+"twh": 19.5
+},
+"gas": {
+"chp_share": 0.96,
+"eff_eo": null,
+"g": 525,
+"twh": 1.91
+},
+"oil": {
+"chp_share": 0.85,
+"eff_eo": null,
+"g": 956,
+"twh": 0.58
+}
+},
+"2002": {
+"coal": {
+"chp_share": 0.17,
+"eff_eo": 0.318,
+"g": 1090,
+"twh": 17.18
+},
+"gas": {
+"chp_share": 0.91,
+"eff_eo": 0.382,
+"g": 550,
+"twh": 1.54
+},
+"oil": {
+"chp_share": 0.67,
+"eff_eo": 0.402,
+"g": 727,
+"twh": 0.83
+}
+},
+"2003": {
+"coal": {
+"chp_share": 0.17,
+"eff_eo": 0.312,
+"g": 1103,
+"twh": 19.24
+},
+"gas": {
+"chp_share": 0.97,
+"eff_eo": null,
+"g": 473,
+"twh": 1.76
+},
+"oil": {
+"chp_share": 0.74,
+"eff_eo": 0.354,
+"g": 783,
+"twh": 0.79
+}
+},
+"2004": {
+"coal": {
+"chp_share": 0.18,
+"eff_eo": 0.314,
+"g": 1116,
+"twh": 18.9
+},
+"gas": {
+"chp_share": 0.96,
+"eff_eo": null,
+"g": 425,
+"twh": 1.49
+},
+"oil": {
+"chp_share": 0.74,
+"eff_eo": 0.382,
+"g": 675,
+"twh": 0.82
+}
+},
+"2005": {
+"coal": {
+"chp_share": 0.2,
+"eff_eo": 0.306,
+"g": 1144,
+"twh": 18.46
+},
+"gas": {
+"chp_share": 0.95,
+"eff_eo": null,
+"g": 405,
+"twh": 1.73
+},
+"oil": {
+"chp_share": 0.67,
+"eff_eo": 0.336,
+"g": 745,
+"twh": 0.61
+}
+},
+"2006": {
+"coal": {
+"chp_share": 0.17,
+"eff_eo": 0.311,
+"g": 1125,
+"twh": 19.08
+},
+"gas": {
+"chp_share": 0.94,
+"eff_eo": 0.397,
+"g": 399,
+"twh": 2.16
+},
+"oil": {
+"chp_share": 0.67,
+"eff_eo": 0.348,
+"g": 711,
+"twh": 0.38
+}
+},
+"2007": {
+"coal": {
+"chp_share": 0.16,
+"eff_eo": 0.314,
+"g": 1100,
+"twh": 22.37
+},
+"gas": {
+"chp_share": 0.98,
+"eff_eo": null,
+"g": 445,
+"twh": 2.34
+},
+"oil": {
+"chp_share": 0.83,
+"eff_eo": null,
+"g": 744,
+"twh": 0.57
+}
+},
+"2008": {
+"coal": {
+"chp_share": 0.15,
+"eff_eo": 0.329,
+"g": 1057,
+"twh": 23.18
+},
+"gas": {
+"chp_share": 0.99,
+"eff_eo": null,
+"g": 411,
+"twh": 2.36
+},
+"oil": {
+"chp_share": 0.87,
+"eff_eo": null,
+"g": 791,
+"twh": 0.28
+}
+},
+"2009": {
+"coal": {
+"chp_share": 0.16,
+"eff_eo": 0.326,
+"g": 1061,
+"twh": 21.1
+},
+"gas": {
+"chp_share": 0.99,
+"eff_eo": null,
+"g": 408,
+"twh": 1.96
+},
+"oil": {
+"chp_share": 0.91,
+"eff_eo": null,
+"g": 802,
+"twh": 0.33
+}
+},
+"2010": {
+"coal": {
+"chp_share": 0.13,
+"eff_eo": 0.324,
+"g": 1081,
+"twh": 22.61
+},
+"gas": {
+"chp_share": 0.99,
+"eff_eo": null,
+"g": 386,
+"twh": 1.97
+},
+"oil": {
+"chp_share": 0.59,
+"eff_eo": 0.242,
+"g": 915,
+"twh": 0.39
+}
+},
+"2011": {
+"coal": {
+"chp_share": 0.09,
+"eff_eo": 0.333,
+"g": 1064,
+"twh": 27.54
+},
+"gas": {
+"chp_share": 0.99,
+"eff_eo": null,
+"g": 408,
+"twh": 2.08
+},
+"oil": {
+"chp_share": 0.69,
+"eff_eo": null,
+"g": 1036,
+"twh": 0.14
+}
+},
+"2012": {
+"coal": {
+"chp_share": 0.1,
+"eff_eo": 0.33,
+"g": 1067,
+"twh": 22.88
+},
+"gas": {
+"chp_share": 0.99,
+"eff_eo": null,
+"g": 410,
+"twh": 2.36
+},
+"oil": {
+"chp_share": 0.81,
+"eff_eo": null,
+"g": 884,
+"twh": 0.22
+}
+},
+"2013": {
+"coal": {
+"chp_share": 0.13,
+"eff_eo": 0.327,
+"g": 1067,
+"twh": 19.39
+},
+"gas": {
+"chp_share": 1.0,
+"eff_eo": null,
+"g": 408,
+"twh": 2.34
+},
+"oil": {
+"chp_share": 0.87,
+"eff_eo": null,
+"g": 896,
+"twh": 0.23
+}
+},
+"2014": {
+"coal": {
+"chp_share": 0.12,
+"eff_eo": 0.335,
+"g": 1048,
+"twh": 21.3
+},
+"gas": {
+"chp_share": 1.0,
+"eff_eo": null,
+"g": 404,
+"twh": 2.14
+},
+"oil": {
+"chp_share": 0.92,
+"eff_eo": null,
+"g": 924,
+"twh": 0.21
+}
+},
+"2015": {
+"coal": {
+"chp_share": 0.07,
+"eff_eo": 0.338,
+"g": 1053,
+"twh": 22.52
+},
+"gas": {
+"chp_share": 1.0,
+"eff_eo": null,
+"g": 395,
+"twh": 1.86
+},
+"oil": {
+"chp_share": 0.93,
+"eff_eo": null,
+"g": 919,
+"twh": 0.18
+}
+},
+"2016": {
+"coal": {
+"chp_share": 0.07,
+"eff_eo": 0.336,
+"g": 1060,
+"twh": 19.36
+},
+"gas": {
+"chp_share": 0.98,
+"eff_eo": null,
+"g": 396,
+"twh": 2.05
+},
+"oil": {
+"chp_share": 0.71,
+"eff_eo": null,
+"g": 883,
+"twh": 0.32
+}
+},
+"2017": {
+"coal": {
+"chp_share": 0.06,
+"eff_eo": 0.332,
+"g": 1072,
+"twh": 20.91
+},
+"gas": {
+"chp_share": 0.97,
+"eff_eo": null,
+"g": 392,
+"twh": 1.93
+},
+"oil": {
+"chp_share": 0.79,
+"eff_eo": null,
+"g": 737,
+"twh": 0.4
+}
+},
+"2018": {
+"coal": {
+"chp_share": 0.05,
+"eff_eo": 0.334,
+"g": 1069,
+"twh": 18.66
+},
+"gas": {
+"chp_share": 0.96,
+"eff_eo": null,
+"g": 397,
+"twh": 2.02
+},
+"oil": {
+"chp_share": 0.83,
+"eff_eo": null,
+"g": 715,
+"twh": 0.33
+}
+},
+"2019": {
+"coal": {
+"chp_share": 0.08,
+"eff_eo": 0.336,
+"g": 1062,
+"twh": 17.2
+},
+"gas": {
+"chp_share": 0.98,
+"eff_eo": null,
+"g": 389,
+"twh": 2.15
+},
+"oil": {
+"chp_share": 0.86,
+"eff_eo": null,
+"g": 621,
+"twh": 0.36
+}
+},
+"2020": {
+"coal": {
+"chp_share": 0.11,
+"eff_eo": 0.335,
+"g": 1055,
+"twh": 13.51
+},
+"gas": {
+"chp_share": 0.92,
+"eff_eo": 0.338,
+"g": 394,
+"twh": 2.29
+},
+"oil": {
+"chp_share": 0.91,
+"eff_eo": null,
+"g": 631,
+"twh": 0.3
+}
+},
+"2021": {
+"coal": {
+"chp_share": 0.08,
+"eff_eo": 0.34,
+"g": 1055,
+"twh": 17.09
+},
+"gas": {
+"chp_share": 0.77,
+"eff_eo": 0.342,
+"g": 434,
+"twh": 3.05
+},
+"oil": {
+"chp_share": 0.91,
+"eff_eo": null,
+"g": 651,
+"twh": 0.36
+}
+},
+"2022": {
+"coal": {
+"chp_share": 0.06,
+"eff_eo": 0.338,
+"g": 1065,
+"twh": 21.79
+},
+"gas": {
+"chp_share": 0.96,
+"eff_eo": null,
+"g": 377,
+"twh": 2.05
+},
+"oil": {
+"chp_share": 0.88,
+"eff_eo": null,
+"g": 573,
+"twh": 0.5
+}
+},
+"2023": {
+"coal": {
+"chp_share": 0.11,
+"eff_eo": 0.337,
+"g": 1056,
+"twh": 11.73
+},
+"gas": {
+"chp_share": 1.0,
+"eff_eo": null,
+"g": 364,
+"twh": 1.94
+},
+"oil": {
+"chp_share": 0.95,
+"eff_eo": null,
+"g": 648,
+"twh": 0.28
+}
+},
+"2024": {
+"coal": {
+"chp_share": 0.14,
+"eff_eo": 0.326,
+"g": 1079,
+"twh": 8.76
+},
+"gas": {
+"chp_share": 1.0,
+"eff_eo": null,
+"g": 383,
+"twh": 2.04
+},
+"oil": {
+"chp_share": 0.79,
+"eff_eo": null,
+"g": 640,
+"twh": 0.36
+}
+}
+},
+"BIH": {
+"2014": {
+"coal": {
+"chp_share": 0.02,
+"eff_eo": 0.343,
+"g": 1057,
+"twh": 11.01
+}
+},
+"2015": {
+"coal": {
+"chp_share": 0.02,
+"eff_eo": 0.342,
+"g": 1058,
+"twh": 10.8
+}
+},
+"2016": {
+"coal": {
+"chp_share": 0.02,
+"eff_eo": 0.318,
+"g": 1140,
+"twh": 12.02
+}
+},
+"2017": {
+"coal": {
+"chp_share": 0.02,
+"eff_eo": 0.318,
+"g": 1137,
+"twh": 12.34
+}
+},
+"2018": {
+"coal": {
+"chp_share": 0.02,
+"eff_eo": 0.324,
+"g": 1118,
+"twh": 12.44
+}
+},
+"2019": {
+"coal": {
+"chp_share": 0.02,
+"eff_eo": 0.313,
+"g": 1158,
+"twh": 10.96
+}
+},
+"2020": {
+"coal": {
+"chp_share": 0.02,
+"eff_eo": 0.322,
+"g": 1124,
+"twh": 11.78
+}
+},
+"2021": {
+"coal": {
+"chp_share": 0.02,
+"eff_eo": 0.321,
+"g": 1126,
+"twh": 11.11
+}
+},
+"2022": {
+"coal": {
+"chp_share": 0.02,
+"eff_eo": 0.312,
+"g": 1157,
+"twh": 10.94
+}
+},
+"2023": {
+"coal": {
+"chp_share": 0.02,
+"eff_eo": 0.302,
+"g": 1197,
+"twh": 9.59
+}
+},
+"2024": {
+"coal": {
+"chp_share": 0.02,
+"eff_eo": 0.327,
+"g": 1107,
+"twh": 9.66
+}
+}
+},
+"CYP": {
+"2000": {
+"oil": {
+"chp_share": 0.0,
+"eff_eo": 0.326,
+"g": 855,
+"twh": 3.37
+}
+},
+"2001": {
+"oil": {
+"chp_share": 0.0,
+"eff_eo": 0.351,
+"g": 794,
+"twh": 3.55
+}
+},
+"2002": {
+"oil": {
+"chp_share": 0.0,
+"eff_eo": 0.361,
+"g": 772,
+"twh": 3.79
+}
+},
+"2003": {
+"oil": {
+"chp_share": 0.0,
+"eff_eo": 0.327,
+"g": 851,
+"twh": 4.05
+}
+},
+"2004": {
+"oil": {
+"chp_share": 0.01,
+"eff_eo": 0.353,
+"g": 788,
+"twh": 4.2
+}
+},
+"2005": {
+"oil": {
+"chp_share": 0.01,
+"eff_eo": 0.346,
+"g": 805,
+"twh": 4.38
+}
+},
+"2006": {
+"oil": {
+"chp_share": 0.01,
+"eff_eo": 0.36,
+"g": 774,
+"twh": 4.65
+}
+},
+"2007": {
+"oil": {
+"chp_share": 0.01,
+"eff_eo": 0.358,
+"g": 777,
+"twh": 4.87
+}
+},
+"2008": {
+"oil": {
+"chp_share": 0.01,
+"eff_eo": 0.356,
+"g": 781,
+"twh": 5.06
+}
+},
+"2009": {
+"oil": {
+"chp_share": 0.01,
+"eff_eo": 0.36,
+"g": 772,
+"twh": 5.18
+}
+},
+"2010": {
+"oil": {
+"chp_share": 0.01,
+"eff_eo": 0.378,
+"g": 733,
+"twh": 5.25
+}
+},
+"2011": {
+"oil": {
+"chp_share": 0.0,
+"eff_eo": 0.355,
+"g": 781,
+"twh": 4.75
+}
+},
+"2012": {
+"oil": {
+"chp_share": 0.0,
+"eff_eo": 0.35,
+"g": 789,
+"twh": 4.46
+}
+},
+"2013": {
+"oil": {
+"chp_share": 0.0,
+"eff_eo": 0.389,
+"g": 708,
+"twh": 3.96
+}
+},
+"2014": {
+"oil": {
+"chp_share": 0.0,
+"eff_eo": 0.384,
+"g": 721,
+"twh": 4.03
+}
+},
+"2015": {
+"oil": {
+"chp_share": 0.0,
+"eff_eo": 0.382,
+"g": 726,
+"twh": 4.13
+}
+},
+"2016": {
+"oil": {
+"chp_share": 0.0,
+"eff_eo": 0.379,
+"g": 731,
+"twh": 4.46
+}
+},
+"2017": {
+"oil": {
+"chp_share": 0.0,
+"eff_eo": 0.386,
+"g": 715,
+"twh": 4.57
+}
+},
+"2018": {
+"oil": {
+"chp_share": 0.0,
+"eff_eo": 0.382,
+"g": 721,
+"twh": 4.58
+}
+},
+"2019": {
+"oil": {
+"chp_share": 0.0,
+"eff_eo": 0.394,
+"g": 700,
+"twh": 4.63
+}
+},
+"2020": {
+"oil": {
+"chp_share": 0.0,
+"eff_eo": 0.39,
+"g": 703,
+"twh": 4.25
+}
+},
+"2021": {
+"oil": {
+"chp_share": 0.0,
+"eff_eo": 0.39,
+"g": 706,
+"twh": 4.34
+}
+},
+"2022": {
+"oil": {
+"chp_share": 0.0,
+"eff_eo": 0.387,
+"g": 710,
+"twh": 4.38
+}
+},
+"2023": {
+"oil": {
+"chp_share": 0.0,
+"eff_eo": 0.383,
+"g": 717,
+"twh": 4.24
+}
+},
+"2024": {
+"oil": {
+"chp_share": 0.0,
+"eff_eo": 0.375,
+"g": 733,
+"twh": 4.4
+}
+}
+},
+"CZE": {
+"2000": {
+"coal": {
+"chp_share": 0.29,
+"eff_eo": 0.341,
+"g": 972,
+"twh": 52.75
+},
+"gas": {
+"chp_share": 0.87,
+"eff_eo": 0.412,
+"g": 490,
+"twh": 1.69
+},
+"oil": {
+"chp_share": 0.52,
+"eff_eo": 0.279,
+"g": 874,
+"twh": 0.37
+}
+},
+"2001": {
+"coal": {
+"chp_share": 0.3,
+"eff_eo": 0.339,
+"g": 987,
+"twh": 52.59
+},
+"gas": {
+"chp_share": 0.86,
+"eff_eo": 0.41,
+"g": 488,
+"twh": 1.58
+},
+"oil": {
+"chp_share": 0.5,
+"eff_eo": 0.29,
+"g": 847,
+"twh": 0.39
+}
+},
+"2002": {
+"coal": {
+"chp_share": 0.3,
+"eff_eo": 0.333,
+"g": 1015,
+"twh": 49.91
+},
+"gas": {
+"chp_share": 0.86,
+"eff_eo": 0.428,
+"g": 486,
+"twh": 1.6
+},
+"oil": {
+"chp_share": 0.49,
+"eff_eo": 0.286,
+"g": 833,
+"twh": 0.38
+}
+},
+"2003": {
+"coal": {
+"chp_share": 0.29,
+"eff_eo": 0.35,
+"g": 982,
+"twh": 50.78
+},
+"gas": {
+"chp_share": 0.87,
+"eff_eo": 0.46,
+"g": 468,
+"twh": 1.58
+},
+"oil": {
+"chp_share": 0.53,
+"eff_eo": 0.284,
+"g": 831,
+"twh": 0.37
+}
+},
+"2004": {
+"coal": {
+"chp_share": 0.31,
+"eff_eo": 0.344,
+"g": 993,
+"twh": 50.31
+},
+"gas": {
+"chp_share": 0.87,
+"eff_eo": 0.374,
+"g": 511,
+"twh": 1.54
+},
+"oil": {
+"chp_share": 0.52,
+"eff_eo": 0.33,
+"g": 746,
+"twh": 0.35
+}
+},
+"2005": {
+"coal": {
+"chp_share": 0.31,
+"eff_eo": 0.338,
+"g": 1019,
+"twh": 49.52
+},
+"gas": {
+"chp_share": 0.88,
+"eff_eo": 0.369,
+"g": 494,
+"twh": 1.47
+},
+"oil": {
+"chp_share": 0.48,
+"eff_eo": 0.349,
+"g": 730,
+"twh": 0.33
+}
+},
+"2006": {
+"coal": {
+"chp_share": 0.31,
+"eff_eo": 0.333,
+"g": 1031,
+"twh": 49.65
+},
+"gas": {
+"chp_share": 0.87,
+"eff_eo": 0.444,
+"g": 473,
+"twh": 1.57
+},
+"oil": {
+"chp_share": 0.52,
+"eff_eo": 0.486,
+"g": 665,
+"twh": 0.26
+}
+},
+"2007": {
+"coal": {
+"chp_share": 0.27,
+"eff_eo": 0.34,
+"g": 1011,
+"twh": 53.79
+},
+"gas": {
+"chp_share": 0.96,
+"eff_eo": null,
+"g": 429,
+"twh": 1.37
+},
+"oil": {
+"chp_share": 0.77,
+"eff_eo": null,
+"g": 837,
+"twh": 0.12
+}
+},
+"2008": {
+"coal": {
+"chp_share": 0.32,
+"eff_eo": 0.333,
+"g": 1024,
+"twh": 48.78
+},
+"gas": {
+"chp_share": 0.96,
+"eff_eo": null,
+"g": 467,
+"twh": 1.02
+},
+"oil": {
+"chp_share": 0.79,
+"eff_eo": null,
+"g": 906,
+"twh": 0.13
+}
+},
+"2009": {
+"coal": {
+"chp_share": 0.32,
+"eff_eo": 0.337,
+"g": 1017,
+"twh": 45.95
+},
+"gas": {
+"chp_share": 0.96,
+"eff_eo": null,
+"g": 483,
+"twh": 0.97
+},
+"oil": {
+"chp_share": 0.75,
+"eff_eo": null,
+"g": 926,
+"twh": 0.16
+}
+},
+"2010": {
+"coal": {
+"chp_share": 0.23,
+"eff_eo": 0.354,
+"g": 1007,
+"twh": 46.9
+},
+"gas": {
+"chp_share": 0.95,
+"eff_eo": null,
+"g": 407,
+"twh": 1.36
+},
+"oil": {
+"chp_share": 0.82,
+"eff_eo": null,
+"g": 587,
+"twh": 0.2
+}
+},
+"2011": {
+"coal": {
+"chp_share": 0.21,
+"eff_eo": 0.357,
+"g": 1003,
+"twh": 46.69
+},
+"gas": {
+"chp_share": 0.93,
+"eff_eo": null,
+"g": 416,
+"twh": 1.4
+},
+"oil": {
+"chp_share": 0.88,
+"eff_eo": null,
+"g": 584,
+"twh": 0.17
+}
+},
+"2012": {
+"coal": {
+"chp_share": 0.22,
+"eff_eo": 0.354,
+"g": 1006,
+"twh": 43.98
+},
+"gas": {
+"chp_share": 0.95,
+"eff_eo": null,
+"g": 400,
+"twh": 1.48
+},
+"oil": {
+"chp_share": 0.85,
+"eff_eo": null,
+"g": 574,
+"twh": 0.11
+}
+},
+"2013": {
+"coal": {
+"chp_share": 0.23,
+"eff_eo": 0.348,
+"g": 1005,
+"twh": 41.11
+},
+"gas": {
+"chp_share": 0.78,
+"eff_eo": 0.459,
+"g": 400,
+"twh": 2.02
+}
+},
+"2014": {
+"coal": {
+"chp_share": 0.19,
+"eff_eo": 0.355,
+"g": 1000,
+"twh": 40.73
+},
+"gas": {
+"chp_share": 0.89,
+"eff_eo": 0.45,
+"g": 392,
+"twh": 1.81
+},
+"oil": {
+"chp_share": 0.79,
+"eff_eo": null,
+"g": 569,
+"twh": 0.1
+}
+},
+"2015": {
+"coal": {
+"chp_share": 0.19,
+"eff_eo": 0.353,
+"g": 995,
+"twh": 41.14
+},
+"gas": {
+"chp_share": 0.74,
+"eff_eo": 0.482,
+"g": 395,
+"twh": 2.26
+}
+},
+"2016": {
+"coal": {
+"chp_share": 0.18,
+"eff_eo": 0.361,
+"g": 979,
+"twh": 41.97
+},
+"gas": {
+"chp_share": 0.5,
+"eff_eo": 0.555,
+"g": 369,
+"twh": 3.71
+}
+},
+"2017": {
+"coal": {
+"chp_share": 0.17,
+"eff_eo": 0.365,
+"g": 973,
+"twh": 41.44
+},
+"gas": {
+"chp_share": 0.53,
+"eff_eo": 0.553,
+"g": 365,
+"twh": 3.68
+},
+"oil": {
+"chp_share": 0.82,
+"eff_eo": null,
+"g": 543,
+"twh": 0.12
+}
+},
+"2018": {
+"coal": {
+"chp_share": 0.16,
+"eff_eo": 0.366,
+"g": 974,
+"twh": 41.2
+},
+"gas": {
+"chp_share": 0.52,
+"eff_eo": 0.554,
+"g": 362,
+"twh": 3.75
+},
+"oil": {
+"chp_share": 0.81,
+"eff_eo": null,
+"g": 503,
+"twh": 0.11
+}
+},
+"2019": {
+"coal": {
+"chp_share": 0.17,
+"eff_eo": 0.369,
+"g": 967,
+"twh": 37.34
+},
+"gas": {
+"chp_share": 0.35,
+"eff_eo": 0.567,
+"g": 356,
+"twh": 5.79
+},
+"oil": {
+"chp_share": 0.79,
+"eff_eo": null,
+"g": 537,
+"twh": 0.12
+}
+},
+"2020": {
+"coal": {
+"chp_share": 0.22,
+"eff_eo": 0.368,
+"g": 960,
+"twh": 31.01
+},
+"gas": {
+"chp_share": 0.32,
+"eff_eo": 0.548,
+"g": 364,
+"twh": 6.85
+}
+},
+"2021": {
+"coal": {
+"chp_share": 0.2,
+"eff_eo": 0.372,
+"g": 945,
+"twh": 34.18
+},
+"gas": {
+"chp_share": 0.33,
+"eff_eo": 0.525,
+"g": 376,
+"twh": 7.29
+}
+},
+"2022": {
+"coal": {
+"chp_share": 0.19,
+"eff_eo": 0.367,
+"g": 955,
+"twh": 36.88
+},
+"gas": {
+"chp_share": 0.51,
+"eff_eo": 0.555,
+"g": 357,
+"twh": 4.31
+}
+},
+"2023": {
+"coal": {
+"chp_share": 0.2,
+"eff_eo": 0.367,
+"g": 948,
+"twh": 29.94
+},
+"gas": {
+"chp_share": 0.53,
+"eff_eo": 0.545,
+"g": 364,
+"twh": 3.66
+}
+},
+"2024": {
+"coal": {
+"chp_share": 0.18,
+"eff_eo": 0.366,
+"g": 953,
+"twh": 26.53
+},
+"gas": {
+"chp_share": 0.52,
+"eff_eo": 0.521,
+"g": 370,
+"twh": 3.77
+}
+}
+},
+"DEU": {
+"2000": {
+"coal": {
+"chp_share": 0.0,
+"eff_eo": 0.405,
+"g": 869,
+"twh": 296.69
+},
+"gas": {
+"chp_share": 0.0,
+"eff_eo": 0.543,
+"g": 372,
+"twh": 52.49
+},
+"oil": {
+"chp_share": 0.0,
+"eff_eo": 0.437,
+"g": 645,
+"twh": 4.79
+}
+},
+"2001": {
+"coal": {
+"chp_share": 0.0,
+"eff_eo": 0.384,
+"g": 918,
+"twh": 293.73
+},
+"gas": {
+"chp_share": 0.0,
+"eff_eo": 0.503,
+"g": 402,
+"twh": 58.43
+},
+"oil": {
+"chp_share": 0.0,
+"eff_eo": 0.359,
+"g": 804,
+"twh": 4.76
+}
+},
+"2002": {
+"coal": {
+"chp_share": 0.0,
+"eff_eo": 0.39,
+"g": 906,
+"twh": 299.59
+},
+"gas": {
+"chp_share": 0.0,
+"eff_eo": 0.469,
+"g": 431,
+"twh": 54.51
+},
+"oil": {
+"chp_share": 0.0,
+"eff_eo": 0.485,
+"g": 607,
+"twh": 4.32
+}
+},
+"2003": {
+"coal": {
+"chp_share": 0.09,
+"eff_eo": 0.394,
+"g": 885,
+"twh": 304.73
+},
+"gas": {
+"chp_share": 0.69,
+"eff_eo": 0.424,
+"g": 407,
+"twh": 64.0
+},
+"oil": {
+"chp_share": 0.47,
+"eff_eo": 0.337,
+"g": 669,
+"twh": 10.11
+}
+},
+"2004": {
+"coal": {
+"chp_share": 0.09,
+"eff_eo": 0.394,
+"g": 884,
+"twh": 298.93
+},
+"gas": {
+"chp_share": 0.72,
+"eff_eo": 0.388,
+"g": 418,
+"twh": 64.17
+},
+"oil": {
+"chp_share": 0.4,
+"eff_eo": 0.354,
+"g": 683,
+"twh": 10.58
+}
+},
+"2005": {
+"coal": {
+"chp_share": 0.08,
+"eff_eo": 0.391,
+"g": 890,
+"twh": 288.14
+},
+"gas": {
+"chp_share": 0.69,
+"eff_eo": 0.423,
+"g": 401,
+"twh": 73.96
+},
+"oil": {
+"chp_share": 0.36,
+"eff_eo": 0.393,
+"g": 644,
+"twh": 12.0
+}
+},
+"2006": {
+"coal": {
+"chp_share": 0.07,
+"eff_eo": 0.386,
+"g": 900,
+"twh": 288.94
+},
+"gas": {
+"chp_share": 0.71,
+"eff_eo": 0.383,
+"g": 409,
+"twh": 76.76
+},
+"oil": {
+"chp_share": 0.37,
+"eff_eo": 0.4,
+"g": 620,
+"twh": 10.96
+}
+},
+"2007": {
+"coal": {
+"chp_share": 0.07,
+"eff_eo": 0.384,
+"g": 906,
+"twh": 297.11
+},
+"gas": {
+"chp_share": 0.67,
+"eff_eo": 0.428,
+"g": 397,
+"twh": 79.59
+},
+"oil": {
+"chp_share": 0.41,
+"eff_eo": 0.398,
+"g": 588,
+"twh": 10.01
+}
+},
+"2008": {
+"coal": {
+"chp_share": 0.07,
+"eff_eo": 0.39,
+"g": 893,
+"twh": 275.21
+},
+"gas": {
+"chp_share": 0.62,
+"eff_eo": 0.461,
+"g": 390,
+"twh": 90.28
+},
+"oil": {
+"chp_share": 0.36,
+"eff_eo": 0.388,
+"g": 635,
+"twh": 9.68
+}
+},
+"2009": {
+"coal": {
+"chp_share": 0.08,
+"eff_eo": 0.388,
+"g": 899,
+"twh": 253.44
+},
+"gas": {
+"chp_share": 0.65,
+"eff_eo": 0.452,
+"g": 394,
+"twh": 82.12
+},
+"oil": {
+"chp_share": 0.31,
+"eff_eo": 0.399,
+"g": 638,
+"twh": 10.07
+}
+},
+"2010": {
+"coal": {
+"chp_share": 0.09,
+"eff_eo": 0.392,
+"g": 886,
+"twh": 262.9
+},
+"gas": {
+"chp_share": 0.62,
+"eff_eo": 0.494,
+"g": 381,
+"twh": 90.35
+},
+"oil": {
+"chp_share": 0.33,
+"eff_eo": 0.442,
+"g": 576,
+"twh": 8.74
+}
+},
+"2011": {
+"coal": {
+"chp_share": 0.08,
+"eff_eo": 0.394,
+"g": 885,
+"twh": 262.47
+},
+"gas": {
+"chp_share": 0.63,
+"eff_eo": 0.526,
+"g": 373,
+"twh": 87.23
+},
+"oil": {
+"chp_share": 0.36,
+"eff_eo": 0.443,
+"g": 575,
+"twh": 7.16
+}
+},
+"2012": {
+"coal": {
+"chp_share": 0.08,
+"eff_eo": 0.386,
+"g": 904,
+"twh": 276.23
+},
+"gas": {
+"chp_share": 0.7,
+"eff_eo": 0.509,
+"g": 373,
+"twh": 77.6
+},
+"oil": {
+"chp_share": 0.38,
+"eff_eo": 0.394,
+"g": 606,
+"twh": 7.63
+}
+},
+"2013": {
+"coal": {
+"chp_share": 0.08,
+"eff_eo": 0.392,
+"g": 888,
+"twh": 288.2
+},
+"gas": {
+"chp_share": 0.77,
+"eff_eo": 0.515,
+"g": 368,
+"twh": 68.74
+},
+"oil": {
+"chp_share": 0.38,
+"eff_eo": 0.381,
+"g": 604,
+"twh": 7.2
+}
+},
+"2014": {
+"coal": {
+"chp_share": 0.07,
+"eff_eo": 0.392,
+"g": 891,
+"twh": 274.41
+},
+"gas": {
+"chp_share": 0.84,
+"eff_eo": 0.493,
+"g": 368,
+"twh": 62.27
+},
+"oil": {
+"chp_share": 0.45,
+"eff_eo": 0.324,
+"g": 654,
+"twh": 5.66
+}
+},
+"2015": {
+"coal": {
+"chp_share": 0.07,
+"eff_eo": 0.398,
+"g": 878,
+"twh": 272.2
+},
+"gas": {
+"chp_share": 0.86,
+"eff_eo": 0.493,
+"g": 364,
+"twh": 63.02
+},
+"oil": {
+"chp_share": 0.41,
+"eff_eo": 0.362,
+"g": 611,
+"twh": 6.21
+}
+},
+"2016": {
+"coal": {
+"chp_share": 0.07,
+"eff_eo": 0.397,
+"g": 880,
+"twh": 261.75
+},
+"gas": {
+"chp_share": 0.77,
+"eff_eo": 0.531,
+"g": 362,
+"twh": 82.29
+},
+"oil": {
+"chp_share": 0.45,
+"eff_eo": 0.358,
+"g": 614,
+"twh": 5.85
+}
+},
+"2017": {
+"coal": {
+"chp_share": 0.09,
+"eff_eo": 0.402,
+"g": 870,
+"twh": 241.25
+},
+"gas": {
+"chp_share": 0.76,
+"eff_eo": 0.524,
+"g": 361,
+"twh": 87.69
+},
+"oil": {
+"chp_share": 0.44,
+"eff_eo": 0.337,
+"g": 637,
+"twh": 5.57
+}
+},
+"2018": {
+"coal": {
+"chp_share": 0.08,
+"eff_eo": 0.401,
+"g": 872,
+"twh": 228.16
+},
+"gas": {
+"chp_share": 0.76,
+"eff_eo": 0.466,
+"g": 367,
+"twh": 83.42
+},
+"oil": {
+"chp_share": 0.45,
+"eff_eo": 0.393,
+"g": 591,
+"twh": 5.19
+}
+},
+"2019": {
+"coal": {
+"chp_share": 0.09,
+"eff_eo": 0.397,
+"g": 878,
+"twh": 171.45
+},
+"gas": {
+"chp_share": 0.7,
+"eff_eo": 0.497,
+"g": 366,
+"twh": 90.75
+},
+"oil": {
+"chp_share": 0.46,
+"eff_eo": 0.377,
+"g": 600,
+"twh": 4.78
+}
+},
+"2020": {
+"coal": {
+"chp_share": 0.1,
+"eff_eo": 0.392,
+"g": 888,
+"twh": 134.59
+},
+"gas": {
+"chp_share": 0.66,
+"eff_eo": 0.493,
+"g": 369,
+"twh": 96.28
+},
+"oil": {
+"chp_share": 0.45,
+"eff_eo": 0.357,
+"g": 631,
+"twh": 4.69
+}
+},
+"2021": {
+"coal": {
+"chp_share": 0.09,
+"eff_eo": 0.398,
+"g": 877,
+"twh": 164.65
+},
+"gas": {
+"chp_share": 0.74,
+"eff_eo": 0.479,
+"g": 362,
+"twh": 97.03
+},
+"oil": {
+"chp_share": 0.46,
+"eff_eo": 0.37,
+"g": 595,
+"twh": 4.56
+}
+},
+"2022": {
+"coal": {
+"chp_share": 0.08,
+"eff_eo": 0.401,
+"g": 872,
+"twh": 179.95
+},
+"gas": {
+"chp_share": 0.71,
+"eff_eo": 0.511,
+"g": 369,
+"twh": 83.6
+},
+"oil": {
+"chp_share": 0.51,
+"eff_eo": 0.373,
+"g": 549,
+"twh": 5.24
+}
+},
+"2023": {
+"coal": {
+"chp_share": 0.08,
+"eff_eo": 0.391,
+"g": 895,
+"twh": 124.79
+},
+"gas": {
+"chp_share": 0.75,
+"eff_eo": 0.513,
+"g": 380,
+"twh": 84.53
+},
+"oil": {
+"chp_share": 0.48,
+"eff_eo": 0.356,
+"g": 604,
+"twh": 5.37
+}
+},
+"2024": {
+"coal": {
+"chp_share": 0.08,
+"eff_eo": 0.39,
+"g": 901,
+"twh": 105.76
+},
+"gas": {
+"chp_share": 0.73,
+"eff_eo": 0.505,
+"g": 381,
+"twh": 86.22
+},
+"oil": {
+"chp_share": 0.44,
+"eff_eo": 0.379,
+"g": 596,
+"twh": 4.47
+}
+}
+},
+"DNK": {
+"2000": {
+"coal": {
+"chp_share": 0.85,
+"eff_eo": 0.429,
+"g": 683,
+"twh": 16.67
+},
+"gas": {
+"chp_share": 1.0,
+"eff_eo": null,
+"g": 367,
+"twh": 8.77
+},
+"oil": {
+"chp_share": 0.99,
+"eff_eo": null,
+"g": 961,
+"twh": 4.44
+}
+},
+"2001": {
+"coal": {
+"chp_share": 0.92,
+"eff_eo": 0.426,
+"g": 681,
+"twh": 17.82
+},
+"gas": {
+"chp_share": 1.0,
+"eff_eo": null,
+"g": 363,
+"twh": 9.27
+},
+"oil": {
+"chp_share": 0.99,
+"eff_eo": null,
+"g": 913,
+"twh": 4.18
+}
+},
+"2002": {
+"coal": {
+"chp_share": 0.94,
+"eff_eo": 0.418,
+"g": 692,
+"twh": 18.26
+},
+"gas": {
+"chp_share": 1.0,
+"eff_eo": null,
+"g": 364,
+"twh": 9.59
+},
+"oil": {
+"chp_share": 0.99,
+"eff_eo": null,
+"g": 834,
+"twh": 4.01
+}
+},
+"2003": {
+"coal": {
+"chp_share": 1.0,
+"eff_eo": null,
+"g": 731,
+"twh": 25.31
+},
+"gas": {
+"chp_share": 1.0,
+"eff_eo": null,
+"g": 362,
+"twh": 9.76
+},
+"oil": {
+"chp_share": 0.94,
+"eff_eo": 0.255,
+"g": 590,
+"twh": 2.35
+}
+},
+"2004": {
+"coal": {
+"chp_share": 1.0,
+"eff_eo": null,
+"g": 707,
+"twh": 18.67
+},
+"gas": {
+"chp_share": 1.0,
+"eff_eo": null,
+"g": 362,
+"twh": 9.94
+},
+"oil": {
+"chp_share": 0.97,
+"eff_eo": null,
+"g": 568,
+"twh": 1.64
+}
+},
+"2005": {
+"coal": {
+"chp_share": 1.0,
+"eff_eo": null,
+"g": 695,
+"twh": 15.46
+},
+"gas": {
+"chp_share": 1.0,
+"eff_eo": null,
+"g": 359,
+"twh": 8.78
+},
+"oil": {
+"chp_share": 0.99,
+"eff_eo": null,
+"g": 562,
+"twh": 1.38
+}
+},
+"2006": {
+"coal": {
+"chp_share": 1.0,
+"eff_eo": null,
+"g": 730,
+"twh": 24.57
+},
+"gas": {
+"chp_share": 1.0,
+"eff_eo": null,
+"g": 358,
+"twh": 9.4
+},
+"oil": {
+"chp_share": 0.98,
+"eff_eo": null,
+"g": 560,
+"twh": 1.62
+}
+},
+"2007": {
+"coal": {
+"chp_share": 1.0,
+"eff_eo": null,
+"g": 729,
+"twh": 19.89
+},
+"gas": {
+"chp_share": 1.0,
+"eff_eo": null,
+"g": 358,
+"twh": 7.04
+},
+"oil": {
+"chp_share": 0.94,
+"eff_eo": null,
+"g": 574,
+"twh": 1.29
+}
+},
+"2008": {
+"coal": {
+"chp_share": 1.0,
+"eff_eo": null,
+"g": 716,
+"twh": 17.46
+},
+"gas": {
+"chp_share": 1.0,
+"eff_eo": null,
+"g": 357,
+"twh": 7.08
+},
+"oil": {
+"chp_share": 0.95,
+"eff_eo": null,
+"g": 563,
+"twh": 1.12
+}
+},
+"2009": {
+"coal": {
+"chp_share": 1.0,
+"eff_eo": null,
+"g": 707,
+"twh": 17.69
+},
+"gas": {
+"chp_share": 1.0,
+"eff_eo": null,
+"g": 358,
+"twh": 6.67
+},
+"oil": {
+"chp_share": 0.95,
+"eff_eo": null,
+"g": 582,
+"twh": 1.17
+}
+},
+"2010": {
+"coal": {
+"chp_share": 1.0,
+"eff_eo": null,
+"g": 697,
+"twh": 17.01
+},
+"gas": {
+"chp_share": 1.0,
+"eff_eo": null,
+"g": 350,
+"twh": 7.91
+},
+"oil": {
+"chp_share": 0.88,
+"eff_eo": null,
+"g": 679,
+"twh": 0.77
+}
+},
+"2011": {
+"coal": {
+"chp_share": 1.0,
+"eff_eo": null,
+"g": 694,
+"twh": 13.98
+},
+"gas": {
+"chp_share": 1.0,
+"eff_eo": null,
+"g": 349,
+"twh": 5.84
+},
+"oil": {
+"chp_share": 0.85,
+"eff_eo": null,
+"g": 649,
+"twh": 0.45
+}
+},
+"2012": {
+"coal": {
+"chp_share": 1.0,
+"eff_eo": null,
+"g": 669,
+"twh": 10.54
+},
+"gas": {
+"chp_share": 1.0,
+"eff_eo": null,
+"g": 361,
+"twh": 4.19
+},
+"oil": {
+"chp_share": 0.85,
+"eff_eo": null,
+"g": 626,
+"twh": 0.4
+}
+},
+"2013": {
+"coal": {
+"chp_share": 1.0,
+"eff_eo": null,
+"g": 676,
+"twh": 14.29
+},
+"gas": {
+"chp_share": 1.0,
+"eff_eo": null,
+"g": 361,
+"twh": 3.42
+},
+"oil": {
+"chp_share": 0.85,
+"eff_eo": null,
+"g": 721,
+"twh": 0.35
+}
+},
+"2014": {
+"coal": {
+"chp_share": 1.0,
+"eff_eo": null,
+"g": 687,
+"twh": 11.06
+},
+"gas": {
+"chp_share": 1.0,
+"eff_eo": null,
+"g": 363,
+"twh": 2.1
+},
+"oil": {
+"chp_share": 0.93,
+"eff_eo": null,
+"g": 618,
+"twh": 0.32
+}
+},
+"2015": {
+"coal": {
+"chp_share": 1.0,
+"eff_eo": null,
+"g": 658,
+"twh": 7.11
+},
+"gas": {
+"chp_share": 1.0,
+"eff_eo": null,
+"g": 372,
+"twh": 1.82
+},
+"oil": {
+"chp_share": 0.96,
+"eff_eo": null,
+"g": 590,
+"twh": 0.32
+}
+},
+"2016": {
+"coal": {
+"chp_share": 1.0,
+"eff_eo": null,
+"g": 663,
+"twh": 8.87
+},
+"gas": {
+"chp_share": 1.0,
+"eff_eo": null,
+"g": 354,
+"twh": 2.25
+},
+"oil": {
+"chp_share": 0.96,
+"eff_eo": null,
+"g": 563,
+"twh": 0.32
+}
+},
+"2017": {
+"coal": {
+"chp_share": 1.0,
+"eff_eo": null,
+"g": 671,
+"twh": 6.21
+},
+"gas": {
+"chp_share": 1.0,
+"eff_eo": null,
+"g": 360,
+"twh": 2.02
+},
+"oil": {
+"chp_share": 0.92,
+"eff_eo": null,
+"g": 589,
+"twh": 0.28
+}
+},
+"2018": {
+"coal": {
+"chp_share": 1.0,
+"eff_eo": null,
+"g": 683,
+"twh": 6.57
+},
+"gas": {
+"chp_share": 1.0,
+"eff_eo": null,
+"g": 348,
+"twh": 2.07
+},
+"oil": {
+"chp_share": 0.95,
+"eff_eo": null,
+"g": 595,
+"twh": 0.26
+}
+},
+"2019": {
+"coal": {
+"chp_share": 1.0,
+"eff_eo": null,
+"g": 653,
+"twh": 3.31
+},
+"gas": {
+"chp_share": 1.0,
+"eff_eo": null,
+"g": 345,
+"twh": 2.1
+},
+"oil": {
+"chp_share": 0.92,
+"eff_eo": null,
+"g": 603,
+"twh": 0.24
+}
+},
+"2020": {
+"coal": {
+"chp_share": 1.0,
+"eff_eo": null,
+"g": 690,
+"twh": 3.06
+},
+"gas": {
+"chp_share": 1.0,
+"eff_eo": null,
+"g": 353,
+"twh": 1.18
+},
+"oil": {
+"chp_share": 0.93,
+"eff_eo": null,
+"g": 589,
+"twh": 0.26
+}
+},
+"2021": {
+"coal": {
+"chp_share": 1.0,
+"eff_eo": null,
+"g": 680,
+"twh": 4.37
+},
+"gas": {
+"chp_share": 1.0,
+"eff_eo": null,
+"g": 342,
+"twh": 1.54
+},
+"oil": {
+"chp_share": 0.95,
+"eff_eo": null,
+"g": 583,
+"twh": 0.26
+}
+},
+"2022": {
+"coal": {
+"chp_share": 1.0,
+"eff_eo": null,
+"g": 670,
+"twh": 4.43
+},
+"gas": {
+"chp_share": 1.0,
+"eff_eo": null,
+"g": 330,
+"twh": 1.02
+},
+"oil": {
+"chp_share": 0.9,
+"eff_eo": null,
+"g": 587,
+"twh": 0.33
+}
+},
+"2023": {
+"coal": {
+"chp_share": 1.0,
+"eff_eo": null,
+"g": 652,
+"twh": 2.53
+},
+"gas": {
+"chp_share": 1.0,
+"eff_eo": null,
+"g": 339,
+"twh": 1.0
+},
+"oil": {
+"chp_share": 0.98,
+"eff_eo": null,
+"g": 568,
+"twh": 0.24
+}
+},
+"2024": {
+"coal": {
+"chp_share": 1.0,
+"eff_eo": null,
+"g": 660,
+"twh": 1.75
+},
+"gas": {
+"chp_share": 1.0,
+"eff_eo": null,
+"g": 343,
+"twh": 0.91
+},
+"oil": {
+"chp_share": 0.95,
+"eff_eo": null,
+"g": 570,
+"twh": 0.22
+}
+}
+},
+"ESP": {
+"2000": {
+"coal": {
+"chp_share": 0.01,
+"eff_eo": 0.372,
+"g": 919,
+"twh": 79.09
+},
+"gas": {
+"chp_share": 0.82,
+"eff_eo": 0.43,
+"g": 313,
+"twh": 20.18
+},
+"oil": {
+"chp_share": 0.37,
+"eff_eo": 0.352,
+"g": 643,
+"twh": 22.58
+}
+},
+"2001": {
+"coal": {
+"chp_share": 0.0,
+"eff_eo": 0.373,
+"g": 918,
+"twh": 70.27
+},
+"gas": {
+"chp_share": 0.81,
+"eff_eo": 0.423,
+"g": 283,
+"twh": 23.36
+},
+"oil": {
+"chp_share": 0.33,
+"eff_eo": 0.346,
+"g": 671,
+"twh": 24.63
+}
+},
+"2002": {
+"coal": {
+"chp_share": 0.01,
+"eff_eo": 0.372,
+"g": 920,
+"twh": 81.18
+},
+"gas": {
+"chp_share": 0.68,
+"eff_eo": 0.445,
+"g": 326,
+"twh": 32.39
+},
+"oil": {
+"chp_share": 0.29,
+"eff_eo": 0.358,
+"g": 667,
+"twh": 28.59
+}
+},
+"2003": {
+"coal": {
+"chp_share": 0.01,
+"eff_eo": 0.371,
+"g": 921,
+"twh": 74.72
+},
+"gas": {
+"chp_share": 0.55,
+"eff_eo": 0.529,
+"g": 318,
+"twh": 39.37
+},
+"oil": {
+"chp_share": 0.35,
+"eff_eo": 0.349,
+"g": 658,
+"twh": 24.0
+}
+},
+"2004": {
+"coal": {
+"chp_share": 0.01,
+"eff_eo": 0.383,
+"g": 895,
+"twh": 79.11
+},
+"gas": {
+"chp_share": 0.43,
+"eff_eo": 0.543,
+"g": 326,
+"twh": 55.46
+},
+"oil": {
+"chp_share": 0.34,
+"eff_eo": 0.345,
+"g": 673,
+"twh": 23.84
+}
+},
+"2005": {
+"coal": {
+"chp_share": 0.01,
+"eff_eo": 0.385,
+"g": 891,
+"twh": 79.05
+},
+"gas": {
+"chp_share": 0.32,
+"eff_eo": 0.581,
+"g": 321,
+"twh": 79.01
+},
+"oil": {
+"chp_share": 0.29,
+"eff_eo": 0.338,
+"g": 710,
+"twh": 24.42
+}
+},
+"2006": {
+"coal": {
+"chp_share": 0.0,
+"eff_eo": 0.368,
+"g": 934,
+"twh": 66.74
+},
+"gas": {
+"chp_share": 0.26,
+"eff_eo": 0.541,
+"g": 358,
+"twh": 90.57
+},
+"oil": {
+"chp_share": 0.28,
+"eff_eo": 0.402,
+"g": 614,
+"twh": 23.83
+}
+},
+"2007": {
+"coal": {
+"chp_share": 0.0,
+"eff_eo": 0.373,
+"g": 920,
+"twh": 72.8
+},
+"gas": {
+"chp_share": 0.27,
+"eff_eo": 0.564,
+"g": 341,
+"twh": 94.8
+},
+"oil": {
+"chp_share": 0.21,
+"eff_eo": 0.348,
+"g": 736,
+"twh": 18.51
+}
+},
+"2008": {
+"coal": {
+"chp_share": 0.0,
+"eff_eo": 0.386,
+"g": 885,
+"twh": 48.71
+},
+"gas": {
+"chp_share": 0.21,
+"eff_eo": 0.552,
+"g": 351,
+"twh": 120.8
+},
+"oil": {
+"chp_share": 0.25,
+"eff_eo": 0.345,
+"g": 726,
+"twh": 18.0
+}
+},
+"2009": {
+"coal": {
+"chp_share": 0.01,
+"eff_eo": 0.382,
+"g": 893,
+"twh": 35.91
+},
+"gas": {
+"chp_share": 0.23,
+"eff_eo": 0.544,
+"g": 355,
+"twh": 107.75
+},
+"oil": {
+"chp_share": 0.24,
+"eff_eo": 0.379,
+"g": 678,
+"twh": 19.24
+}
+},
+"2010": {
+"coal": {
+"chp_share": 0.01,
+"eff_eo": 0.39,
+"g": 872,
+"twh": 25.33
+},
+"gas": {
+"chp_share": 0.25,
+"eff_eo": 0.537,
+"g": 362,
+"twh": 94.85
+},
+"oil": {
+"chp_share": 0.21,
+"eff_eo": 0.381,
+"g": 684,
+"twh": 16.56
+}
+},
+"2011": {
+"coal": {
+"chp_share": 0.01,
+"eff_eo": 0.379,
+"g": 904,
+"twh": 43.98
+},
+"gas": {
+"chp_share": 0.31,
+"eff_eo": 0.535,
+"g": 360,
+"twh": 85.51
+},
+"oil": {
+"chp_share": 0.17,
+"eff_eo": 0.364,
+"g": 724,
+"twh": 14.69
+}
+},
+"2012": {
+"coal": {
+"chp_share": 0.01,
+"eff_eo": 0.375,
+"g": 913,
+"twh": 55.07
+},
+"gas": {
+"chp_share": 0.37,
+"eff_eo": 0.524,
+"g": 357,
+"twh": 73.31
+},
+"oil": {
+"chp_share": 0.16,
+"eff_eo": 0.378,
+"g": 720,
+"twh": 15.32
+}
+},
+"2013": {
+"coal": {
+"chp_share": 0.01,
+"eff_eo": 0.375,
+"g": 911,
+"twh": 39.94
+},
+"gas": {
+"chp_share": 0.53,
+"eff_eo": 0.504,
+"g": 347,
+"twh": 57.54
+},
+"oil": {
+"chp_share": 0.15,
+"eff_eo": 0.403,
+"g": 659,
+"twh": 13.76
+}
+},
+"2014": {
+"coal": {
+"chp_share": 0.01,
+"eff_eo": 0.367,
+"g": 929,
+"twh": 43.81
+},
+"gas": {
+"chp_share": 0.5,
+"eff_eo": 0.507,
+"g": 346,
+"twh": 47.27
+},
+"oil": {
+"chp_share": 0.19,
+"eff_eo": 0.374,
+"g": 713,
+"twh": 14.12
+}
+},
+"2015": {
+"coal": {
+"chp_share": 0.01,
+"eff_eo": 0.371,
+"g": 919,
+"twh": 51.37
+},
+"gas": {
+"chp_share": 0.46,
+"eff_eo": 0.464,
+"g": 370,
+"twh": 52.5
+},
+"oil": {
+"chp_share": 0.2,
+"eff_eo": 0.4,
+"g": 698,
+"twh": 17.24
+}
+},
+"2016": {
+"coal": {
+"chp_share": 0.01,
+"eff_eo": 0.358,
+"g": 952,
+"twh": 36.43
+},
+"gas": {
+"chp_share": 0.47,
+"eff_eo": 0.477,
+"g": 360,
+"twh": 52.82
+},
+"oil": {
+"chp_share": 0.2,
+"eff_eo": 0.393,
+"g": 680,
+"twh": 16.92
+}
+},
+"2017": {
+"coal": {
+"chp_share": 0.01,
+"eff_eo": 0.357,
+"g": 953,
+"twh": 45.13
+},
+"gas": {
+"chp_share": 0.42,
+"eff_eo": 0.486,
+"g": 364,
+"twh": 64.04
+},
+"oil": {
+"chp_share": 0.22,
+"eff_eo": 0.383,
+"g": 674,
+"twh": 15.77
+}
+},
+"2018": {
+"coal": {
+"chp_share": 0.01,
+"eff_eo": 0.342,
+"g": 993,
+"twh": 37.34
+},
+"gas": {
+"chp_share": 0.48,
+"eff_eo": 0.475,
+"g": 364,
+"twh": 58.0
+},
+"oil": {
+"chp_share": 0.23,
+"eff_eo": 0.383,
+"g": 663,
+"twh": 14.5
+}
+},
+"2019": {
+"coal": {
+"chp_share": 0.02,
+"eff_eo": 0.335,
+"g": 1008,
+"twh": 12.86
+},
+"gas": {
+"chp_share": 0.35,
+"eff_eo": 0.517,
+"g": 358,
+"twh": 83.7
+},
+"oil": {
+"chp_share": 0.24,
+"eff_eo": 0.385,
+"g": 641,
+"twh": 12.88
+}
+},
+"2020": {
+"coal": {
+"chp_share": 0.04,
+"eff_eo": 0.317,
+"g": 1049,
+"twh": 5.52
+},
+"gas": {
+"chp_share": 0.39,
+"eff_eo": 0.508,
+"g": 359,
+"twh": 69.74
+},
+"oil": {
+"chp_share": 0.23,
+"eff_eo": 0.393,
+"g": 633,
+"twh": 10.7
+}
+},
+"2021": {
+"coal": {
+"chp_share": 0.05,
+"eff_eo": 0.356,
+"g": 932,
+"twh": 4.86
+},
+"gas": {
+"chp_share": 0.4,
+"eff_eo": 0.505,
+"g": 360,
+"twh": 71.5
+},
+"oil": {
+"chp_share": 0.2,
+"eff_eo": 0.395,
+"g": 635,
+"twh": 10.04
+}
+},
+"2022": {
+"coal": {
+"chp_share": 0.03,
+"eff_eo": 0.371,
+"g": 903,
+"twh": 7.86
+},
+"gas": {
+"chp_share": 0.22,
+"eff_eo": 0.513,
+"g": 372,
+"twh": 85.97
+},
+"oil": {
+"chp_share": 0.19,
+"eff_eo": 0.392,
+"g": 641,
+"twh": 10.59
+}
+},
+"2023": {
+"coal": {
+"chp_share": 0.05,
+"eff_eo": 0.356,
+"g": 927,
+"twh": 3.62
+},
+"gas": {
+"chp_share": 0.31,
+"eff_eo": 0.494,
+"g": 376,
+"twh": 64.27
+},
+"oil": {
+"chp_share": 0.07,
+"eff_eo": 0.388,
+"g": 678,
+"twh": 9.29
+}
+},
+"2024": {
+"coal": {
+"chp_share": 0.05,
+"eff_eo": 0.349,
+"g": 949,
+"twh": 2.58
+},
+"gas": {
+"chp_share": 0.36,
+"eff_eo": 0.488,
+"g": 374,
+"twh": 52.33
+},
+"oil": {
+"chp_share": 0.07,
+"eff_eo": 0.391,
+"g": 674,
+"twh": 9.12
+}
+}
+},
+"EST": {
+"2000": {
+"gas": {
+"chp_share": 1.0,
+"eff_eo": null,
+"g": 372,
+"twh": 0.6
+},
+"oil_shale": {
+"chp_share": 0.07,
+"eff_eo": 0.329,
+"g": 1173,
+"twh": 7.66
+}
+},
+"2001": {
+"gas": {
+"chp_share": 0.97,
+"eff_eo": null,
+"g": 376,
+"twh": 0.6
+},
+"oil_shale": {
+"chp_share": 0.07,
+"eff_eo": 0.343,
+"g": 1128,
+"twh": 7.63
+}
+},
+"2002": {
+"gas": {
+"chp_share": 0.94,
+"eff_eo": null,
+"g": 384,
+"twh": 0.53
+},
+"oil_shale": {
+"chp_share": 0.05,
+"eff_eo": 0.355,
+"g": 1092,
+"twh": 7.65
+}
+},
+"2003": {
+"gas": {
+"chp_share": 0.99,
+"eff_eo": null,
+"g": 372,
+"twh": 0.5
+},
+"oil_shale": {
+"chp_share": 0.05,
+"eff_eo": 0.346,
+"g": 1100,
+"twh": 9.29
+}
+},
+"2004": {
+"gas": {
+"chp_share": 1.0,
+"eff_eo": null,
+"g": 370,
+"twh": 0.49
+},
+"oil_shale": {
+"chp_share": 0.05,
+"eff_eo": 0.377,
+"g": 1053,
+"twh": 9.5
+}
+},
+"2005": {
+"gas": {
+"chp_share": 1.0,
+"eff_eo": null,
+"g": 363,
+"twh": 0.54
+},
+"oil_shale": {
+"chp_share": 0.04,
+"eff_eo": 0.353,
+"g": 1094,
+"twh": 9.29
+}
+},
+"2006": {
+"gas": {
+"chp_share": 1.0,
+"eff_eo": null,
+"g": 360,
+"twh": 0.54
+},
+"oil_shale": {
+"chp_share": 0.04,
+"eff_eo": 0.358,
+"g": 1075,
+"twh": 8.77
+}
+},
+"2007": {
+"gas": {
+"chp_share": 1.0,
+"eff_eo": null,
+"g": 363,
+"twh": 0.34
+},
+"oil_shale": {
+"chp_share": 0.04,
+"eff_eo": 0.369,
+"g": 1071,
+"twh": 11.4
+}
+},
+"2008": {
+"gas": {
+"chp_share": 1.0,
+"eff_eo": null,
+"g": 347,
+"twh": 0.42
+},
+"oil_shale": {
+"chp_share": 0.04,
+"eff_eo": 0.353,
+"g": 1092,
+"twh": 9.63
+}
+},
+"2009": {
+"gas": {
+"chp_share": 1.0,
+"eff_eo": null,
+"g": 448,
+"twh": 0.11
+},
+"oil_shale": {
+"chp_share": 0.04,
+"eff_eo": 0.343,
+"g": 1113,
+"twh": 7.62
+}
+},
+"2010": {
+"coal": {
+"chp_share": 1.0,
+"eff_eo": null,
+"g": 688,
+"twh": 0.12
+},
+"gas": {
+"chp_share": 1.0,
+"eff_eo": null,
+"g": 372,
+"twh": 0.3
+},
+"oil_shale": {
+"chp_share": 0.03,
+"eff_eo": 0.339,
+"g": 1133,
+"twh": 11.04
+}
+},
+"2011": {
+"gas": {
+"chp_share": 1.0,
+"eff_eo": null,
+"g": 366,
+"twh": 0.25
+},
+"oil_shale": {
+"chp_share": 0.02,
+"eff_eo": 0.334,
+"g": 1151,
+"twh": 10.9
+}
+},
+"2012": {
+"gas": {
+"chp_share": 1.0,
+"eff_eo": null,
+"g": 347,
+"twh": 0.13
+},
+"oil_shale": {
+"chp_share": 0.02,
+"eff_eo": 0.341,
+"g": 1127,
+"twh": 9.7
+}
+},
+"2013": {
+"oil": {
+"chp_share": 0.01,
+"eff_eo": 0.547,
+"g": 515,
+"twh": 0.13
+},
+"oil_shale": {
+"chp_share": 0.03,
+"eff_eo": 0.343,
+"g": 1119,
+"twh": 11.41
+}
+},
+"2014": {
+"oil_shale": {
+"chp_share": 0.03,
+"eff_eo": 0.336,
+"g": 1137,
+"twh": 10.3
+}
+},
+"2015": {
+"oil_shale": {
+"chp_share": 0.03,
+"eff_eo": 0.339,
+"g": 1127,
+"twh": 7.89
+}
+},
+"2016": {
+"oil": {
+"chp_share": 0.01,
+"eff_eo": 0.581,
+"g": 481,
+"twh": 0.26
+},
+"oil_shale": {
+"chp_share": 0.02,
+"eff_eo": 0.355,
+"g": 1078,
+"twh": 9.62
+}
+},
+"2017": {
+"coal": {
+"chp_share": 0.65,
+"eff_eo": null,
+"g": 804,
+"twh": 0.13
+},
+"oil": {
+"chp_share": 0.02,
+"eff_eo": 0.36,
+"g": 772,
+"twh": 0.12
+},
+"oil_shale": {
+"chp_share": 0.02,
+"eff_eo": 0.347,
+"g": 1105,
+"twh": 9.91
+}
+},
+"2018": {
+"oil_shale": {
+"chp_share": 0.02,
+"eff_eo": 0.364,
+"g": 1054,
+"twh": 9.38
+}
+},
+"2019": {
+"oil_shale": {
+"chp_share": 0.04,
+"eff_eo": 0.364,
+"g": 1049,
+"twh": 4.3
+}
+},
+"2020": {
+"oil_shale": {
+"chp_share": 0.05,
+"eff_eo": 0.356,
+"g": 1077,
+"twh": 2.23
+}
+},
+"2021": {
+"oil_shale": {
+"chp_share": 0.05,
+"eff_eo": 0.356,
+"g": 1077,
+"twh": 3.44
+}
+},
+"2022": {
+"oil_shale": {
+"chp_share": 0.04,
+"eff_eo": 0.362,
+"g": 1057,
+"twh": 5.08
+}
+},
+"2023": {
+"oil_shale": {
+"chp_share": 0.08,
+"eff_eo": 0.34,
+"g": 1118,
+"twh": 1.97
+}
+},
+"2024": {
+"oil_shale": {
+"chp_share": 0.02,
+"eff_eo": 0.36,
+"g": 1071,
+"twh": 1.49
+}
+}
+},
+"FIN": {
+"2000": {
+"coal": {
+"chp_share": 0.55,
+"eff_eo": 0.411,
+"g": 748,
+"twh": 12.45
+},
+"gas": {
+"chp_share": 0.96,
+"eff_eo": 0.394,
+"g": 322,
+"twh": 10.13
+},
+"oil": {
+"chp_share": 0.83,
+"eff_eo": null,
+"g": 606,
+"twh": 0.59
+}
+},
+"2001": {
+"coal": {
+"chp_share": 0.46,
+"eff_eo": 0.412,
+"g": 779,
+"twh": 16.87
+},
+"gas": {
+"chp_share": 0.93,
+"eff_eo": 0.408,
+"g": 326,
+"twh": 11.69
+},
+"oil": {
+"chp_share": 0.76,
+"eff_eo": 0.301,
+"g": 662,
+"twh": 0.66
+}
+},
+"2002": {
+"coal": {
+"chp_share": 0.44,
+"eff_eo": 0.41,
+"g": 778,
+"twh": 19.31
+},
+"gas": {
+"chp_share": 0.93,
+"eff_eo": 0.401,
+"g": 330,
+"twh": 11.62
+},
+"oil": {
+"chp_share": 0.63,
+"eff_eo": 0.388,
+"g": 612,
+"twh": 0.89
+}
+},
+"2003": {
+"coal": {
+"chp_share": 0.32,
+"eff_eo": 0.411,
+"g": 794,
+"twh": 26.59
+},
+"gas": {
+"chp_share": 0.81,
+"eff_eo": 0.427,
+"g": 344,
+"twh": 13.85
+},
+"oil": {
+"chp_share": 0.57,
+"eff_eo": 0.32,
+"g": 681,
+"twh": 0.97
+}
+},
+"2004": {
+"coal": {
+"chp_share": 0.34,
+"eff_eo": 0.407,
+"g": 799,
+"twh": 23.04
+},
+"gas": {
+"chp_share": 0.89,
+"eff_eo": 0.42,
+"g": 333,
+"twh": 12.75
+},
+"oil": {
+"chp_share": 0.74,
+"eff_eo": 0.32,
+"g": 654,
+"twh": 0.61
+}
+},
+"2005": {
+"coal": {
+"chp_share": 0.67,
+"eff_eo": 0.398,
+"g": 749,
+"twh": 11.0
+},
+"gas": {
+"chp_share": 0.98,
+"eff_eo": 0.368,
+"g": 321,
+"twh": 11.23
+},
+"oil": {
+"chp_share": 0.75,
+"eff_eo": 0.314,
+"g": 661,
+"twh": 0.5
+}
+},
+"2006": {
+"coal": {
+"chp_share": 0.37,
+"eff_eo": 0.408,
+"g": 789,
+"twh": 23.0
+},
+"gas": {
+"chp_share": 0.85,
+"eff_eo": 0.431,
+"g": 337,
+"twh": 12.32
+},
+"oil": {
+"chp_share": 0.68,
+"eff_eo": 0.308,
+"g": 697,
+"twh": 0.48
+}
+},
+"2007": {
+"coal": {
+"chp_share": 0.39,
+"eff_eo": 0.425,
+"g": 770,
+"twh": 21.37
+},
+"gas": {
+"chp_share": 0.95,
+"eff_eo": 0.434,
+"g": 318,
+"twh": 10.56
+},
+"oil": {
+"chp_share": 0.65,
+"eff_eo": 0.355,
+"g": 663,
+"twh": 0.47
+}
+},
+"2008": {
+"coal": {
+"chp_share": 0.53,
+"eff_eo": 0.414,
+"g": 763,
+"twh": 13.72
+},
+"gas": {
+"chp_share": 0.96,
+"eff_eo": 0.408,
+"g": 320,
+"twh": 11.03
+},
+"oil": {
+"chp_share": 0.75,
+"eff_eo": 0.376,
+"g": 571,
+"twh": 0.65
+}
+},
+"2009": {
+"coal": {
+"chp_share": 0.49,
+"eff_eo": 0.421,
+"g": 751,
+"twh": 15.53
+},
+"gas": {
+"chp_share": 0.98,
+"eff_eo": 0.402,
+"g": 317,
+"twh": 9.79
+},
+"oil": {
+"chp_share": 0.59,
+"eff_eo": 0.393,
+"g": 595,
+"twh": 0.54
+}
+},
+"2010": {
+"coal": {
+"chp_share": 0.39,
+"eff_eo": 0.421,
+"g": 771,
+"twh": 20.83
+},
+"gas": {
+"chp_share": 0.98,
+"eff_eo": 0.368,
+"g": 316,
+"twh": 11.26
+},
+"oil": {
+"chp_share": 0.73,
+"eff_eo": 0.358,
+"g": 570,
+"twh": 0.48
+}
+},
+"2011": {
+"coal": {
+"chp_share": 0.48,
+"eff_eo": 0.409,
+"g": 772,
+"twh": 15.22
+},
+"gas": {
+"chp_share": 0.98,
+"eff_eo": 0.393,
+"g": 318,
+"twh": 9.44
+},
+"oil": {
+"chp_share": 0.69,
+"eff_eo": 0.34,
+"g": 587,
+"twh": 0.42
+}
+},
+"2012": {
+"coal": {
+"chp_share": 0.66,
+"eff_eo": 0.406,
+"g": 736,
+"twh": 10.78
+},
+"gas": {
+"chp_share": 0.99,
+"eff_eo": null,
+"g": 328,
+"twh": 6.73
+},
+"oil": {
+"chp_share": 0.6,
+"eff_eo": 0.326,
+"g": 672,
+"twh": 0.31
+}
+},
+"2013": {
+"coal": {
+"chp_share": 0.48,
+"eff_eo": 0.415,
+"g": 758,
+"twh": 13.86
+},
+"gas": {
+"chp_share": 0.98,
+"eff_eo": 0.396,
+"g": 316,
+"twh": 6.79
+},
+"oil": {
+"chp_share": 0.5,
+"eff_eo": 0.359,
+"g": 690,
+"twh": 0.23
+}
+},
+"2014": {
+"coal": {
+"chp_share": 0.57,
+"eff_eo": 0.413,
+"g": 743,
+"twh": 11.33
+},
+"gas": {
+"chp_share": 0.99,
+"eff_eo": null,
+"g": 310,
+"twh": 5.52
+},
+"oil": {
+"chp_share": 0.56,
+"eff_eo": 0.348,
+"g": 668,
+"twh": 0.24
+}
+},
+"2015": {
+"coal": {
+"chp_share": 0.72,
+"eff_eo": 0.398,
+"g": 728,
+"twh": 8.21
+},
+"gas": {
+"chp_share": 0.99,
+"eff_eo": null,
+"g": 304,
+"twh": 5.2
+},
+"oil": {
+"chp_share": 0.57,
+"eff_eo": null,
+"g": 667,
+"twh": 0.21
+}
+},
+"2016": {
+"coal": {
+"chp_share": 0.72,
+"eff_eo": 0.403,
+"g": 714,
+"twh": 9.88
+},
+"gas": {
+"chp_share": 0.99,
+"eff_eo": null,
+"g": 315,
+"twh": 3.74
+},
+"oil": {
+"chp_share": 0.54,
+"eff_eo": null,
+"g": 621,
+"twh": 0.2
+}
+},
+"2017": {
+"coal": {
+"chp_share": 0.8,
+"eff_eo": 0.395,
+"g": 704,
+"twh": 8.63
+},
+"gas": {
+"chp_share": 1.0,
+"eff_eo": null,
+"g": 319,
+"twh": 3.3
+},
+"oil": {
+"chp_share": 0.62,
+"eff_eo": null,
+"g": 658,
+"twh": 0.18
+}
+},
+"2018": {
+"coal": {
+"chp_share": 0.72,
+"eff_eo": 0.4,
+"g": 725,
+"twh": 9.27
+},
+"gas": {
+"chp_share": 0.97,
+"eff_eo": 0.417,
+"g": 323,
+"twh": 4.19
+},
+"oil": {
+"chp_share": 0.59,
+"eff_eo": 0.371,
+"g": 583,
+"twh": 0.27
+}
+},
+"2019": {
+"coal": {
+"chp_share": 0.84,
+"eff_eo": 0.377,
+"g": 704,
+"twh": 7.37
+},
+"gas": {
+"chp_share": 0.97,
+"eff_eo": 0.425,
+"g": 322,
+"twh": 3.85
+},
+"oil": {
+"chp_share": 0.57,
+"eff_eo": 0.383,
+"g": 557,
+"twh": 0.31
+}
+},
+"2020": {
+"coal": {
+"chp_share": 0.98,
+"eff_eo": null,
+"g": 695,
+"twh": 4.57
+},
+"gas": {
+"chp_share": 0.99,
+"eff_eo": null,
+"g": 321,
+"twh": 3.99
+},
+"oil": {
+"chp_share": 0.78,
+"eff_eo": null,
+"g": 610,
+"twh": 0.2
+}
+},
+"2021": {
+"coal": {
+"chp_share": 1.0,
+"eff_eo": null,
+"g": 690,
+"twh": 4.76
+},
+"gas": {
+"chp_share": 0.97,
+"eff_eo": 0.416,
+"g": 323,
+"twh": 3.83
+},
+"oil": {
+"chp_share": 0.73,
+"eff_eo": null,
+"g": 606,
+"twh": 0.17
+}
+},
+"2022": {
+"coal": {
+"chp_share": 0.94,
+"eff_eo": 0.417,
+"g": 700,
+"twh": 5.6
+},
+"gas": {
+"chp_share": 0.98,
+"eff_eo": null,
+"g": 331,
+"twh": 0.96
+},
+"oil": {
+"chp_share": 0.88,
+"eff_eo": null,
+"g": 542,
+"twh": 0.25
+}
+},
+"2023": {
+"coal": {
+"chp_share": 0.94,
+"eff_eo": 0.416,
+"g": 697,
+"twh": 2.71
+},
+"gas": {
+"chp_share": 0.96,
+"eff_eo": null,
+"g": 352,
+"twh": 0.66
+},
+"oil": {
+"chp_share": 0.81,
+"eff_eo": null,
+"g": 559,
+"twh": 0.23
+}
+},
+"2024": {
+"coal": {
+"chp_share": 0.99,
+"eff_eo": null,
+"g": 699,
+"twh": 1.56
+},
+"gas": {
+"chp_share": 0.98,
+"eff_eo": null,
+"g": 372,
+"twh": 0.78
+},
+"oil": {
+"chp_share": 0.87,
+"eff_eo": null,
+"g": 583,
+"twh": 0.24
+}
+}
+},
+"FRA": {
+"2000": {
+"coal": {
+"chp_share": 0.04,
+"eff_eo": 0.368,
+"g": 918,
+"twh": 27.0
+},
+"gas": {
+"chp_share": 0.93,
+"eff_eo": 0.293,
+"g": 385,
+"twh": 11.51
+},
+"oil": {
+"chp_share": 0.24,
+"eff_eo": 0.379,
+"g": 559,
+"twh": 7.17
+}
+},
+"2001": {
+"coal": {
+"chp_share": 0.05,
+"eff_eo": 0.377,
+"g": 896,
+"twh": 20.48
+},
+"gas": {
+"chp_share": 0.96,
+"eff_eo": 0.26,
+"g": 391,
+"twh": 15.15
+},
+"oil": {
+"chp_share": 0.3,
+"eff_eo": 0.36,
+"g": 542,
+"twh": 5.96
+}
+},
+"2002": {
+"coal": {
+"chp_share": 0.04,
+"eff_eo": 0.383,
+"g": 883,
+"twh": 23.66
+},
+"gas": {
+"chp_share": 0.96,
+"eff_eo": 0.298,
+"g": 376,
+"twh": 18.37
+},
+"oil": {
+"chp_share": 0.28,
+"eff_eo": 0.419,
+"g": 483,
+"twh": 5.77
+}
+},
+"2003": {
+"coal": {
+"chp_share": 0.03,
+"eff_eo": 0.392,
+"g": 865,
+"twh": 26.26
+},
+"gas": {
+"chp_share": 0.97,
+"eff_eo": 0.334,
+"g": 363,
+"twh": 19.37
+},
+"oil": {
+"chp_share": 0.21,
+"eff_eo": 0.411,
+"g": 555,
+"twh": 7.1
+}
+},
+"2004": {
+"coal": {
+"chp_share": 0.03,
+"eff_eo": 0.386,
+"g": 877,
+"twh": 24.37
+},
+"gas": {
+"chp_share": 0.97,
+"eff_eo": 0.328,
+"g": 349,
+"twh": 21.05
+},
+"oil": {
+"chp_share": 0.23,
+"eff_eo": 0.358,
+"g": 640,
+"twh": 6.53
+}
+},
+"2005": {
+"coal": {
+"chp_share": 0.03,
+"eff_eo": 0.388,
+"g": 874,
+"twh": 27.52
+},
+"gas": {
+"chp_share": 0.89,
+"eff_eo": 0.427,
+"g": 360,
+"twh": 23.07
+},
+"oil": {
+"chp_share": 0.17,
+"eff_eo": 0.332,
+"g": 831,
+"twh": 7.92
+}
+},
+"2006": {
+"coal": {
+"chp_share": 0.03,
+"eff_eo": 0.388,
+"g": 875,
+"twh": 22.89
+},
+"gas": {
+"chp_share": 0.91,
+"eff_eo": 0.369,
+"g": 391,
+"twh": 21.76
+},
+"oil": {
+"chp_share": 0.14,
+"eff_eo": 0.319,
+"g": 824,
+"twh": 7.13
+}
+},
+"2007": {
+"coal": {
+"chp_share": 0.03,
+"eff_eo": 0.384,
+"g": 874,
+"twh": 24.45
+},
+"gas": {
+"chp_share": 0.91,
+"eff_eo": 0.369,
+"g": 393,
+"twh": 21.99
+},
+"oil": {
+"chp_share": 0.15,
+"eff_eo": 0.317,
+"g": 832,
+"twh": 6.16
+}
+},
+"2008": {
+"coal": {
+"chp_share": 0.06,
+"eff_eo": 0.401,
+"g": 832,
+"twh": 23.06
+},
+"gas": {
+"chp_share": 0.89,
+"eff_eo": 0.368,
+"g": 397,
+"twh": 21.88
+},
+"oil": {
+"chp_share": 0.13,
+"eff_eo": 0.323,
+"g": 814,
+"twh": 5.34
+}
+},
+"2009": {
+"coal": {
+"chp_share": 0.03,
+"eff_eo": 0.391,
+"g": 863,
+"twh": 21.67
+},
+"gas": {
+"chp_share": 0.48,
+"eff_eo": 0.355,
+"g": 543,
+"twh": 20.5
+},
+"oil": {
+"chp_share": 0.19,
+"eff_eo": 0.259,
+"g": 954,
+"twh": 4.71
+}
+},
+"2010": {
+"coal": {
+"chp_share": 0.02,
+"eff_eo": 0.45,
+"g": 752,
+"twh": 23.36
+},
+"gas": {
+"chp_share": 0.57,
+"eff_eo": 0.272,
+"g": 554,
+"twh": 23.76
+},
+"oil": {
+"chp_share": 0.15,
+"eff_eo": 0.311,
+"g": 826,
+"twh": 5.52
+}
+},
+"2011": {
+"coal": {
+"chp_share": 0.05,
+"eff_eo": 0.385,
+"g": 879,
+"twh": 17.39
+},
+"gas": {
+"chp_share": 0.53,
+"eff_eo": 0.572,
+"g": 354,
+"twh": 29.49
+},
+"oil": {
+"chp_share": 0.12,
+"eff_eo": 0.328,
+"g": 797,
+"twh": 7.45
+}
+},
+"2012": {
+"coal": {
+"chp_share": 0.05,
+"eff_eo": 0.365,
+"g": 925,
+"twh": 21.46
+},
+"gas": {
+"chp_share": 0.63,
+"eff_eo": 0.476,
+"g": 373,
+"twh": 22.75
+},
+"oil": {
+"chp_share": 0.07,
+"eff_eo": 0.324,
+"g": 807,
+"twh": 7.29
+}
+},
+"2013": {
+"coal": {
+"chp_share": 0.04,
+"eff_eo": 0.37,
+"g": 915,
+"twh": 23.84
+},
+"gas": {
+"chp_share": 0.63,
+"eff_eo": 0.472,
+"g": 362,
+"twh": 18.39
+},
+"oil": {
+"chp_share": 0.08,
+"eff_eo": 0.368,
+"g": 701,
+"twh": 6.39
+}
+},
+"2014": {
+"coal": {
+"chp_share": 0.07,
+"eff_eo": 0.35,
+"g": 964,
+"twh": 11.26
+},
+"gas": {
+"chp_share": 0.71,
+"eff_eo": 0.418,
+"g": 364,
+"twh": 13.16
+},
+"oil": {
+"chp_share": 0.1,
+"eff_eo": 0.36,
+"g": 722,
+"twh": 6.42
+}
+},
+"2015": {
+"coal": {
+"chp_share": 0.1,
+"eff_eo": 0.367,
+"g": 906,
+"twh": 11.89
+},
+"gas": {
+"chp_share": 0.51,
+"eff_eo": 0.512,
+"g": 362,
+"twh": 21.14
+},
+"oil": {
+"chp_share": 0.07,
+"eff_eo": 0.397,
+"g": 673,
+"twh": 6.67
+}
+},
+"2016": {
+"coal": {
+"chp_share": 0.08,
+"eff_eo": 0.361,
+"g": 929,
+"twh": 10.23
+},
+"gas": {
+"chp_share": 0.33,
+"eff_eo": 0.56,
+"g": 348,
+"twh": 34.97
+},
+"oil": {
+"chp_share": 0.07,
+"eff_eo": 0.386,
+"g": 688,
+"twh": 6.86
+}
+},
+"2017": {
+"coal": {
+"chp_share": 0.06,
+"eff_eo": 0.367,
+"g": 920,
+"twh": 12.81
+},
+"gas": {
+"chp_share": 0.31,
+"eff_eo": 0.557,
+"g": 349,
+"twh": 40.5
+},
+"oil": {
+"chp_share": 0.07,
+"eff_eo": 0.402,
+"g": 666,
+"twh": 6.98
+}
+},
+"2018": {
+"coal": {
+"chp_share": 0.09,
+"eff_eo": 0.365,
+"g": 922,
+"twh": 8.31
+},
+"gas": {
+"chp_share": 0.4,
+"eff_eo": 0.555,
+"g": 345,
+"twh": 30.55
+},
+"oil": {
+"chp_share": 0.07,
+"eff_eo": 0.402,
+"g": 665,
+"twh": 5.72
+}
+},
+"2019": {
+"coal": {
+"chp_share": 0.2,
+"eff_eo": 0.325,
+"g": 1003,
+"twh": 3.64
+},
+"gas": {
+"chp_share": 0.34,
+"eff_eo": 0.553,
+"g": 351,
+"twh": 39.24
+},
+"oil": {
+"chp_share": 0.07,
+"eff_eo": 0.409,
+"g": 657,
+"twh": 5.91
+}
+},
+"2020": {
+"coal": {
+"chp_share": 0.21,
+"eff_eo": 0.321,
+"g": 1011,
+"twh": 3.09
+},
+"gas": {
+"chp_share": 0.35,
+"eff_eo": 0.553,
+"g": 348,
+"twh": 35.25
+},
+"oil": {
+"chp_share": 0.08,
+"eff_eo": 0.403,
+"g": 662,
+"twh": 5.6
+}
+},
+"2021": {
+"coal": {
+"chp_share": 0.12,
+"eff_eo": 0.347,
+"g": 968,
+"twh": 5.44
+},
+"gas": {
+"chp_share": 0.38,
+"eff_eo": 0.562,
+"g": 344,
+"twh": 33.31
+},
+"oil": {
+"chp_share": 0.06,
+"eff_eo": 0.393,
+"g": 679,
+"twh": 5.72
+}
+},
+"2022": {
+"coal": {
+"chp_share": 0.14,
+"eff_eo": 0.344,
+"g": 980,
+"twh": 4.16
+},
+"gas": {
+"chp_share": 0.29,
+"eff_eo": 0.591,
+"g": 337,
+"twh": 45.74
+},
+"oil": {
+"chp_share": 0.07,
+"eff_eo": 0.397,
+"g": 669,
+"twh": 6.36
+}
+},
+"2023": {
+"coal": {
+"chp_share": 0.36,
+"eff_eo": 0.296,
+"g": 1026,
+"twh": 1.61
+},
+"gas": {
+"chp_share": 0.38,
+"eff_eo": 0.549,
+"g": 352,
+"twh": 30.01
+},
+"oil": {
+"chp_share": 0.09,
+"eff_eo": 0.409,
+"g": 655,
+"twh": 5.65
+}
+},
+"2024": {
+"coal": {
+"chp_share": 0.41,
+"eff_eo": 0.314,
+"g": 1010,
+"twh": 1.02
+},
+"gas": {
+"chp_share": 0.54,
+"eff_eo": 0.529,
+"g": 348,
+"twh": 18.09
+},
+"oil": {
+"chp_share": 0.07,
+"eff_eo": 0.377,
+"g": 706,
+"twh": 5.58
+}
+}
+},
+"GBR": {
+"2000": {
+"coal": {
+"chp_share": 0.01,
+"eff_eo": 0.368,
+"g": 925,
+"twh": 119.95
+},
+"gas": {
+"chp_share": 0.13,
+"eff_eo": 0.499,
+"g": 398,
+"twh": 148.08
+},
+"oil": {
+"chp_share": 0.69,
+"eff_eo": 0.32,
+"g": 468,
+"twh": 8.45
+}
+},
+"2001": {
+"coal": {
+"chp_share": 0.01,
+"eff_eo": 0.367,
+"g": 927,
+"twh": 131.46
+},
+"gas": {
+"chp_share": 0.11,
+"eff_eo": 0.504,
+"g": 401,
+"twh": 141.91
+},
+"oil": {
+"chp_share": 0.52,
+"eff_eo": 0.283,
+"g": 769,
+"twh": 5.25
+}
+},
+"2002": {
+"coal": {
+"chp_share": 0.01,
+"eff_eo": 0.357,
+"g": 955,
+"twh": 124.28
+},
+"gas": {
+"chp_share": 0.12,
+"eff_eo": 0.514,
+"g": 394,
+"twh": 152.28
+},
+"oil": {
+"chp_share": 0.57,
+"eff_eo": 0.414,
+"g": 639,
+"twh": 4.8
+}
+},
+"2003": {
+"coal": {
+"chp_share": 0.01,
+"eff_eo": 0.363,
+"g": 939,
+"twh": 138.31
+},
+"gas": {
+"chp_share": 0.13,
+"eff_eo": 0.509,
+"g": 396,
+"twh": 148.88
+},
+"oil": {
+"chp_share": 0.5,
+"eff_eo": 0.249,
+"g": 850,
+"twh": 4.59
+}
+},
+"2004": {
+"coal": {
+"chp_share": 0.01,
+"eff_eo": 0.377,
+"g": 903,
+"twh": 131.79
+},
+"gas": {
+"chp_share": 0.13,
+"eff_eo": 0.511,
+"g": 394,
+"twh": 157.06
+},
+"oil": {
+"chp_share": 0.57,
+"eff_eo": 0.224,
+"g": 825,
+"twh": 4.64
+}
+},
+"2005": {
+"coal": {
+"chp_share": 0.0,
+"eff_eo": 0.373,
+"g": 913,
+"twh": 134.64
+},
+"gas": {
+"chp_share": 0.15,
+"eff_eo": 0.51,
+"g": 395,
+"twh": 152.64
+},
+"oil": {
+"chp_share": 0.44,
+"eff_eo": 0.328,
+"g": 683,
+"twh": 5.34
+}
+},
+"2006": {
+"coal": {
+"chp_share": 0.0,
+"eff_eo": 0.373,
+"g": 912,
+"twh": 148.85
+},
+"gas": {
+"chp_share": 0.16,
+"eff_eo": 0.499,
+"g": 402,
+"twh": 140.83
+},
+"oil": {
+"chp_share": 0.38,
+"eff_eo": 0.406,
+"g": 620,
+"twh": 6.17
+}
+},
+"2007": {
+"coal": {
+"chp_share": 0.01,
+"eff_eo": 0.372,
+"g": 916,
+"twh": 135.94
+},
+"gas": {
+"chp_share": 0.13,
+"eff_eo": 0.518,
+"g": 390,
+"twh": 165.79
+},
+"oil": {
+"chp_share": 0.4,
+"eff_eo": 0.377,
+"g": 695,
+"twh": 5.05
+}
+},
+"2008": {
+"coal": {
+"chp_share": 0.0,
+"eff_eo": 0.374,
+"g": 912,
+"twh": 124.38
+},
+"gas": {
+"chp_share": 0.12,
+"eff_eo": 0.52,
+"g": 389,
+"twh": 176.22
+},
+"oil": {
+"chp_share": 0.3,
+"eff_eo": 0.368,
+"g": 733,
+"twh": 6.71
+}
+},
+"2009": {
+"coal": {
+"chp_share": 0.01,
+"eff_eo": 0.376,
+"g": 906,
+"twh": 103.04
+},
+"gas": {
+"chp_share": 0.12,
+"eff_eo": 0.514,
+"g": 392,
+"twh": 166.5
+},
+"oil": {
+"chp_share": 0.33,
+"eff_eo": 0.326,
+"g": 811,
+"twh": 6.0
+}
+},
+"2010": {
+"coal": {
+"chp_share": 0.01,
+"eff_eo": 0.379,
+"g": 899,
+"twh": 107.59
+},
+"gas": {
+"chp_share": 0.12,
+"eff_eo": 0.517,
+"g": 390,
+"twh": 175.65
+},
+"oil": {
+"chp_share": 0.52,
+"eff_eo": 0.316,
+"g": 680,
+"twh": 4.8
+}
+},
+"2011": {
+"coal": {
+"chp_share": 0.01,
+"eff_eo": 0.375,
+"g": 908,
+"twh": 108.44
+},
+"gas": {
+"chp_share": 0.12,
+"eff_eo": 0.523,
+"g": 383,
+"twh": 146.5
+},
+"oil": {
+"chp_share": 0.65,
+"eff_eo": 0.282,
+"g": 667,
+"twh": 3.12
+}
+},
+"2012": {
+"coal": {
+"chp_share": 0.0,
+"eff_eo": 0.376,
+"g": 908,
+"twh": 142.79
+},
+"gas": {
+"chp_share": 0.18,
+"eff_eo": 0.508,
+"g": 393,
+"twh": 100.17
+},
+"oil": {
+"chp_share": 0.49,
+"eff_eo": 0.321,
+"g": 710,
+"twh": 2.89
+}
+},
+"2013": {
+"coal": {
+"chp_share": 0.0,
+"eff_eo": 0.376,
+"g": 905,
+"twh": 130.26
+},
+"gas": {
+"chp_share": 0.16,
+"eff_eo": 0.512,
+"g": 390,
+"twh": 95.84
+},
+"oil": {
+"chp_share": 0.63,
+"eff_eo": 0.284,
+"g": 768,
+"twh": 2.07
+}
+},
+"2014": {
+"coal": {
+"chp_share": 0.0,
+"eff_eo": 0.379,
+"g": 899,
+"twh": 100.24
+},
+"gas": {
+"chp_share": 0.15,
+"eff_eo": 0.509,
+"g": 392,
+"twh": 100.89
+},
+"oil": {
+"chp_share": 0.72,
+"eff_eo": 0.271,
+"g": 721,
+"twh": 1.92
+}
+},
+"2015": {
+"coal": {
+"chp_share": 0.0,
+"eff_eo": 0.375,
+"g": 909,
+"twh": 75.88
+},
+"gas": {
+"chp_share": 0.15,
+"eff_eo": 0.546,
+"g": 387,
+"twh": 99.88
+},
+"oil": {
+"chp_share": 0.65,
+"eff_eo": 0.276,
+"g": 791,
+"twh": 2.04
+}
+},
+"2016": {
+"coal": {
+"chp_share": 0.0,
+"eff_eo": 0.368,
+"g": 924,
+"twh": 30.67
+},
+"gas": {
+"chp_share": 0.11,
+"eff_eo": 0.533,
+"g": 377,
+"twh": 143.36
+},
+"oil": {
+"chp_share": 0.67,
+"eff_eo": 0.281,
+"g": 1119,
+"twh": 1.89
+}
+},
+"2017": {
+"coal": {
+"chp_share": 0.0,
+"eff_eo": 0.367,
+"g": 928,
+"twh": 22.53
+},
+"gas": {
+"chp_share": 0.12,
+"eff_eo": 0.531,
+"g": 378,
+"twh": 136.75
+},
+"oil": {
+"chp_share": 0.75,
+"eff_eo": 0.24,
+"g": 845,
+"twh": 1.62
+}
+},
+"2018": {
+"coal": {
+"chp_share": 0.0,
+"eff_eo": 0.361,
+"g": 942,
+"twh": 16.83
+},
+"gas": {
+"chp_share": 0.12,
+"eff_eo": 0.532,
+"g": 378,
+"twh": 131.49
+},
+"oil": {
+"chp_share": 0.59,
+"eff_eo": 0.395,
+"g": 724,
+"twh": 1.57
+}
+},
+"2019": {
+"coal": {
+"chp_share": 0.01,
+"eff_eo": 0.338,
+"g": 1005,
+"twh": 6.89
+},
+"gas": {
+"chp_share": 0.14,
+"eff_eo": 0.528,
+"g": 377,
+"twh": 130.58
+},
+"oil": {
+"chp_share": 0.68,
+"eff_eo": 0.357,
+"g": 750,
+"twh": 1.48
+}
+}
+},
+"GEO": {
+"2013": {
+"gas": {
+"chp_share": 0.0,
+"eff_eo": 0.371,
+"g": 545,
+"twh": 1.79
+}
+},
+"2014": {
+"gas": {
+"chp_share": 0.0,
+"eff_eo": 0.362,
+"g": 558,
+"twh": 2.04
+}
+},
+"2015": {
+"gas": {
+"chp_share": 0.0,
+"eff_eo": 0.381,
+"g": 530,
+"twh": 2.38
+}
+},
+"2016": {
+"gas": {
+"chp_share": 0.0,
+"eff_eo": 0.442,
+"g": 457,
+"twh": 2.22
+}
+},
+"2017": {
+"gas": {
+"chp_share": 0.0,
+"eff_eo": 0.433,
+"g": 467,
+"twh": 2.21
+}
+},
+"2018": {
+"gas": {
+"chp_share": 0.0,
+"eff_eo": 0.436,
+"g": 463,
+"twh": 2.1
+}
+},
+"2019": {
+"gas": {
+"chp_share": 0.0,
+"eff_eo": 0.426,
+"g": 474,
+"twh": 2.84
+}
+},
+"2020": {
+"gas": {
+"chp_share": 0.0,
+"eff_eo": 0.466,
+"g": 433,
+"twh": 2.82
+}
+},
+"2021": {
+"gas": {
+"chp_share": 0.0,
+"eff_eo": 0.488,
+"g": 414,
+"twh": 2.38
+}
+},
+"2022": {
+"gas": {
+"chp_share": 0.0,
+"eff_eo": 0.458,
+"g": 441,
+"twh": 3.39
+}
+},
+"2023": {
+"gas": {
+"chp_share": 0.0,
+"eff_eo": 0.459,
+"g": 440,
+"twh": 3.45
+}
+},
+"2024": {
+"gas": {
+"chp_share": 0.0,
+"eff_eo": 0.478,
+"g": 423,
+"twh": 2.81
+}
+}
+},
+"GRC": {
+"2000": {
+"coal": {
+"chp_share": 0.07,
+"eff_eo": 0.359,
+"g": 1003,
+"twh": 34.31
+},
+"gas": {
+"chp_share": 0.02,
+"eff_eo": 0.398,
+"g": 508,
+"twh": 5.92
+},
+"oil": {
+"chp_share": 0.08,
+"eff_eo": 0.357,
+"g": 743,
+"twh": 8.88
+}
+},
+"2001": {
+"coal": {
+"chp_share": 0.07,
+"eff_eo": 0.359,
+"g": 1005,
+"twh": 35.43
+},
+"gas": {
+"chp_share": 0.02,
+"eff_eo": 0.418,
+"g": 484,
+"twh": 6.13
+},
+"oil": {
+"chp_share": 0.08,
+"eff_eo": 0.358,
+"g": 741,
+"twh": 8.48
+}
+},
+"2002": {
+"coal": {
+"chp_share": 0.06,
+"eff_eo": 0.357,
+"g": 1012,
+"twh": 34.57
+},
+"gas": {
+"chp_share": 0.02,
+"eff_eo": 0.453,
+"g": 448,
+"twh": 7.06
+},
+"oil": {
+"chp_share": 0.09,
+"eff_eo": 0.349,
+"g": 754,
+"twh": 8.63
+}
+},
+"2003": {
+"coal": {
+"chp_share": 0.15,
+"eff_eo": 0.356,
+"g": 1009,
+"twh": 35.17
+},
+"gas": {
+"chp_share": 0.02,
+"eff_eo": 0.461,
+"g": 436,
+"twh": 8.0
+},
+"oil": {
+"chp_share": 0.08,
+"eff_eo": 0.349,
+"g": 759,
+"twh": 8.71
+}
+},
+"2004": {
+"coal": {
+"chp_share": 0.14,
+"eff_eo": 0.349,
+"g": 1033,
+"twh": 35.38
+},
+"gas": {
+"chp_share": 0.02,
+"eff_eo": 0.48,
+"g": 418,
+"twh": 8.99
+},
+"oil": {
+"chp_share": 0.08,
+"eff_eo": 0.366,
+"g": 731,
+"twh": 8.38
+}
+},
+"2005": {
+"coal": {
+"chp_share": 0.2,
+"eff_eo": 0.35,
+"g": 1027,
+"twh": 35.54
+},
+"gas": {
+"chp_share": 0.02,
+"eff_eo": 0.434,
+"g": 461,
+"twh": 8.17
+},
+"oil": {
+"chp_share": 0.09,
+"eff_eo": 0.366,
+"g": 717,
+"twh": 9.21
+}
+},
+"2006": {
+"coal": {
+"chp_share": 0.24,
+"eff_eo": 0.346,
+"g": 1041,
+"twh": 32.26
+},
+"gas": {
+"chp_share": 0.01,
+"eff_eo": 0.48,
+"g": 418,
+"twh": 10.61
+},
+"oil": {
+"chp_share": 0.09,
+"eff_eo": 0.375,
+"g": 698,
+"twh": 9.6
+}
+},
+"2007": {
+"coal": {
+"chp_share": 0.2,
+"eff_eo": 0.356,
+"g": 1010,
+"twh": 34.68
+},
+"gas": {
+"chp_share": 0.01,
+"eff_eo": 0.482,
+"g": 418,
+"twh": 13.77
+},
+"oil": {
+"chp_share": 0.08,
+"eff_eo": 0.374,
+"g": 736,
+"twh": 9.64
+}
+},
+"2008": {
+"coal": {
+"chp_share": 0.26,
+"eff_eo": 0.358,
+"g": 1001,
+"twh": 33.36
+},
+"gas": {
+"chp_share": 0.04,
+"eff_eo": 0.472,
+"g": 425,
+"twh": 13.8
+},
+"oil": {
+"chp_share": 0.08,
+"eff_eo": 0.377,
+"g": 751,
+"twh": 9.99
+}
+},
+"2009": {
+"coal": {
+"chp_share": 0.22,
+"eff_eo": 0.356,
+"g": 1010,
+"twh": 34.19
+},
+"gas": {
+"chp_share": 0.11,
+"eff_eo": 0.513,
+"g": 387,
+"twh": 11.02
+},
+"oil": {
+"chp_share": 0.1,
+"eff_eo": 0.369,
+"g": 751,
+"twh": 7.68
+}
+},
+"2010": {
+"coal": {
+"chp_share": 0.27,
+"eff_eo": 0.352,
+"g": 1030,
+"twh": 30.8
+},
+"gas": {
+"chp_share": 0.16,
+"eff_eo": 0.376,
+"g": 492,
+"twh": 9.83
+},
+"oil": {
+"chp_share": 0.14,
+"eff_eo": 0.366,
+"g": 750,
+"twh": 6.09
+}
+},
+"2011": {
+"coal": {
+"chp_share": 0.28,
+"eff_eo": 0.35,
+"g": 1037,
+"twh": 31.06
+},
+"gas": {
+"chp_share": 0.11,
+"eff_eo": 0.479,
+"g": 403,
+"twh": 13.94
+},
+"oil": {
+"chp_share": 0.16,
+"eff_eo": 0.368,
+"g": 750,
+"twh": 5.92
+}
+},
+"2012": {
+"coal": {
+"chp_share": 0.29,
+"eff_eo": 0.343,
+"g": 1067,
+"twh": 31.12
+},
+"gas": {
+"chp_share": 0.1,
+"eff_eo": 0.502,
+"g": 390,
+"twh": 13.36
+},
+"oil": {
+"chp_share": 0.17,
+"eff_eo": 0.381,
+"g": 729,
+"twh": 6.08
+}
+},
+"2013": {
+"coal": {
+"chp_share": 0.34,
+"eff_eo": 0.339,
+"g": 1076,
+"twh": 26.41
+},
+"gas": {
+"chp_share": 0.09,
+"eff_eo": 0.48,
+"g": 426,
+"twh": 10.86
+},
+"oil": {
+"chp_share": 0.15,
+"eff_eo": 0.38,
+"g": 729,
+"twh": 5.41
+}
+},
+"2014": {
+"coal": {
+"chp_share": 0.38,
+"eff_eo": 0.369,
+"g": 1053,
+"twh": 25.75
+},
+"gas": {
+"chp_share": 0.14,
+"eff_eo": 0.467,
+"g": 444,
+"twh": 6.78
+},
+"oil": {
+"chp_share": 0.15,
+"eff_eo": 0.38,
+"g": 751,
+"twh": 5.54
+}
+},
+"2015": {
+"coal": {
+"chp_share": 0.34,
+"eff_eo": 0.363,
+"g": 1021,
+"twh": 22.11
+},
+"gas": {
+"chp_share": 0.16,
+"eff_eo": 0.594,
+"g": 340,
+"twh": 9.09
+},
+"oil": {
+"chp_share": 0.15,
+"eff_eo": 0.378,
+"g": 796,
+"twh": 5.66
+}
+},
+"2016": {
+"coal": {
+"chp_share": 0.39,
+"eff_eo": 0.434,
+"g": 917,
+"twh": 18.88
+},
+"gas": {
+"chp_share": 0.07,
+"eff_eo": 0.578,
+"g": 353,
+"twh": 14.87
+},
+"oil": {
+"chp_share": 0.13,
+"eff_eo": 0.474,
+"g": 688,
+"twh": 5.57
+}
+},
+"2017": {
+"coal": {
+"chp_share": 0.39,
+"eff_eo": 0.358,
+"g": 1023,
+"twh": 18.77
+},
+"gas": {
+"chp_share": 0.08,
+"eff_eo": 0.51,
+"g": 391,
+"twh": 17.11
+},
+"oil": {
+"chp_share": 0.08,
+"eff_eo": 0.369,
+"g": 767,
+"twh": 5.51
+}
+},
+"2018": {
+"coal": {
+"chp_share": 0.39,
+"eff_eo": 0.339,
+"g": 1073,
+"twh": 17.19
+},
+"gas": {
+"chp_share": 0.08,
+"eff_eo": 0.448,
+"g": 449,
+"twh": 14.08
+},
+"oil": {
+"chp_share": 0.14,
+"eff_eo": 0.378,
+"g": 732,
+"twh": 5.55
+}
+},
+"2019": {
+"coal": {
+"chp_share": 0.49,
+"eff_eo": 0.366,
+"g": 1023,
+"twh": 12.12
+},
+"gas": {
+"chp_share": 0.09,
+"eff_eo": 0.417,
+"g": 489,
+"twh": 14.5
+},
+"oil": {
+"chp_share": 0.14,
+"eff_eo": 0.403,
+"g": 716,
+"twh": 5.57
+}
+},
+"2020": {
+"coal": {
+"chp_share": 0.64,
+"eff_eo": 0.38,
+"g": 1026,
+"twh": 6.61
+},
+"gas": {
+"chp_share": 0.09,
+"eff_eo": 0.526,
+"g": 390,
+"twh": 19.23
+},
+"oil": {
+"chp_share": 0.15,
+"eff_eo": 0.373,
+"g": 748,
+"twh": 4.73
+}
+},
+"2021": {
+"coal": {
+"chp_share": 0.54,
+"eff_eo": 0.319,
+"g": 1169,
+"twh": 5.32
+},
+"gas": {
+"chp_share": 0.09,
+"eff_eo": 0.519,
+"g": 389,
+"twh": 22.49
+},
+"oil": {
+"chp_share": 0.11,
+"eff_eo": 0.38,
+"g": 744,
+"twh": 4.67
+}
+},
+"2022": {
+"coal": {
+"chp_share": 0.58,
+"eff_eo": 0.354,
+"g": 1084,
+"twh": 5.76
+},
+"gas": {
+"chp_share": 0.08,
+"eff_eo": 0.521,
+"g": 386,
+"twh": 19.14
+},
+"oil": {
+"chp_share": 0.19,
+"eff_eo": 0.36,
+"g": 781,
+"twh": 5.12
+}
+},
+"2023": {
+"coal": {
+"chp_share": 0.45,
+"eff_eo": 0.391,
+"g": 1041,
+"twh": 4.59
+},
+"gas": {
+"chp_share": 0.1,
+"eff_eo": 0.519,
+"g": 389,
+"twh": 15.98
+},
+"oil": {
+"chp_share": 0.18,
+"eff_eo": 0.355,
+"g": 792,
+"twh": 4.69
+}
+},
+"2024": {
+"coal": {
+"chp_share": 0.53,
+"eff_eo": 0.432,
+"g": 1021,
+"twh": 3.27
+},
+"gas": {
+"chp_share": 0.08,
+"eff_eo": 0.531,
+"g": 385,
+"twh": 21.53
+},
+"oil": {
+"chp_share": 0.17,
+"eff_eo": 0.365,
+"g": 761,
+"twh": 4.89
+}
+}
+},
+"HRV": {
+"2000": {
+"coal": {
+"chp_share": 0.0,
+"eff_eo": 0.374,
+"g": 912,
+"twh": 1.55
+},
+"gas": {
+"chp_share": 0.64,
+"eff_eo": 0.374,
+"g": 506,
+"twh": 1.57
+},
+"oil": {
+"chp_share": 0.31,
+"eff_eo": 0.366,
+"g": 729,
+"twh": 1.69
+}
+},
+"2001": {
+"coal": {
+"chp_share": 0.01,
+"eff_eo": 0.357,
+"g": 956,
+"twh": 1.64
+},
+"gas": {
+"chp_share": 0.67,
+"eff_eo": 0.36,
+"g": 494,
+"twh": 1.82
+},
+"oil": {
+"chp_share": 0.24,
+"eff_eo": 0.357,
+"g": 763,
+"twh": 2.13
+}
+},
+"2002": {
+"coal": {
+"chp_share": 0.01,
+"eff_eo": 0.368,
+"g": 926,
+"twh": 2.11
+},
+"gas": {
+"chp_share": 0.54,
+"eff_eo": 0.376,
+"g": 491,
+"twh": 2.53
+},
+"oil": {
+"chp_share": 0.22,
+"eff_eo": 0.38,
+"g": 733,
+"twh": 2.22
+}
+},
+"2003": {
+"coal": {
+"chp_share": 0.0,
+"eff_eo": 0.389,
+"g": 876,
+"twh": 2.4
+},
+"gas": {
+"chp_share": 0.84,
+"eff_eo": 0.348,
+"g": 471,
+"twh": 2.06
+},
+"oil": {
+"chp_share": 0.26,
+"eff_eo": 0.378,
+"g": 708,
+"twh": 3.27
+}
+},
+"2004": {
+"coal": {
+"chp_share": 0.01,
+"eff_eo": 0.368,
+"g": 925,
+"twh": 2.14
+},
+"gas": {
+"chp_share": 0.83,
+"eff_eo": 0.344,
+"g": 454,
+"twh": 2.46
+},
+"oil": {
+"chp_share": 0.36,
+"eff_eo": 0.374,
+"g": 711,
+"twh": 1.67
+}
+},
+"2005": {
+"coal": {
+"chp_share": 0.01,
+"eff_eo": 0.373,
+"g": 914,
+"twh": 2.33
+},
+"gas": {
+"chp_share": 0.93,
+"eff_eo": 0.354,
+"g": 441,
+"twh": 1.81
+},
+"oil": {
+"chp_share": 0.36,
+"eff_eo": 0.367,
+"g": 709,
+"twh": 1.85
+}
+},
+"2006": {
+"coal": {
+"chp_share": 0.01,
+"eff_eo": 0.387,
+"g": 880,
+"twh": 2.26
+},
+"gas": {
+"chp_share": 0.8,
+"eff_eo": 0.362,
+"g": 455,
+"twh": 2.06
+},
+"oil": {
+"chp_share": 0.34,
+"eff_eo": 0.367,
+"g": 708,
+"twh": 1.96
+}
+},
+"2007": {
+"coal": {
+"chp_share": 0.01,
+"eff_eo": 0.388,
+"g": 879,
+"twh": 2.42
+},
+"gas": {
+"chp_share": 0.68,
+"eff_eo": 0.339,
+"g": 485,
+"twh": 3.06
+},
+"oil": {
+"chp_share": 0.22,
+"eff_eo": 0.378,
+"g": 711,
+"twh": 2.31
+}
+},
+"2008": {
+"coal": {
+"chp_share": 0.0,
+"eff_eo": 0.389,
+"g": 875,
+"twh": 2.5
+},
+"gas": {
+"chp_share": 0.8,
+"eff_eo": 0.353,
+"g": 450,
+"twh": 2.46
+},
+"oil": {
+"chp_share": 0.28,
+"eff_eo": 0.38,
+"g": 693,
+"twh": 1.99
+}
+},
+"2009": {
+"coal": {
+"chp_share": 0.0,
+"eff_eo": 0.378,
+"g": 900,
+"twh": 1.66
+},
+"gas": {
+"chp_share": 0.79,
+"eff_eo": 0.339,
+"g": 451,
+"twh": 2.21
+},
+"oil": {
+"chp_share": 0.35,
+"eff_eo": 0.379,
+"g": 682,
+"twh": 2.01
+}
+},
+"2010": {
+"coal": {
+"chp_share": 0.01,
+"eff_eo": 0.385,
+"g": 884,
+"twh": 2.38
+},
+"gas": {
+"chp_share": 0.97,
+"eff_eo": null,
+"g": 409,
+"twh": 2.55
+},
+"oil": {
+"chp_share": 0.89,
+"eff_eo": null,
+"g": 606,
+"twh": 0.56
+}
+},
+"2011": {
+"coal": {
+"chp_share": 0.01,
+"eff_eo": 0.397,
+"g": 857,
+"twh": 2.58
+},
+"gas": {
+"chp_share": 0.97,
+"eff_eo": null,
+"g": 406,
+"twh": 2.62
+},
+"oil": {
+"chp_share": 0.69,
+"eff_eo": 0.354,
+"g": 646,
+"twh": 0.75
+}
+},
+"2012": {
+"coal": {
+"chp_share": 0.01,
+"eff_eo": 0.384,
+"g": 886,
+"twh": 2.24
+},
+"gas": {
+"chp_share": 0.98,
+"eff_eo": null,
+"g": 409,
+"twh": 2.51
+},
+"oil": {
+"chp_share": 0.58,
+"eff_eo": 0.358,
+"g": 665,
+"twh": 0.58
+}
+},
+"2013": {
+"coal": {
+"chp_share": 0.01,
+"eff_eo": 0.372,
+"g": 915,
+"twh": 2.42
+},
+"gas": {
+"chp_share": 1.0,
+"eff_eo": null,
+"g": 410,
+"twh": 2.02
+},
+"oil": {
+"chp_share": 0.69,
+"eff_eo": null,
+"g": 653,
+"twh": 0.23
+}
+},
+"2014": {
+"coal": {
+"chp_share": 0.01,
+"eff_eo": 0.373,
+"g": 911,
+"twh": 2.37
+},
+"gas": {
+"chp_share": 1.0,
+"eff_eo": null,
+"g": 429,
+"twh": 1.0
+},
+"oil": {
+"chp_share": 0.97,
+"eff_eo": null,
+"g": 628,
+"twh": 0.13
+}
+},
+"2015": {
+"coal": {
+"chp_share": 0.01,
+"eff_eo": 0.378,
+"g": 899,
+"twh": 2.31
+},
+"gas": {
+"chp_share": 0.81,
+"eff_eo": 0.444,
+"g": 421,
+"twh": 1.2
+},
+"oil": {
+"chp_share": 0.76,
+"eff_eo": null,
+"g": 615,
+"twh": 0.22
+}
+},
+"2016": {
+"coal": {
+"chp_share": 0.01,
+"eff_eo": 0.382,
+"g": 892,
+"twh": 2.6
+},
+"gas": {
+"chp_share": 0.82,
+"eff_eo": 0.449,
+"g": 409,
+"twh": 1.59
+}
+},
+"2017": {
+"coal": {
+"chp_share": 0.01,
+"eff_eo": 0.371,
+"g": 917,
+"twh": 1.37
+},
+"gas": {
+"chp_share": 0.99,
+"eff_eo": null,
+"g": 393,
+"twh": 3.09
+},
+"oil": {
+"chp_share": 0.97,
+"eff_eo": null,
+"g": 540,
+"twh": 0.21
+}
+},
+"2018": {
+"coal": {
+"chp_share": 0.01,
+"eff_eo": 0.421,
+"g": 809,
+"twh": 1.45
+},
+"gas": {
+"chp_share": 1.0,
+"eff_eo": null,
+"g": 388,
+"twh": 2.25
+}
+},
+"2019": {
+"coal": {
+"chp_share": 0.01,
+"eff_eo": 0.416,
+"g": 818,
+"twh": 1.64
+},
+"gas": {
+"chp_share": 1.0,
+"eff_eo": null,
+"g": 383,
+"twh": 2.63
+}
+},
+"2020": {
+"coal": {
+"chp_share": 0.01,
+"eff_eo": 0.407,
+"g": 835,
+"twh": 1.22
+},
+"gas": {
+"chp_share": 0.99,
+"eff_eo": null,
+"g": 382,
+"twh": 3.44
+}
+},
+"2021": {
+"coal": {
+"chp_share": 0.0,
+"eff_eo": 0.409,
+"g": 833,
+"twh": 1.46
+},
+"gas": {
+"chp_share": 1.0,
+"eff_eo": null,
+"g": 379,
+"twh": 3.1
+}
+},
+"2022": {
+"coal": {
+"chp_share": 0.0,
+"eff_eo": 0.411,
+"g": 828,
+"twh": 1.56
+},
+"gas": {
+"chp_share": 0.99,
+"eff_eo": null,
+"g": 393,
+"twh": 3.51
+}
+},
+"2023": {
+"coal": {
+"chp_share": 0.0,
+"eff_eo": 0.409,
+"g": 832,
+"twh": 1.33
+},
+"gas": {
+"chp_share": 0.99,
+"eff_eo": null,
+"g": 404,
+"twh": 3.86
+}
+},
+"2024": {
+"coal": {
+"chp_share": 0.0,
+"eff_eo": 0.402,
+"g": 847,
+"twh": 0.8
+},
+"gas": {
+"chp_share": 1.0,
+"eff_eo": null,
+"g": 339,
+"twh": 3.25
+}
+}
+},
+"HUN": {
+"2000": {
+"coal": {
+"chp_share": 0.14,
+"eff_eo": 0.325,
+"g": 1070,
+"twh": 9.59
+},
+"gas": {
+"chp_share": 0.45,
+"eff_eo": 0.385,
+"g": 491,
+"twh": 6.6
+},
+"oil": {
+"chp_share": 0.06,
+"eff_eo": 0.384,
+"g": 717,
+"twh": 4.4
+}
+},
+"2001": {
+"coal": {
+"chp_share": 0.06,
+"eff_eo": 0.311,
+"g": 1147,
+"twh": 8.84
+},
+"gas": {
+"chp_share": 0.62,
+"eff_eo": 0.381,
+"g": 441,
+"twh": 8.86
+},
+"oil": {
+"chp_share": 0.05,
+"eff_eo": 0.368,
+"g": 748,
+"twh": 4.19
+}
+},
+"2002": {
+"coal": {
+"chp_share": 0.05,
+"eff_eo": 0.321,
+"g": 1111,
+"twh": 8.98
+},
+"gas": {
+"chp_share": 0.56,
+"eff_eo": 0.39,
+"g": 448,
+"twh": 10.74
+},
+"oil": {
+"chp_share": 0.15,
+"eff_eo": 0.357,
+"g": 751,
+"twh": 2.14
+}
+},
+"2003": {
+"coal": {
+"chp_share": 0.06,
+"eff_eo": 0.316,
+"g": 1121,
+"twh": 9.17
+},
+"gas": {
+"chp_share": 0.55,
+"eff_eo": 0.379,
+"g": 474,
+"twh": 11.88
+},
+"oil": {
+"chp_share": 0.2,
+"eff_eo": 0.344,
+"g": 774,
+"twh": 1.63
+}
+},
+"2004": {
+"coal": {
+"chp_share": 0.04,
+"eff_eo": 0.307,
+"g": 1163,
+"twh": 8.18
+},
+"gas": {
+"chp_share": 0.59,
+"eff_eo": 0.377,
+"g": 446,
+"twh": 11.72
+},
+"oil": {
+"chp_share": 0.31,
+"eff_eo": 0.322,
+"g": 781,
+"twh": 0.77
+}
+},
+"2005": {
+"coal": {
+"chp_share": 0.06,
+"eff_eo": 0.32,
+"g": 1106,
+"twh": 7.02
+},
+"gas": {
+"chp_share": 0.64,
+"eff_eo": 0.365,
+"g": 442,
+"twh": 12.38
+},
+"oil": {
+"chp_share": 0.15,
+"eff_eo": 0.371,
+"g": 717,
+"twh": 0.46
+}
+},
+"2006": {
+"coal": {
+"chp_share": 0.06,
+"eff_eo": 0.334,
+"g": 1059,
+"twh": 7.0
+},
+"gas": {
+"chp_share": 0.55,
+"eff_eo": 0.425,
+"g": 435,
+"twh": 13.16
+},
+"oil": {
+"chp_share": 0.13,
+"eff_eo": 0.362,
+"g": 731,
+"twh": 0.52
+}
+},
+"2007": {
+"coal": {
+"chp_share": 0.06,
+"eff_eo": 0.336,
+"g": 1054,
+"twh": 7.37
+},
+"gas": {
+"chp_share": 0.52,
+"eff_eo": 0.417,
+"g": 437,
+"twh": 15.23
+},
+"oil": {
+"chp_share": 0.03,
+"eff_eo": 0.359,
+"g": 750,
+"twh": 0.54
+}
+},
+"2008": {
+"coal": {
+"chp_share": 0.05,
+"eff_eo": 0.336,
+"g": 1057,
+"twh": 7.09
+},
+"gas": {
+"chp_share": 0.52,
+"eff_eo": 0.406,
+"g": 431,
+"twh": 15.18
+},
+"oil": {
+"chp_share": 0.06,
+"eff_eo": 0.365,
+"g": 744,
+"twh": 0.35
+}
+},
+"2009": {
+"coal": {
+"chp_share": 0.05,
+"eff_eo": 0.331,
+"g": 1073,
+"twh": 6.34
+},
+"gas": {
+"chp_share": 0.62,
+"eff_eo": 0.398,
+"g": 416,
+"twh": 10.42
+},
+"oil": {
+"chp_share": 0.21,
+"eff_eo": 0.381,
+"g": 697,
+"twh": 0.63
+}
+},
+"2010": {
+"coal": {
+"chp_share": 0.02,
+"eff_eo": 0.334,
+"g": 1078,
+"twh": 6.23
+},
+"gas": {
+"chp_share": 0.59,
+"eff_eo": 0.407,
+"g": 415,
+"twh": 11.6
+},
+"oil": {
+"chp_share": 0.01,
+"eff_eo": 0.385,
+"g": 702,
+"twh": 0.49
+}
+},
+"2011": {
+"coal": {
+"chp_share": 0.01,
+"eff_eo": 0.345,
+"g": 1051,
+"twh": 6.48
+},
+"gas": {
+"chp_share": 0.64,
+"eff_eo": 0.44,
+"g": 404,
+"twh": 10.74
+},
+"oil": {
+"chp_share": 0.05,
+"eff_eo": 0.366,
+"g": 740,
+"twh": 0.14
+}
+},
+"2012": {
+"coal": {
+"chp_share": 0.01,
+"eff_eo": 0.342,
+"g": 1061,
+"twh": 6.34
+},
+"gas": {
+"chp_share": 0.58,
+"eff_eo": 0.438,
+"g": 407,
+"twh": 9.4
+},
+"oil": {
+"chp_share": 0.03,
+"eff_eo": 0.317,
+"g": 861,
+"twh": 0.18
+}
+},
+"2013": {
+"coal": {
+"chp_share": 0.01,
+"eff_eo": 0.344,
+"g": 1055,
+"twh": 6.3
+},
+"gas": {
+"chp_share": 0.77,
+"eff_eo": 0.518,
+"g": 385,
+"twh": 5.54
+}
+},
+"2014": {
+"coal": {
+"chp_share": 0.01,
+"eff_eo": 0.342,
+"g": 1062,
+"twh": 6.0
+},
+"gas": {
+"chp_share": 0.78,
+"eff_eo": 0.513,
+"g": 375,
+"twh": 4.24
+}
+},
+"2015": {
+"coal": {
+"chp_share": 0.0,
+"eff_eo": 0.344,
+"g": 1055,
+"twh": 5.79
+},
+"gas": {
+"chp_share": 0.68,
+"eff_eo": 0.539,
+"g": 368,
+"twh": 5.11
+}
+},
+"2016": {
+"coal": {
+"chp_share": 0.03,
+"eff_eo": 0.341,
+"g": 1052,
+"twh": 5.63
+},
+"gas": {
+"chp_share": 0.57,
+"eff_eo": 0.554,
+"g": 365,
+"twh": 6.48
+}
+},
+"2017": {
+"coal": {
+"chp_share": 1.0,
+"eff_eo": null,
+"g": 1062,
+"twh": 4.93
+},
+"gas": {
+"chp_share": 0.51,
+"eff_eo": 0.548,
+"g": 365,
+"twh": 7.87
+}
+},
+"2018": {
+"coal": {
+"chp_share": 1.0,
+"eff_eo": null,
+"g": 1030,
+"twh": 4.67
+},
+"gas": {
+"chp_share": 0.54,
+"eff_eo": 0.555,
+"g": 363,
+"twh": 7.28
+}
+},
+"2019": {
+"coal": {
+"chp_share": 0.99,
+"eff_eo": null,
+"g": 1016,
+"twh": 4.04
+},
+"gas": {
+"chp_share": 0.49,
+"eff_eo": 0.555,
+"g": 363,
+"twh": 8.7
+}
+},
+"2020": {
+"coal": {
+"chp_share": 0.99,
+"eff_eo": null,
+"g": 1033,
+"twh": 3.71
+},
+"gas": {
+"chp_share": 0.51,
+"eff_eo": 0.55,
+"g": 368,
+"twh": 9.09
+}
+},
+"2021": {
+"coal": {
+"chp_share": 1.0,
+"eff_eo": null,
+"g": 1032,
+"twh": 3.01
+},
+"gas": {
+"chp_share": 0.56,
+"eff_eo": 0.552,
+"g": 366,
+"twh": 9.65
+}
+},
+"2022": {
+"coal": {
+"chp_share": 1.0,
+"eff_eo": null,
+"g": 1038,
+"twh": 2.99
+},
+"gas": {
+"chp_share": 0.56,
+"eff_eo": 0.559,
+"g": 366,
+"twh": 8.87
+}
+},
+"2023": {
+"coal": {
+"chp_share": 1.0,
+"eff_eo": null,
+"g": 1068,
+"twh": 2.49
+},
+"gas": {
+"chp_share": 0.53,
+"eff_eo": 0.559,
+"g": 362,
+"twh": 7.28
+}
+},
+"2024": {
+"coal": {
+"chp_share": 1.0,
+"eff_eo": null,
+"g": 1041,
+"twh": 2.44
+},
+"gas": {
+"chp_share": 0.57,
+"eff_eo": 0.554,
+"g": 361,
+"twh": 7.13
+}
+}
+},
+"IRL": {
+"2000": {
+"coal": {
+"chp_share": 0.01,
+"eff_eo": 0.385,
+"g": 918,
+"twh": 8.59
+},
+"gas": {
+"chp_share": 0.05,
+"eff_eo": 0.434,
+"g": 463,
+"twh": 9.26
+},
+"oil": {
+"chp_share": 0.01,
+"eff_eo": 0.384,
+"g": 723,
+"twh": 4.64
+}
+},
+"2001": {
+"coal": {
+"chp_share": 0.01,
+"eff_eo": 0.386,
+"g": 917,
+"twh": 9.26
+},
+"gas": {
+"chp_share": 0.05,
+"eff_eo": 0.423,
+"g": 475,
+"twh": 9.15
+},
+"oil": {
+"chp_share": 0.01,
+"eff_eo": 0.363,
+"g": 765,
+"twh": 5.2
+}
+},
+"2002": {
+"coal": {
+"chp_share": 0.01,
+"eff_eo": 0.38,
+"g": 935,
+"twh": 8.9
+},
+"gas": {
+"chp_share": 0.05,
+"eff_eo": 0.45,
+"g": 448,
+"twh": 10.83
+},
+"oil": {
+"chp_share": 0.01,
+"eff_eo": 0.351,
+"g": 789,
+"twh": 3.73
+}
+},
+"2003": {
+"coal": {
+"chp_share": 0.01,
+"eff_eo": 0.385,
+"g": 918,
+"twh": 8.23
+},
+"gas": {
+"chp_share": 0.04,
+"eff_eo": 0.476,
+"g": 424,
+"twh": 13.04
+},
+"oil": {
+"chp_share": 0.02,
+"eff_eo": 0.336,
+"g": 822,
+"twh": 2.45
+}
+},
+"2004": {
+"coal": {
+"chp_share": 0.01,
+"eff_eo": 0.39,
+"g": 897,
+"twh": 7.72
+},
+"gas": {
+"chp_share": 0.04,
+"eff_eo": 0.493,
+"g": 409,
+"twh": 12.89
+},
+"oil": {
+"chp_share": 0.01,
+"eff_eo": 0.347,
+"g": 796,
+"twh": 3.21
+}
+},
+"2005": {
+"coal": {
+"chp_share": 0.01,
+"eff_eo": 0.396,
+"g": 889,
+"twh": 8.84
+},
+"gas": {
+"chp_share": 0.04,
+"eff_eo": 0.487,
+"g": 414,
+"twh": 11.57
+},
+"oil": {
+"chp_share": 0.01,
+"eff_eo": 0.359,
+"g": 770,
+"twh": 3.34
+}
+},
+"2006": {
+"coal": {
+"chp_share": 0.0,
+"eff_eo": 0.411,
+"g": 859,
+"twh": 8.02
+},
+"gas": {
+"chp_share": 0.11,
+"eff_eo": 0.475,
+"g": 410,
+"twh": 13.79
+},
+"oil": {
+"chp_share": 0.01,
+"eff_eo": 0.35,
+"g": 788,
+"twh": 2.83
+}
+},
+"2007": {
+"coal": {
+"chp_share": 0.0,
+"eff_eo": 0.402,
+"g": 880,
+"twh": 7.6
+},
+"gas": {
+"chp_share": 0.11,
+"eff_eo": 0.494,
+"g": 400,
+"twh": 16.06
+},
+"oil": {
+"chp_share": 0.02,
+"eff_eo": 0.403,
+"g": 685,
+"twh": 1.9
+}
+},
+"2008": {
+"coal": {
+"chp_share": 0.0,
+"eff_eo": 0.433,
+"g": 824,
+"twh": 7.9
+},
+"gas": {
+"chp_share": 0.11,
+"eff_eo": 0.499,
+"g": 394,
+"twh": 16.72
+},
+"oil": {
+"chp_share": 0.02,
+"eff_eo": 0.407,
+"g": 680,
+"twh": 1.71
+}
+},
+"2009": {
+"coal": {
+"chp_share": 0.01,
+"eff_eo": 0.426,
+"g": 846,
+"twh": 6.63
+},
+"gas": {
+"chp_share": 0.11,
+"eff_eo": 0.499,
+"g": 397,
+"twh": 16.3
+},
+"oil": {
+"chp_share": 0.03,
+"eff_eo": 0.363,
+"g": 758,
+"twh": 0.92
+}
+},
+"2010": {
+"coal": {
+"chp_share": 0.01,
+"eff_eo": 0.363,
+"g": 984,
+"twh": 5.73
+},
+"gas": {
+"chp_share": 0.1,
+"eff_eo": 0.507,
+"g": 391,
+"twh": 18.11
+},
+"oil": {
+"chp_share": 0.08,
+"eff_eo": 0.362,
+"g": 735,
+"twh": 0.6
+}
+},
+"2011": {
+"coal": {
+"chp_share": 0.0,
+"eff_eo": 0.375,
+"g": 949,
+"twh": 6.07
+},
+"gas": {
+"chp_share": 0.12,
+"eff_eo": 0.519,
+"g": 380,
+"twh": 15.43
+},
+"oil": {
+"chp_share": 0.16,
+"eff_eo": 0.344,
+"g": 741,
+"twh": 0.23
+}
+},
+"2012": {
+"coal": {
+"chp_share": 0.0,
+"eff_eo": 0.374,
+"g": 950,
+"twh": 7.46
+},
+"gas": {
+"chp_share": 0.14,
+"eff_eo": 0.524,
+"g": 377,
+"twh": 14.14
+},
+"oil": {
+"chp_share": 0.18,
+"eff_eo": 0.351,
+"g": 741,
+"twh": 0.24
+}
+},
+"2013": {
+"coal": {
+"chp_share": 0.0,
+"eff_eo": 0.383,
+"g": 932,
+"twh": 6.56
+},
+"gas": {
+"chp_share": 0.15,
+"eff_eo": 0.526,
+"g": 375,
+"twh": 13.13
+},
+"oil": {
+"chp_share": 0.17,
+"eff_eo": 0.351,
+"g": 731,
+"twh": 0.19
+}
+},
+"2014": {
+"coal": {
+"chp_share": 0.0,
+"eff_eo": 0.373,
+"g": 958,
+"twh": 6.45
+},
+"gas": {
+"chp_share": 0.16,
+"eff_eo": 0.536,
+"g": 367,
+"twh": 12.64
+},
+"oil": {
+"chp_share": 0.11,
+"eff_eo": 0.351,
+"g": 748,
+"twh": 0.26
+}
+},
+"2015": {
+"coal": {
+"chp_share": 0.0,
+"eff_eo": 0.379,
+"g": 937,
+"twh": 7.39
+},
+"gas": {
+"chp_share": 0.16,
+"eff_eo": 0.549,
+"g": 360,
+"twh": 12.37
+},
+"oil": {
+"chp_share": 0.14,
+"eff_eo": 0.386,
+"g": 671,
+"twh": 0.41
+}
+},
+"2016": {
+"coal": {
+"chp_share": 0.0,
+"eff_eo": 0.372,
+"g": 955,
+"twh": 7.01
+},
+"gas": {
+"chp_share": 0.14,
+"eff_eo": 0.551,
+"g": 359,
+"twh": 15.33
+},
+"oil": {
+"chp_share": 0.08,
+"eff_eo": 0.359,
+"g": 750,
+"twh": 0.29
+}
+},
+"2017": {
+"coal": {
+"chp_share": 0.0,
+"eff_eo": 0.369,
+"g": 967,
+"twh": 5.81
+},
+"gas": {
+"chp_share": 0.13,
+"eff_eo": 0.546,
+"g": 363,
+"twh": 15.68
+},
+"oil": {
+"chp_share": 0.04,
+"eff_eo": 0.349,
+"g": 777,
+"twh": 0.14
+}
+},
+"2018": {
+"coal": {
+"chp_share": 0.0,
+"eff_eo": 0.38,
+"g": 954,
+"twh": 4.24
+},
+"gas": {
+"chp_share": 0.13,
+"eff_eo": 0.549,
+"g": 361,
+"twh": 16.01
+},
+"oil": {
+"chp_share": 0.03,
+"eff_eo": 0.336,
+"g": 813,
+"twh": 0.14
+}
+},
+"2019": {
+"coal": {
+"chp_share": 0.01,
+"eff_eo": 0.36,
+"g": 1037,
+"twh": 2.43
+},
+"gas": {
+"chp_share": 0.13,
+"eff_eo": 0.53,
+"g": 372,
+"twh": 15.91
+},
+"oil": {
+"chp_share": 0.01,
+"eff_eo": 0.304,
+"g": 904,
+"twh": 0.28
+}
+},
+"2020": {
+"coal": {
+"chp_share": 0.01,
+"eff_eo": 0.336,
+"g": 1088,
+"twh": 1.59
+},
+"gas": {
+"chp_share": 0.12,
+"eff_eo": 0.536,
+"g": 371,
+"twh": 16.24
+},
+"oil": {
+"chp_share": 0.01,
+"eff_eo": 0.31,
+"g": 891,
+"twh": 0.39
+}
+},
+"2021": {
+"coal": {
+"chp_share": 0.01,
+"eff_eo": 0.352,
+"g": 984,
+"twh": 3.04
+},
+"gas": {
+"chp_share": 0.13,
+"eff_eo": 0.544,
+"g": 363,
+"twh": 15.16
+},
+"oil": {
+"chp_share": 0.0,
+"eff_eo": 0.341,
+"g": 813,
+"twh": 1.45
+}
+},
+"2022": {
+"coal": {
+"chp_share": 0.01,
+"eff_eo": 0.364,
+"g": 953,
+"twh": 2.61
+},
+"gas": {
+"chp_share": 0.12,
+"eff_eo": 0.534,
+"g": 368,
+"twh": 16.53
+},
+"oil": {
+"chp_share": 0.0,
+"eff_eo": 0.358,
+"g": 774,
+"twh": 1.08
+}
+},
+"2023": {
+"coal": {
+"chp_share": 0.01,
+"eff_eo": 0.335,
+"g": 1037,
+"twh": 1.36
+},
+"gas": {
+"chp_share": 0.12,
+"eff_eo": 0.534,
+"g": 370,
+"twh": 15.35
+},
+"oil": {
+"chp_share": 0.02,
+"eff_eo": 0.342,
+"g": 803,
+"twh": 0.23
+}
+},
+"2024": {
+"coal": {
+"chp_share": 0.0,
+"eff_eo": 0.339,
+"g": 1005,
+"twh": 0.63
+},
+"gas": {
+"chp_share": 0.12,
+"eff_eo": 0.524,
+"g": 376,
+"twh": 15.1
+},
+"oil": {
+"chp_share": 0.01,
+"eff_eo": 0.34,
+"g": 811,
+"twh": 0.6
+}
+}
+},
+"ITA": {
+"2000": {
+"coal": {
+"chp_share": 0.02,
+"eff_eo": 0.37,
+"g": 911,
+"twh": 26.27
+},
+"gas": {
+"chp_share": 0.42,
+"eff_eo": 0.432,
+"g": 433,
+"twh": 101.36
+},
+"oil": {
+"chp_share": 0.15,
+"eff_eo": 0.377,
+"g": 706,
+"twh": 85.88
+}
+},
+"2001": {
+"coal": {
+"chp_share": 0.02,
+"eff_eo": 0.38,
+"g": 889,
+"twh": 31.73
+},
+"gas": {
+"chp_share": 0.46,
+"eff_eo": 0.437,
+"g": 404,
+"twh": 104.19
+},
+"oil": {
+"chp_share": 0.15,
+"eff_eo": 0.38,
+"g": 711,
+"twh": 75.01
+}
+},
+"2002": {
+"coal": {
+"chp_share": 0.02,
+"eff_eo": 0.37,
+"g": 912,
+"twh": 35.45
+},
+"gas": {
+"chp_share": 0.44,
+"eff_eo": 0.441,
+"g": 437,
+"twh": 99.41
+},
+"oil": {
+"chp_share": 0.24,
+"eff_eo": 0.411,
+"g": 644,
+"twh": 87.76
+}
+},
+"2003": {
+"coal": {
+"chp_share": 0.02,
+"eff_eo": 0.373,
+"g": 906,
+"twh": 38.81
+},
+"gas": {
+"chp_share": 0.39,
+"eff_eo": 0.555,
+"g": 422,
+"twh": 117.3
+},
+"oil": {
+"chp_share": 0.26,
+"eff_eo": 0.492,
+"g": 695,
+"twh": 75.99
+}
+},
+"2004": {
+"coal": {
+"chp_share": 0.01,
+"eff_eo": 0.36,
+"g": 942,
+"twh": 45.52
+},
+"gas": {
+"chp_share": 0.43,
+"eff_eo": 0.485,
+"g": 414,
+"twh": 129.77
+},
+"oil": {
+"chp_share": 0.34,
+"eff_eo": 0.372,
+"g": 724,
+"twh": 58.89
+}
+},
+"2005": {
+"coal": {
+"chp_share": 0.01,
+"eff_eo": 0.362,
+"g": 939,
+"twh": 43.61
+},
+"gas": {
+"chp_share": 0.45,
+"eff_eo": 0.498,
+"g": 405,
+"twh": 149.26
+},
+"oil": {
+"chp_share": 0.41,
+"eff_eo": 0.363,
+"g": 715,
+"twh": 47.12
+}
+},
+"2006": {
+"coal": {
+"chp_share": 0.01,
+"eff_eo": 0.359,
+"g": 945,
+"twh": 44.21
+},
+"gas": {
+"chp_share": 0.47,
+"eff_eo": 0.508,
+"g": 395,
+"twh": 158.08
+},
+"oil": {
+"chp_share": 0.41,
+"eff_eo": 0.356,
+"g": 744,
+"twh": 45.88
+}
+},
+"2007": {
+"coal": {
+"chp_share": 0.01,
+"eff_eo": 0.367,
+"g": 927,
+"twh": 44.11
+},
+"gas": {
+"chp_share": 0.47,
+"eff_eo": 0.514,
+"g": 392,
+"twh": 172.65
+},
+"oil": {
+"chp_share": 0.54,
+"eff_eo": 0.328,
+"g": 770,
+"twh": 35.41
+}
+},
+"2008": {
+"coal": {
+"chp_share": 0.01,
+"eff_eo": 0.359,
+"g": 946,
+"twh": 43.07
+},
+"gas": {
+"chp_share": 0.45,
+"eff_eo": 0.524,
+"g": 388,
+"twh": 172.7
+},
+"oil": {
+"chp_share": 0.58,
+"eff_eo": 0.328,
+"g": 771,
+"twh": 31.46
+}
+},
+"2009": {
+"coal": {
+"chp_share": 0.0,
+"eff_eo": 0.371,
+"g": 918,
+"twh": 39.74
+},
+"gas": {
+"chp_share": 0.53,
+"eff_eo": 0.519,
+"g": 387,
+"twh": 147.27
+},
+"oil": {
+"chp_share": 0.58,
+"eff_eo": 0.324,
+"g": 727,
+"twh": 26.02
+}
+},
+"2010": {
+"coal": {
+"chp_share": 0.0,
+"eff_eo": 0.379,
+"g": 898,
+"twh": 39.73
+},
+"gas": {
+"chp_share": 0.57,
+"eff_eo": 0.514,
+"g": 389,
+"twh": 152.74
+},
+"oil": {
+"chp_share": 0.77,
+"eff_eo": 0.288,
+"g": 793,
+"twh": 21.71
+}
+},
+"2011": {
+"coal": {
+"chp_share": 0.0,
+"eff_eo": 0.384,
+"g": 886,
+"twh": 44.73
+},
+"gas": {
+"chp_share": 0.53,
+"eff_eo": 0.524,
+"g": 387,
+"twh": 144.55
+},
+"oil": {
+"chp_share": 0.8,
+"eff_eo": 0.269,
+"g": 762,
+"twh": 19.89
+}
+},
+"2012": {
+"coal": {
+"chp_share": 0.0,
+"eff_eo": 0.391,
+"g": 871,
+"twh": 49.14
+},
+"gas": {
+"chp_share": 0.59,
+"eff_eo": 0.524,
+"g": 388,
+"twh": 129.06
+},
+"oil": {
+"chp_share": 0.81,
+"eff_eo": 0.336,
+"g": 734,
+"twh": 18.89
+}
+},
+"2013": {
+"coal": {
+"chp_share": 0.0,
+"eff_eo": 0.384,
+"g": 887,
+"twh": 45.1
+},
+"gas": {
+"chp_share": 0.62,
+"eff_eo": 0.518,
+"g": 381,
+"twh": 108.88
+},
+"oil": {
+"chp_share": 0.82,
+"eff_eo": 0.332,
+"g": 661,
+"twh": 15.48
+}
+},
+"2014": {
+"coal": {
+"chp_share": 0.0,
+"eff_eo": 0.386,
+"g": 882,
+"twh": 43.45
+},
+"gas": {
+"chp_share": 0.66,
+"eff_eo": 0.508,
+"g": 386,
+"twh": 93.64
+},
+"oil": {
+"chp_share": 0.82,
+"eff_eo": 0.335,
+"g": 699,
+"twh": 14.16
+}
+},
+"2015": {
+"coal": {
+"chp_share": 0.0,
+"eff_eo": 0.38,
+"g": 896,
+"twh": 43.2
+},
+"gas": {
+"chp_share": 0.66,
+"eff_eo": 0.53,
+"g": 376,
+"twh": 110.86
+},
+"oil": {
+"chp_share": 0.75,
+"eff_eo": 0.357,
+"g": 783,
+"twh": 13.38
+}
+},
+"2016": {
+"coal": {
+"chp_share": 0.0,
+"eff_eo": 0.386,
+"g": 882,
+"twh": 35.61
+},
+"gas": {
+"chp_share": 0.64,
+"eff_eo": 0.532,
+"g": 374,
+"twh": 126.15
+},
+"oil": {
+"chp_share": 0.83,
+"eff_eo": 0.348,
+"g": 790,
+"twh": 12.13
+}
+},
+"2017": {
+"coal": {
+"chp_share": 0.0,
+"eff_eo": 0.388,
+"g": 876,
+"twh": 32.63
+},
+"gas": {
+"chp_share": 0.62,
+"eff_eo": 0.534,
+"g": 373,
+"twh": 140.35
+},
+"oil": {
+"chp_share": 0.82,
+"eff_eo": 0.347,
+"g": 801,
+"twh": 11.53
+}
+},
+"2018": {
+"coal": {
+"chp_share": 0.0,
+"eff_eo": 0.384,
+"g": 886,
+"twh": 28.47
+},
+"gas": {
+"chp_share": 0.63,
+"eff_eo": 0.533,
+"g": 374,
+"twh": 128.54
+},
+"oil": {
+"chp_share": 0.89,
+"eff_eo": 0.33,
+"g": 818,
+"twh": 11.03
+}
+},
+"2019": {
+"coal": {
+"chp_share": 0.01,
+"eff_eo": 0.376,
+"g": 904,
+"twh": 18.84
+},
+"gas": {
+"chp_share": 0.59,
+"eff_eo": 0.535,
+"g": 373,
+"twh": 141.69
+},
+"oil": {
+"chp_share": 0.87,
+"eff_eo": 0.332,
+"g": 805,
+"twh": 10.15
+}
+},
+"2020": {
+"coal": {
+"chp_share": 0.01,
+"eff_eo": 0.343,
+"g": 990,
+"twh": 13.38
+},
+"gas": {
+"chp_share": 0.58,
+"eff_eo": 0.532,
+"g": 375,
+"twh": 133.68
+},
+"oil": {
+"chp_share": 0.88,
+"eff_eo": 0.33,
+"g": 750,
+"twh": 10.04
+}
+},
+"2021": {
+"coal": {
+"chp_share": 0.0,
+"eff_eo": 0.341,
+"g": 1000,
+"twh": 14.02
+},
+"gas": {
+"chp_share": 0.57,
+"eff_eo": 0.536,
+"g": 368,
+"twh": 144.0
+},
+"oil": {
+"chp_share": 0.73,
+"eff_eo": 0.349,
+"g": 1006,
+"twh": 7.75
+}
+},
+"2022": {
+"coal": {
+"chp_share": 0.0,
+"eff_eo": 0.344,
+"g": 991,
+"twh": 22.61
+},
+"gas": {
+"chp_share": 0.59,
+"eff_eo": 0.548,
+"g": 361,
+"twh": 141.45
+},
+"oil": {
+"chp_share": 0.78,
+"eff_eo": 0.371,
+"g": 811,
+"twh": 12.86
+}
+},
+"2023": {
+"coal": {
+"chp_share": 0.0,
+"eff_eo": 0.35,
+"g": 973,
+"twh": 13.22
+},
+"gas": {
+"chp_share": 0.64,
+"eff_eo": 0.544,
+"g": 361,
+"twh": 118.99
+},
+"oil": {
+"chp_share": 0.83,
+"eff_eo": 0.368,
+"g": 871,
+"twh": 10.19
+}
+},
+"2024": {
+"coal": {
+"chp_share": 0.0,
+"eff_eo": 0.35,
+"g": 974,
+"twh": 3.95
+},
+"gas": {
+"chp_share": 0.6,
+"eff_eo": 0.547,
+"g": 360,
+"twh": 118.55
+},
+"oil": {
+"chp_share": 0.91,
+"eff_eo": 0.355,
+"g": 989,
+"twh": 8.58
+}
+}
+},
+"LTU": {
+"2000": {
+"gas": {
+"chp_share": 1.0,
+"eff_eo": null,
+"g": 490,
+"twh": 1.62
+},
+"oil": {
+"chp_share": 1.0,
+"eff_eo": null,
+"g": 632,
+"twh": 0.66
+}
+},
+"2001": {
+"gas": {
+"chp_share": 1.0,
+"eff_eo": null,
+"g": 471,
+"twh": 1.88
+},
+"oil": {
+"chp_share": 1.0,
+"eff_eo": null,
+"g": 680,
+"twh": 0.72
+}
+},
+"2002": {
+"gas": {
+"chp_share": 1.0,
+"eff_eo": null,
+"g": 439,
+"twh": 2.11
+},
+"oil": {
+"chp_share": 1.0,
+"eff_eo": null,
+"g": 774,
+"twh": 0.55
+}
+},
+"2003": {
+"gas": {
+"chp_share": 1.0,
+"eff_eo": null,
+"g": 437,
+"twh": 2.52
+},
+"oil": {
+"chp_share": 1.0,
+"eff_eo": null,
+"g": 792,
+"twh": 0.33
+}
+},
+"2004": {
+"gas": {
+"chp_share": 1.0,
+"eff_eo": null,
+"g": 438,
+"twh": 2.69
+},
+"oil": {
+"chp_share": 1.0,
+"eff_eo": null,
+"g": 859,
+"twh": 0.36
+}
+},
+"2005": {
+"gas": {
+"chp_share": 1.0,
+"eff_eo": null,
+"g": 440,
+"twh": 3.02
+},
+"oil": {
+"chp_share": 1.0,
+"eff_eo": null,
+"g": 920,
+"twh": 0.4
+}
+},
+"2006": {
+"gas": {
+"chp_share": 1.0,
+"eff_eo": null,
+"g": 449,
+"twh": 2.46
+},
+"oil": {
+"chp_share": 1.0,
+"eff_eo": null,
+"g": 846,
+"twh": 0.33
+}
+},
+"2007": {
+"gas": {
+"chp_share": 1.0,
+"eff_eo": null,
+"g": 449,
+"twh": 2.4
+},
+"oil": {
+"chp_share": 1.0,
+"eff_eo": null,
+"g": 765,
+"twh": 0.41
+}
+},
+"2008": {
+"gas": {
+"chp_share": 1.0,
+"eff_eo": null,
+"g": 461,
+"twh": 2.03
+},
+"oil": {
+"chp_share": 1.0,
+"eff_eo": null,
+"g": 554,
+"twh": 0.57
+}
+},
+"2009": {
+"gas": {
+"chp_share": 1.0,
+"eff_eo": null,
+"g": 459,
+"twh": 2.1
+},
+"oil": {
+"chp_share": 1.0,
+"eff_eo": null,
+"g": 550,
+"twh": 0.73
+}
+},
+"2010": {
+"gas": {
+"chp_share": 1.0,
+"eff_eo": null,
+"g": 464,
+"twh": 3.19
+},
+"oil": {
+"chp_share": 1.0,
+"eff_eo": null,
+"g": 546,
+"twh": 0.65
+}
+},
+"2011": {
+"gas": {
+"chp_share": 1.0,
+"eff_eo": null,
+"g": 444,
+"twh": 2.67
+},
+"oil": {
+"chp_share": 1.0,
+"eff_eo": null,
+"g": 588,
+"twh": 0.21
+}
+},
+"2012": {
+"gas": {
+"chp_share": 1.0,
+"eff_eo": null,
+"g": 412,
+"twh": 2.88
+},
+"oil": {
+"chp_share": 1.0,
+"eff_eo": null,
+"g": 782,
+"twh": 0.24
+}
+},
+"2013": {
+"gas": {
+"chp_share": 1.0,
+"eff_eo": null,
+"g": 404,
+"twh": 2.22
+},
+"oil": {
+"chp_share": 1.0,
+"eff_eo": null,
+"g": 609,
+"twh": 0.21
+}
+},
+"2014": {
+"gas": {
+"chp_share": 1.0,
+"eff_eo": null,
+"g": 407,
+"twh": 1.75
+},
+"oil": {
+"chp_share": 1.0,
+"eff_eo": null,
+"g": 522,
+"twh": 0.16
+}
+},
+"2015": {
+"gas": {
+"chp_share": 1.0,
+"eff_eo": null,
+"g": 375,
+"twh": 1.98
+},
+"oil": {
+"chp_share": 1.0,
+"eff_eo": null,
+"g": 518,
+"twh": 0.28
+}
+},
+"2016": {
+"gas": {
+"chp_share": 1.0,
+"eff_eo": null,
+"g": 393,
+"twh": 0.99
+},
+"oil": {
+"chp_share": 1.0,
+"eff_eo": null,
+"g": 462,
+"twh": 0.22
+}
+},
+"2017": {
+"gas": {
+"chp_share": 1.0,
+"eff_eo": null,
+"g": 413,
+"twh": 0.6
+},
+"oil": {
+"chp_share": 1.0,
+"eff_eo": null,
+"g": 428,
+"twh": 0.14
+}
+},
+"2018": {
+"gas": {
+"chp_share": 1.0,
+"eff_eo": null,
+"g": 412,
+"twh": 0.33
+},
+"oil": {
+"chp_share": 1.0,
+"eff_eo": null,
+"g": 448,
+"twh": 0.13
+}
+},
+"2019": {
+"gas": {
+"chp_share": 1.0,
+"eff_eo": null,
+"g": 383,
+"twh": 0.52
+}
+},
+"2020": {
+"gas": {
+"chp_share": 1.0,
+"eff_eo": null,
+"g": 365,
+"twh": 1.7
+},
+"oil": {
+"chp_share": 1.0,
+"eff_eo": null,
+"g": 459,
+"twh": 0.12
+}
+},
+"2021": {
+"gas": {
+"chp_share": 1.0,
+"eff_eo": null,
+"g": 380,
+"twh": 1.22
+}
+},
+"2022": {
+"gas": {
+"chp_share": 1.0,
+"eff_eo": null,
+"g": 356,
+"twh": 0.51
+},
+"oil": {
+"chp_share": 1.0,
+"eff_eo": null,
+"g": 490,
+"twh": 0.38
+}
+},
+"2023": {
+"gas": {
+"chp_share": 1.0,
+"eff_eo": null,
+"g": 348,
+"twh": 0.58
+},
+"oil": {
+"chp_share": 1.0,
+"eff_eo": null,
+"g": 591,
+"twh": 0.21
+}
+},
+"2024": {
+"gas": {
+"chp_share": 1.0,
+"eff_eo": null,
+"g": 330,
+"twh": 0.84
+},
+"oil": {
+"chp_share": 1.0,
+"eff_eo": null,
+"g": 375,
+"twh": 0.14
+}
+}
+},
+"LUX": {
+"2000": {
+"gas": {
+"chp_share": 1.0,
+"eff_eo": null,
+"g": 569,
+"twh": 0.21
+}
+},
+"2001": {
+"gas": {
+"chp_share": 0.39,
+"eff_eo": 0.546,
+"g": 444,
+"twh": 0.67
+}
+},
+"2002": {
+"gas": {
+"chp_share": 0.13,
+"eff_eo": 0.546,
+"g": 386,
+"twh": 2.62
+}
+},
+"2003": {
+"gas": {
+"chp_share": 0.15,
+"eff_eo": 0.549,
+"g": 367,
+"twh": 2.62
+}
+},
+"2004": {
+"gas": {
+"chp_share": 0.13,
+"eff_eo": 0.549,
+"g": 368,
+"twh": 3.15
+}
+},
+"2005": {
+"gas": {
+"chp_share": 0.13,
+"eff_eo": 0.549,
+"g": 368,
+"twh": 3.11
+}
+},
+"2006": {
+"gas": {
+"chp_share": 0.13,
+"eff_eo": 0.547,
+"g": 369,
+"twh": 3.25
+}
+},
+"2007": {
+"gas": {
+"chp_share": 0.12,
+"eff_eo": 0.544,
+"g": 371,
+"twh": 2.89
+}
+},
+"2008": {
+"gas": {
+"chp_share": 0.16,
+"eff_eo": 0.547,
+"g": 370,
+"twh": 2.4
+}
+},
+"2009": {
+"gas": {
+"chp_share": 0.12,
+"eff_eo": 0.544,
+"g": 371,
+"twh": 2.84
+}
+},
+"2010": {
+"gas": {
+"chp_share": 0.13,
+"eff_eo": 0.542,
+"g": 373,
+"twh": 2.92
+}
+},
+"2011": {
+"gas": {
+"chp_share": 0.17,
+"eff_eo": 0.541,
+"g": 374,
+"twh": 2.34
+}
+},
+"2012": {
+"gas": {
+"chp_share": 0.16,
+"eff_eo": 0.533,
+"g": 379,
+"twh": 2.39
+}
+},
+"2013": {
+"gas": {
+"chp_share": 0.25,
+"eff_eo": 0.536,
+"g": 380,
+"twh": 1.42
+}
+},
+"2014": {
+"gas": {
+"chp_share": 0.21,
+"eff_eo": 0.537,
+"g": 377,
+"twh": 1.45
+}
+},
+"2015": {
+"gas": {
+"chp_share": 0.32,
+"eff_eo": 0.536,
+"g": 382,
+"twh": 0.84
+}
+},
+"2016": {
+"gas": {
+"chp_share": 1.0,
+"eff_eo": null,
+"g": 405,
+"twh": 0.26
+}
+},
+"2017": {
+"gas": {
+"chp_share": 1.0,
+"eff_eo": null,
+"g": 398,
+"twh": 0.22
+}
+},
+"2018": {
+"gas": {
+"chp_share": 1.0,
+"eff_eo": null,
+"g": 394,
+"twh": 0.2
+}
+},
+"2019": {
+"gas": {
+"chp_share": 1.0,
+"eff_eo": null,
+"g": 395,
+"twh": 0.19
+}
+},
+"2020": {
+"gas": {
+"chp_share": 1.0,
+"eff_eo": null,
+"g": 397,
+"twh": 0.18
+}
+},
+"2021": {
+"gas": {
+"chp_share": 1.0,
+"eff_eo": null,
+"g": 407,
+"twh": 0.17
+}
+}
+},
+"LVA": {
+"2000": {
+"gas": {
+"chp_share": 1.0,
+"eff_eo": null,
+"g": 410,
+"twh": 1.13
+},
+"oil": {
+"chp_share": 1.0,
+"eff_eo": null,
+"g": 712,
+"twh": 0.11
+}
+},
+"2001": {
+"gas": {
+"chp_share": 1.0,
+"eff_eo": null,
+"g": 421,
+"twh": 1.3
+}
+},
+"2002": {
+"gas": {
+"chp_share": 1.0,
+"eff_eo": null,
+"g": 419,
+"twh": 1.31
+},
+"oil": {
+"chp_share": 1.0,
+"eff_eo": null,
+"g": 536,
+"twh": 0.14
+}
+},
+"2003": {
+"gas": {
+"chp_share": 1.0,
+"eff_eo": null,
+"g": 404,
+"twh": 1.53
+}
+},
+"2004": {
+"gas": {
+"chp_share": 1.0,
+"eff_eo": null,
+"g": 406,
+"twh": 1.43
+}
+},
+"2005": {
+"gas": {
+"chp_share": 1.0,
+"eff_eo": null,
+"g": 402,
+"twh": 1.49
+}
+},
+"2006": {
+"gas": {
+"chp_share": 1.0,
+"eff_eo": null,
+"g": 375,
+"twh": 2.1
+}
+},
+"2007": {
+"gas": {
+"chp_share": 1.0,
+"eff_eo": null,
+"g": 378,
+"twh": 1.93
+}
+},
+"2008": {
+"gas": {
+"chp_share": 1.0,
+"eff_eo": null,
+"g": 380,
+"twh": 2.06
+}
+},
+"2009": {
+"gas": {
+"chp_share": 1.0,
+"eff_eo": null,
+"g": 369,
+"twh": 2.01
+}
+},
+"2010": {
+"gas": {
+"chp_share": 1.0,
+"eff_eo": null,
+"g": 356,
+"twh": 2.99
+}
+},
+"2011": {
+"gas": {
+"chp_share": 1.0,
+"eff_eo": null,
+"g": 347,
+"twh": 3.01
+}
+},
+"2012": {
+"gas": {
+"chp_share": 1.0,
+"eff_eo": null,
+"g": 375,
+"twh": 2.06
+}
+},
+"2013": {
+"gas": {
+"chp_share": 1.0,
+"eff_eo": null,
+"g": 380,
+"twh": 2.67
+}
+},
+"2014": {
+"gas": {
+"chp_share": 1.0,
+"eff_eo": null,
+"g": 373,
+"twh": 2.34
+}
+},
+"2015": {
+"gas": {
+"chp_share": 1.0,
+"eff_eo": null,
+"g": 370,
+"twh": 2.76
+}
+},
+"2016": {
+"gas": {
+"chp_share": 1.0,
+"eff_eo": null,
+"g": 350,
+"twh": 2.94
+}
+},
+"2017": {
+"gas": {
+"chp_share": 1.0,
+"eff_eo": null,
+"g": 326,
+"twh": 2.07
+}
+},
+"2018": {
+"gas": {
+"chp_share": 1.0,
+"eff_eo": null,
+"g": 337,
+"twh": 3.22
+}
+},
+"2019": {
+"gas": {
+"chp_share": 1.0,
+"eff_eo": null,
+"g": 339,
+"twh": 3.25
+}
+},
+"2020": {
+"gas": {
+"chp_share": 1.0,
+"eff_eo": null,
+"g": 338,
+"twh": 2.08
+}
+},
+"2021": {
+"gas": {
+"chp_share": 1.0,
+"eff_eo": null,
+"g": 327,
+"twh": 2.13
+}
+},
+"2022": {
+"gas": {
+"chp_share": 1.0,
+"eff_eo": null,
+"g": 327,
+"twh": 1.21
+}
+},
+"2023": {
+"gas": {
+"chp_share": 1.0,
+"eff_eo": null,
+"g": 338,
+"twh": 1.42
+}
+},
+"2024": {
+"gas": {
+"chp_share": 1.0,
+"eff_eo": null,
+"g": 331,
+"twh": 1.68
+}
+}
+},
+"MDA": {
+"2010": {
+"gas": {
+"chp_share": 1.0,
+"eff_eo": null,
+"g": 380,
+"twh": 0.96
+}
+},
+"2011": {
+"gas": {
+"chp_share": 1.0,
+"eff_eo": null,
+"g": 374,
+"twh": 0.92
+}
+},
+"2012": {
+"gas": {
+"chp_share": 1.0,
+"eff_eo": null,
+"g": 376,
+"twh": 0.88
+}
+},
+"2013": {
+"gas": {
+"chp_share": 0.99,
+"eff_eo": null,
+"g": 375,
+"twh": 0.84
+}
+},
+"2014": {
+"gas": {
+"chp_share": 0.99,
+"eff_eo": null,
+"g": 392,
+"twh": 0.88
+}
+},
+"2015": {
+"gas": {
+"chp_share": 1.0,
+"eff_eo": null,
+"g": 365,
+"twh": 0.86
+}
+},
+"2016": {
+"gas": {
+"chp_share": 1.0,
+"eff_eo": null,
+"g": 364,
+"twh": 0.83
+}
+},
+"2017": {
+"gas": {
+"chp_share": 1.0,
+"eff_eo": null,
+"g": 364,
+"twh": 0.8
+}
+},
+"2018": {
+"gas": {
+"chp_share": 1.0,
+"eff_eo": null,
+"g": 368,
+"twh": 0.85
+}
+},
+"2019": {
+"gas": {
+"chp_share": 1.0,
+"eff_eo": null,
+"g": 355,
+"twh": 0.8
+}
+},
+"2020": {
+"gas": {
+"chp_share": 1.0,
+"eff_eo": null,
+"g": 352,
+"twh": 0.85
+}
+},
+"2021": {
+"gas": {
+"chp_share": 1.0,
+"eff_eo": null,
+"g": 346,
+"twh": 0.91
+}
+},
+"2022": {
+"gas": {
+"chp_share": 1.0,
+"eff_eo": null,
+"g": 344,
+"twh": 0.54
+},
+"oil": {
+"chp_share": 0.99,
+"eff_eo": null,
+"g": 636,
+"twh": 0.19
+}
+},
+"2023": {
+"gas": {
+"chp_share": 1.0,
+"eff_eo": null,
+"g": 352,
+"twh": 0.42
+},
+"oil": {
+"chp_share": 1.0,
+"eff_eo": null,
+"g": 559,
+"twh": 0.3
+}
+},
+"2024": {
+"gas": {
+"chp_share": 1.0,
+"eff_eo": null,
+"g": 347,
+"twh": 0.8
+}
+}
+},
+"MKD": {
+"2000": {
+"coal": {
+"chp_share": 0.0,
+"eff_eo": 0.368,
+"g": 989,
+"twh": 5.21
+},
+"oil": {
+"chp_share": 0.02,
+"eff_eo": 0.366,
+"g": 765,
+"twh": 0.43
+}
+},
+"2001": {
+"coal": {
+"chp_share": 0.0,
+"eff_eo": 0.348,
+"g": 1044,
+"twh": 5.57
+},
+"oil": {
+"chp_share": 0.01,
+"eff_eo": 0.359,
+"g": 778,
+"twh": 0.17
+}
+},
+"2002": {
+"coal": {
+"chp_share": 0.0,
+"eff_eo": 0.365,
+"g": 995,
+"twh": 5.12
+},
+"oil": {
+"chp_share": 0.0,
+"eff_eo": 0.36,
+"g": 774,
+"twh": 0.21
+}
+},
+"2003": {
+"coal": {
+"chp_share": 0.0,
+"eff_eo": 0.353,
+"g": 1032,
+"twh": 5.34
+}
+},
+"2004": {
+"coal": {
+"chp_share": 0.0,
+"eff_eo": 0.35,
+"g": 1040,
+"twh": 5.16
+}
+},
+"2005": {
+"coal": {
+"chp_share": 0.0,
+"eff_eo": 0.356,
+"g": 1023,
+"twh": 5.44
+}
+},
+"2006": {
+"coal": {
+"chp_share": 0.0,
+"eff_eo": 0.345,
+"g": 1054,
+"twh": 5.11
+},
+"oil": {
+"chp_share": 0.0,
+"eff_eo": 0.362,
+"g": 769,
+"twh": 0.25
+}
+},
+"2007": {
+"coal": {
+"chp_share": 0.0,
+"eff_eo": 0.34,
+"g": 1071,
+"twh": 5.01
+},
+"oil": {
+"chp_share": 0.0,
+"eff_eo": 0.352,
+"g": 792,
+"twh": 0.48
+}
+},
+"2008": {
+"coal": {
+"chp_share": 0.0,
+"eff_eo": 0.341,
+"g": 1067,
+"twh": 5.29
+},
+"oil": {
+"chp_share": 0.0,
+"eff_eo": 0.346,
+"g": 806,
+"twh": 0.18
+}
+},
+"2009": {
+"coal": {
+"chp_share": 0.0,
+"eff_eo": 0.361,
+"g": 1007,
+"twh": 5.3
+},
+"oil": {
+"chp_share": 0.0,
+"eff_eo": 0.374,
+"g": 746,
+"twh": 0.25
+}
+},
+"2010": {
+"coal": {
+"chp_share": 0.0,
+"eff_eo": 0.346,
+"g": 1050,
+"twh": 4.74
+}
+},
+"2011": {
+"coal": {
+"chp_share": 0.0,
+"eff_eo": 0.337,
+"g": 1080,
+"twh": 5.17
+}
+},
+"2012": {
+"coal": {
+"chp_share": 0.0,
+"eff_eo": 0.334,
+"g": 1088,
+"twh": 4.83
+},
+"gas": {
+"chp_share": 1.0,
+"eff_eo": null,
+"g": 393,
+"twh": 0.3
+}
+},
+"2013": {
+"coal": {
+"chp_share": 0.0,
+"eff_eo": 0.334,
+"g": 1090,
+"twh": 4.03
+},
+"gas": {
+"chp_share": 1.0,
+"eff_eo": null,
+"g": 371,
+"twh": 0.36
+},
+"oil": {
+"chp_share": 0.0,
+"eff_eo": 0.33,
+"g": 844,
+"twh": 0.11
+}
+},
+"2014": {
+"coal": {
+"chp_share": 0.0,
+"eff_eo": 0.33,
+"g": 1103,
+"twh": 3.74
+},
+"gas": {
+"chp_share": 1.0,
+"eff_eo": null,
+"g": 362,
+"twh": 0.2
+},
+"oil": {
+"chp_share": 0.0,
+"eff_eo": 0.326,
+"g": 854,
+"twh": 0.15
+}
+},
+"2015": {
+"coal": {
+"chp_share": 0.0,
+"eff_eo": 0.325,
+"g": 1117,
+"twh": 3.29
+},
+"gas": {
+"chp_share": 1.0,
+"eff_eo": null,
+"g": 350,
+"twh": 0.18
+},
+"oil": {
+"chp_share": 0.0,
+"eff_eo": 0.32,
+"g": 871,
+"twh": 0.14
+}
+},
+"2016": {
+"coal": {
+"chp_share": 0.0,
+"eff_eo": 0.333,
+"g": 1093,
+"twh": 2.89
+},
+"gas": {
+"chp_share": 1.0,
+"eff_eo": null,
+"g": 368,
+"twh": 0.57
+},
+"oil": {
+"chp_share": 0.0,
+"eff_eo": 0.323,
+"g": 863,
+"twh": 0.1
+}
+},
+"2017": {
+"coal": {
+"chp_share": 0.0,
+"eff_eo": 0.339,
+"g": 1074,
+"twh": 3.39
+},
+"gas": {
+"chp_share": 1.0,
+"eff_eo": null,
+"g": 369,
+"twh": 0.83
+}
+},
+"2018": {
+"coal": {
+"chp_share": 0.0,
+"eff_eo": 0.326,
+"g": 1116,
+"twh": 2.85
+},
+"gas": {
+"chp_share": 1.0,
+"eff_eo": null,
+"g": 368,
+"twh": 0.75
+}
+},
+"2019": {
+"coal": {
+"chp_share": 0.0,
+"eff_eo": 0.336,
+"g": 1081,
+"twh": 3.51
+},
+"gas": {
+"chp_share": 1.0,
+"eff_eo": null,
+"g": 378,
+"twh": 0.96
+}
+},
+"2020": {
+"coal": {
+"chp_share": 0.0,
+"eff_eo": 0.33,
+"g": 1103,
+"twh": 2.63
+},
+"gas": {
+"chp_share": 1.0,
+"eff_eo": null,
+"g": 371,
+"twh": 1.14
+}
+},
+"2021": {
+"coal": {
+"chp_share": 0.0,
+"eff_eo": 0.327,
+"g": 1111,
+"twh": 2.19
+},
+"gas": {
+"chp_share": 1.0,
+"eff_eo": null,
+"g": 372,
+"twh": 1.55
+},
+"oil": {
+"chp_share": 0.0,
+"eff_eo": 0.325,
+"g": 857,
+"twh": 0.14
+}
+},
+"2022": {
+"coal": {
+"chp_share": 0.0,
+"eff_eo": 0.294,
+"g": 1236,
+"twh": 2.77
+},
+"gas": {
+"chp_share": 1.0,
+"eff_eo": null,
+"g": 362,
+"twh": 0.99
+},
+"oil": {
+"chp_share": 0.0,
+"eff_eo": 0.34,
+"g": 820,
+"twh": 0.57
+}
+},
+"2023": {
+"coal": {
+"chp_share": 0.0,
+"eff_eo": 0.305,
+"g": 1193,
+"twh": 2.77
+},
+"gas": {
+"chp_share": 1.0,
+"eff_eo": null,
+"g": 356,
+"twh": 1.38
+},
+"oil": {
+"chp_share": 0.0,
+"eff_eo": 0.35,
+"g": 796,
+"twh": 0.53
+}
+},
+"2024": {
+"coal": {
+"chp_share": 0.0,
+"eff_eo": 0.323,
+"g": 1126,
+"twh": 2.36
+},
+"gas": {
+"chp_share": 1.0,
+"eff_eo": null,
+"g": 356,
+"twh": 1.29
+},
+"oil": {
+"chp_share": 0.0,
+"eff_eo": 0.321,
+"g": 868,
+"twh": 0.17
+}
+}
+},
+"MLT": {
+"2000": {
+"oil": {
+"chp_share": 0.0,
+"eff_eo": 0.331,
+"g": 836,
+"twh": 1.92
+}
+},
+"2001": {
+"oil": {
+"chp_share": 0.0,
+"eff_eo": 0.269,
+"g": 1028,
+"twh": 1.94
+}
+},
+"2002": {
+"oil": {
+"chp_share": 0.0,
+"eff_eo": 0.29,
+"g": 954,
+"twh": 2.05
+}
+},
+"2003": {
+"oil": {
+"chp_share": 0.0,
+"eff_eo": 0.286,
+"g": 966,
+"twh": 2.24
+}
+},
+"2004": {
+"oil": {
+"chp_share": 0.0,
+"eff_eo": 0.297,
+"g": 932,
+"twh": 2.22
+}
+},
+"2005": {
+"oil": {
+"chp_share": 0.0,
+"eff_eo": 0.315,
+"g": 881,
+"twh": 2.24
+}
+},
+"2006": {
+"oil": {
+"chp_share": 0.0,
+"eff_eo": 0.315,
+"g": 882,
+"twh": 2.26
+}
+},
+"2007": {
+"oil": {
+"chp_share": 0.0,
+"eff_eo": 0.314,
+"g": 884,
+"twh": 2.3
+}
+},
+"2008": {
+"oil": {
+"chp_share": 0.0,
+"eff_eo": 0.323,
+"g": 859,
+"twh": 2.31
+}
+},
+"2009": {
+"oil": {
+"chp_share": 0.0,
+"eff_eo": 0.322,
+"g": 860,
+"twh": 2.17
+}
+},
+"2010": {
+"oil": {
+"chp_share": 0.0,
+"eff_eo": 0.314,
+"g": 881,
+"twh": 2.11
+}
+},
+"2011": {
+"oil": {
+"chp_share": 0.0,
+"eff_eo": 0.315,
+"g": 879,
+"twh": 2.17
+}
+},
+"2012": {
+"oil": {
+"chp_share": 0.0,
+"eff_eo": 0.311,
+"g": 890,
+"twh": 2.27
+}
+},
+"2013": {
+"oil": {
+"chp_share": 0.0,
+"eff_eo": 0.371,
+"g": 747,
+"twh": 2.22
+}
+},
+"2014": {
+"oil": {
+"chp_share": 0.0,
+"eff_eo": 0.372,
+"g": 745,
+"twh": 2.17
+}
+},
+"2015": {
+"oil": {
+"chp_share": 0.0,
+"eff_eo": 0.393,
+"g": 707,
+"twh": 1.2
+}
+},
+"2016": {
+"oil": {
+"chp_share": 0.0,
+"eff_eo": 0.36,
+"g": 773,
+"twh": 0.72
+}
+},
+"2017": {
+"gas": {
+"chp_share": 0.0,
+"eff_eo": 0.478,
+"g": 423,
+"twh": 1.29
+},
+"oil": {
+"chp_share": 0.0,
+"eff_eo": 0.324,
+"g": 855,
+"twh": 0.19
+}
+},
+"2018": {
+"gas": {
+"chp_share": 0.0,
+"eff_eo": 0.513,
+"g": 393,
+"twh": 1.75
+}
+},
+"2019": {
+"gas": {
+"chp_share": 0.0,
+"eff_eo": 0.514,
+"g": 393,
+"twh": 1.83
+}
+},
+"2020": {
+"gas": {
+"chp_share": 0.0,
+"eff_eo": 0.497,
+"g": 406,
+"twh": 1.84
+}
+},
+"2021": {
+"gas": {
+"chp_share": 0.0,
+"eff_eo": 0.516,
+"g": 391,
+"twh": 1.91
+}
+},
+"2022": {
+"gas": {
+"chp_share": 0.0,
+"eff_eo": 0.517,
+"g": 391,
+"twh": 1.94
+}
+},
+"2023": {
+"gas": {
+"chp_share": 0.0,
+"eff_eo": 0.513,
+"g": 394,
+"twh": 2.01
+}
+},
+"2024": {
+"gas": {
+"chp_share": 0.0,
+"eff_eo": 0.506,
+"g": 399,
+"twh": 1.84
+}
+}
+},
+"MNE": {
+"2005": {
+"coal": {
+"chp_share": 0.0,
+"eff_eo": 0.324,
+"g": 1122,
+"twh": 1.0
+}
+},
+"2006": {
+"coal": {
+"chp_share": 0.0,
+"eff_eo": 0.344,
+"g": 1058,
+"twh": 1.2
+}
+},
+"2007": {
+"coal": {
+"chp_share": 0.0,
+"eff_eo": 0.314,
+"g": 1156,
+"twh": 0.86
+}
+},
+"2008": {
+"coal": {
+"chp_share": 0.0,
+"eff_eo": 0.307,
+"g": 1184,
+"twh": 1.29
+}
+},
+"2009": {
+"coal": {
+"chp_share": 0.0,
+"eff_eo": 0.307,
+"g": 1184,
+"twh": 0.69
+}
+},
+"2010": {
+"coal": {
+"chp_share": 0.0,
+"eff_eo": 0.268,
+"g": 1359,
+"twh": 1.27
+}
+},
+"2011": {
+"coal": {
+"chp_share": 0.0,
+"eff_eo": 0.299,
+"g": 1217,
+"twh": 1.45
+}
+},
+"2012": {
+"coal": {
+"chp_share": 0.0,
+"eff_eo": 0.315,
+"g": 1153,
+"twh": 1.37
+}
+},
+"2013": {
+"coal": {
+"chp_share": 0.0,
+"eff_eo": 0.342,
+"g": 1064,
+"twh": 1.44
+}
+},
+"2014": {
+"coal": {
+"chp_share": 0.0,
+"eff_eo": 0.348,
+"g": 1045,
+"twh": 1.42
+}
+},
+"2015": {
+"coal": {
+"chp_share": 0.0,
+"eff_eo": 0.354,
+"g": 1026,
+"twh": 1.51
+}
+},
+"2016": {
+"coal": {
+"chp_share": 0.0,
+"eff_eo": 0.377,
+"g": 964,
+"twh": 1.3
+}
+},
+"2017": {
+"coal": {
+"chp_share": 0.0,
+"eff_eo": 0.385,
+"g": 945,
+"twh": 1.36
+}
+},
+"2018": {
+"coal": {
+"chp_share": 0.0,
+"eff_eo": 0.382,
+"g": 952,
+"twh": 1.55
+}
+},
+"2019": {
+"coal": {
+"chp_share": 0.0,
+"eff_eo": 0.358,
+"g": 1014,
+"twh": 1.5
+}
+},
+"2020": {
+"coal": {
+"chp_share": 0.0,
+"eff_eo": 0.369,
+"g": 986,
+"twh": 1.62
+}
+},
+"2021": {
+"coal": {
+"chp_share": 0.0,
+"eff_eo": 0.379,
+"g": 958,
+"twh": 1.44
+}
+},
+"2022": {
+"coal": {
+"chp_share": 0.0,
+"eff_eo": 0.379,
+"g": 958,
+"twh": 1.55
+}
+},
+"2023": {
+"coal": {
+"chp_share": 0.0,
+"eff_eo": 0.372,
+"g": 978,
+"twh": 1.64
+}
+},
+"2024": {
+"coal": {
+"chp_share": 0.0,
+"eff_eo": 0.368,
+"g": 987,
+"twh": 1.43
+}
+}
+},
+"NLD": {
+"2000": {
+"coal": {
+"chp_share": 0.43,
+"eff_eo": 0.418,
+"g": 770,
+"twh": 24.28
+},
+"gas": {
+"chp_share": 0.62,
+"eff_eo": 0.555,
+"g": 380,
+"twh": 51.52
+},
+"oil": {
+"chp_share": 1.0,
+"eff_eo": null,
+"g": 472,
+"twh": 2.64
+}
+},
+"2001": {
+"coal": {
+"chp_share": 0.43,
+"eff_eo": 0.41,
+"g": 786,
+"twh": 25.48
+},
+"gas": {
+"chp_share": 0.63,
+"eff_eo": 0.511,
+"g": 394,
+"twh": 53.77
+},
+"oil": {
+"chp_share": 1.0,
+"eff_eo": null,
+"g": 466,
+"twh": 2.65
+}
+},
+"2002": {
+"coal": {
+"chp_share": 0.44,
+"eff_eo": 0.414,
+"g": 779,
+"twh": 25.99
+},
+"gas": {
+"chp_share": 0.6,
+"eff_eo": 0.505,
+"g": 394,
+"twh": 55.28
+},
+"oil": {
+"chp_share": 1.0,
+"eff_eo": null,
+"g": 454,
+"twh": 2.36
+}
+},
+"2003": {
+"coal": {
+"chp_share": 0.39,
+"eff_eo": 0.415,
+"g": 777,
+"twh": 26.57
+},
+"gas": {
+"chp_share": 0.6,
+"eff_eo": 0.498,
+"g": 395,
+"twh": 55.02
+},
+"oil": {
+"chp_share": 1.0,
+"eff_eo": null,
+"g": 462,
+"twh": 2.49
+}
+},
+"2004": {
+"coal": {
+"chp_share": 0.4,
+"eff_eo": 0.403,
+"g": 785,
+"twh": 24.95
+},
+"gas": {
+"chp_share": 0.63,
+"eff_eo": 0.505,
+"g": 390,
+"twh": 59.99
+},
+"oil": {
+"chp_share": 1.0,
+"eff_eo": null,
+"g": 457,
+"twh": 2.43
+}
+},
+"2005": {
+"coal": {
+"chp_share": 0.41,
+"eff_eo": 0.408,
+"g": 776,
+"twh": 23.5
+},
+"gas": {
+"chp_share": 0.73,
+"eff_eo": 0.418,
+"g": 393,
+"twh": 57.6
+},
+"oil": {
+"chp_share": 1.0,
+"eff_eo": null,
+"g": 430,
+"twh": 2.26
+}
+},
+"2006": {
+"coal": {
+"chp_share": 0.45,
+"eff_eo": 0.406,
+"g": 779,
+"twh": 23.74
+},
+"gas": {
+"chp_share": 0.67,
+"eff_eo": 0.532,
+"g": 377,
+"twh": 57.14
+},
+"oil": {
+"chp_share": 1.0,
+"eff_eo": null,
+"g": 471,
+"twh": 2.1
+}
+},
+"2007": {
+"coal": {
+"chp_share": 0.45,
+"eff_eo": 0.418,
+"g": 757,
+"twh": 24.92
+},
+"gas": {
+"chp_share": 0.67,
+"eff_eo": 0.558,
+"g": 374,
+"twh": 61.01
+},
+"oil": {
+"chp_share": 1.0,
+"eff_eo": null,
+"g": 450,
+"twh": 2.22
+}
+},
+"2008": {
+"coal": {
+"chp_share": 0.45,
+"eff_eo": 0.417,
+"g": 761,
+"twh": 23.48
+},
+"gas": {
+"chp_share": 0.68,
+"eff_eo": 0.558,
+"g": 373,
+"twh": 63.36
+},
+"oil": {
+"chp_share": 1.0,
+"eff_eo": null,
+"g": 466,
+"twh": 2.06
+}
+},
+"2009": {
+"coal": {
+"chp_share": 0.38,
+"eff_eo": 0.419,
+"g": 763,
+"twh": 24.28
+},
+"gas": {
+"chp_share": 0.65,
+"eff_eo": 0.536,
+"g": 368,
+"twh": 68.87
+},
+"oil": {
+"chp_share": 1.0,
+"eff_eo": null,
+"g": 452,
+"twh": 1.49
+}
+},
+"2010": {
+"coal": {
+"chp_share": 0.41,
+"eff_eo": 0.416,
+"g": 757,
+"twh": 22.59
+},
+"gas": {
+"chp_share": 0.64,
+"eff_eo": 0.527,
+"g": 364,
+"twh": 75.33
+},
+"oil": {
+"chp_share": 1.0,
+"eff_eo": null,
+"g": 479,
+"twh": 1.25
+}
+},
+"2011": {
+"coal": {
+"chp_share": 0.28,
+"eff_eo": 0.423,
+"g": 750,
+"twh": 21.39
+},
+"gas": {
+"chp_share": 0.6,
+"eff_eo": 0.572,
+"g": 349,
+"twh": 69.47
+},
+"oil": {
+"chp_share": 1.0,
+"eff_eo": null,
+"g": 531,
+"twh": 1.41
+}
+},
+"2012": {
+"coal": {
+"chp_share": 0.28,
+"eff_eo": 0.414,
+"g": 805,
+"twh": 24.21
+},
+"gas": {
+"chp_share": 0.72,
+"eff_eo": 0.541,
+"g": 339,
+"twh": 56.56
+},
+"oil": {
+"chp_share": 1.0,
+"eff_eo": null,
+"g": 553,
+"twh": 1.06
+}
+},
+"2013": {
+"coal": {
+"chp_share": 0.27,
+"eff_eo": 0.407,
+"g": 827,
+"twh": 24.61
+},
+"gas": {
+"chp_share": 0.64,
+"eff_eo": 0.549,
+"g": 336,
+"twh": 56.07
+},
+"oil": {
+"chp_share": 1.0,
+"eff_eo": null,
+"g": 509,
+"twh": 1.2
+}
+},
+"2014": {
+"coal": {
+"chp_share": 0.25,
+"eff_eo": 0.424,
+"g": 802,
+"twh": 29.48
+},
+"gas": {
+"chp_share": 0.6,
+"eff_eo": 0.55,
+"g": 342,
+"twh": 51.52
+},
+"oil": {
+"chp_share": 1.0,
+"eff_eo": null,
+"g": 506,
+"twh": 1.91
+}
+},
+"2015": {
+"coal": {
+"chp_share": 0.27,
+"eff_eo": 0.421,
+"g": 800,
+"twh": 39.39
+},
+"gas": {
+"chp_share": 0.63,
+"eff_eo": 0.558,
+"g": 345,
+"twh": 45.81
+},
+"oil": {
+"chp_share": 0.96,
+"eff_eo": null,
+"g": 444,
+"twh": 1.32
+}
+},
+"2016": {
+"coal": {
+"chp_share": 0.29,
+"eff_eo": 0.43,
+"g": 774,
+"twh": 36.82
+},
+"gas": {
+"chp_share": 0.55,
+"eff_eo": 0.556,
+"g": 346,
+"twh": 52.53
+},
+"oil": {
+"chp_share": 0.96,
+"eff_eo": null,
+"g": 436,
+"twh": 1.26
+}
+},
+"2017": {
+"coal": {
+"chp_share": 0.33,
+"eff_eo": 0.439,
+"g": 764,
+"twh": 31.38
+},
+"gas": {
+"chp_share": 0.53,
+"eff_eo": 0.561,
+"g": 346,
+"twh": 57.73
+},
+"oil": {
+"chp_share": 0.94,
+"eff_eo": null,
+"g": 429,
+"twh": 1.17
+}
+},
+"2018": {
+"coal": {
+"chp_share": 0.32,
+"eff_eo": 0.446,
+"g": 752,
+"twh": 27.58
+},
+"gas": {
+"chp_share": 0.54,
+"eff_eo": 0.563,
+"g": 341,
+"twh": 57.63
+},
+"oil": {
+"chp_share": 0.96,
+"eff_eo": null,
+"g": 445,
+"twh": 1.32
+}
+},
+"2019": {
+"coal": {
+"chp_share": 0.28,
+"eff_eo": 0.436,
+"g": 770,
+"twh": 17.69
+},
+"gas": {
+"chp_share": 0.49,
+"eff_eo": 0.567,
+"g": 336,
+"twh": 70.72
+},
+"oil": {
+"chp_share": 0.96,
+"eff_eo": null,
+"g": 452,
+"twh": 1.42
+}
+},
+"2020": {
+"coal": {
+"chp_share": 0.61,
+"eff_eo": 0.435,
+"g": 773,
+"twh": 7.62
+},
+"gas": {
+"chp_share": 0.46,
+"eff_eo": 0.569,
+"g": 335,
+"twh": 72.52
+},
+"oil": {
+"chp_share": 0.97,
+"eff_eo": null,
+"g": 418,
+"twh": 1.35
+}
+},
+"2021": {
+"coal": {
+"chp_share": 0.35,
+"eff_eo": 0.45,
+"g": 757,
+"twh": 14.6
+},
+"gas": {
+"chp_share": 0.52,
+"eff_eo": 0.559,
+"g": 332,
+"twh": 56.69
+},
+"oil": {
+"chp_share": 0.95,
+"eff_eo": null,
+"g": 438,
+"twh": 1.34
+}
+},
+"2022": {
+"coal": {
+"chp_share": 0.34,
+"eff_eo": 0.454,
+"g": 760,
+"twh": 14.8
+},
+"gas": {
+"chp_share": 0.51,
+"eff_eo": 0.552,
+"g": 335,
+"twh": 47.75
+},
+"oil": {
+"chp_share": 0.97,
+"eff_eo": null,
+"g": 379,
+"twh": 1.59
+}
+},
+"2023": {
+"coal": {
+"chp_share": 0.41,
+"eff_eo": 0.447,
+"g": 766,
+"twh": 8.71
+},
+"gas": {
+"chp_share": 0.54,
+"eff_eo": 0.547,
+"g": 335,
+"twh": 46.09
+},
+"oil": {
+"chp_share": 0.98,
+"eff_eo": null,
+"g": 393,
+"twh": 1.53
+}
+},
+"2024": {
+"coal": {
+"chp_share": 0.4,
+"eff_eo": 0.45,
+"g": 758,
+"twh": 7.47
+},
+"gas": {
+"chp_share": 0.53,
+"eff_eo": 0.558,
+"g": 327,
+"twh": 44.35
+},
+"oil": {
+"chp_share": 0.99,
+"eff_eo": null,
+"g": 382,
+"twh": 1.36
+}
+}
+},
+"NOR": {
+"2001": {
+"gas": {
+"chp_share": 0.0,
+"eff_eo": 0.589,
+"g": 343,
+"twh": 0.24
+}
+},
+"2007": {
+"gas": {
+"chp_share": 0.0,
+"eff_eo": 0.588,
+"g": 343,
+"twh": 0.76
+}
+},
+"2008": {
+"gas": {
+"chp_share": 0.0,
+"eff_eo": 0.644,
+"g": 313,
+"twh": 0.44
+}
+},
+"2010": {
+"gas": {
+"chp_share": 0.43,
+"eff_eo": 0.566,
+"g": 336,
+"twh": 4.8
+}
+},
+"2011": {
+"gas": {
+"chp_share": 0.58,
+"eff_eo": 0.576,
+"g": 348,
+"twh": 3.71
+},
+"oil": {
+"chp_share": 0.93,
+"eff_eo": null,
+"g": 505,
+"twh": 0.38
+}
+},
+"2012": {
+"gas": {
+"chp_share": 0.97,
+"eff_eo": null,
+"g": 353,
+"twh": 2.24
+},
+"oil": {
+"chp_share": 0.92,
+"eff_eo": null,
+"g": 549,
+"twh": 0.43
+}
+},
+"2013": {
+"gas": {
+"chp_share": 0.99,
+"eff_eo": null,
+"g": 355,
+"twh": 2.06
+},
+"oil": {
+"chp_share": 0.91,
+"eff_eo": null,
+"g": 544,
+"twh": 0.42
+}
+},
+"2014": {
+"gas": {
+"chp_share": 0.99,
+"eff_eo": null,
+"g": 349,
+"twh": 2.22
+},
+"oil": {
+"chp_share": 0.93,
+"eff_eo": null,
+"g": 574,
+"twh": 0.41
+}
+},
+"2015": {
+"gas": {
+"chp_share": 1.0,
+"eff_eo": null,
+"g": 351,
+"twh": 2.21
+},
+"oil": {
+"chp_share": 0.94,
+"eff_eo": null,
+"g": 671,
+"twh": 0.42
+}
+},
+"2016": {
+"gas": {
+"chp_share": 1.0,
+"eff_eo": null,
+"g": 350,
+"twh": 2.21
+},
+"oil": {
+"chp_share": 0.93,
+"eff_eo": null,
+"g": 696,
+"twh": 0.42
+}
+},
+"2017": {
+"gas": {
+"chp_share": 1.0,
+"eff_eo": null,
+"g": 363,
+"twh": 2.06
+},
+"oil": {
+"chp_share": 0.94,
+"eff_eo": null,
+"g": 659,
+"twh": 0.49
+}
+},
+"2018": {
+"gas": {
+"chp_share": 1.0,
+"eff_eo": null,
+"g": 352,
+"twh": 2.18
+},
+"oil": {
+"chp_share": 0.93,
+"eff_eo": null,
+"g": 608,
+"twh": 0.44
+}
+},
+"2019": {
+"gas": {
+"chp_share": 1.0,
+"eff_eo": null,
+"g": 345,
+"twh": 2.06
+},
+"oil": {
+"chp_share": 0.95,
+"eff_eo": null,
+"g": 643,
+"twh": 0.34
+}
+},
+"2020": {
+"gas": {
+"chp_share": 1.0,
+"eff_eo": null,
+"g": 333,
+"twh": 1.6
+},
+"oil": {
+"chp_share": 0.92,
+"eff_eo": null,
+"g": 471,
+"twh": 0.22
+}
+},
+"2021": {
+"gas": {
+"chp_share": 1.0,
+"eff_eo": null,
+"g": 672,
+"twh": 0.31
+},
+"oil": {
+"chp_share": 0.97,
+"eff_eo": null,
+"g": 742,
+"twh": 0.4
+}
+},
+"2022": {
+"gas": {
+"chp_share": 1.0,
+"eff_eo": null,
+"g": 342,
+"twh": 1.15
+},
+"oil": {
+"chp_share": 0.98,
+"eff_eo": null,
+"g": 729,
+"twh": 0.18
+}
+},
+"2023": {
+"gas": {
+"chp_share": 1.0,
+"eff_eo": null,
+"g": 293,
+"twh": 1.53
+}
+},
+"2024": {
+"gas": {
+"chp_share": 1.0,
+"eff_eo": null,
+"g": 301,
+"twh": 1.47
+}
+}
+},
+"POL": {
+"2000": {
+"coal": {
+"chp_share": 1.0,
+"eff_eo": null,
+"g": 897,
+"twh": 135.89
+},
+"gas": {
+"chp_share": 1.0,
+"eff_eo": null,
+"g": 510,
+"twh": 0.93
+},
+"oil": {
+"chp_share": 1.0,
+"eff_eo": null,
+"g": 624,
+"twh": 1.92
+}
+},
+"2001": {
+"coal": {
+"chp_share": 1.0,
+"eff_eo": null,
+"g": 894,
+"twh": 134.97
+},
+"gas": {
+"chp_share": 1.0,
+"eff_eo": null,
+"g": 511,
+"twh": 1.36
+},
+"oil": {
+"chp_share": 1.0,
+"eff_eo": null,
+"g": 609,
+"twh": 2.4
+}
+},
+"2002": {
+"coal": {
+"chp_share": 1.0,
+"eff_eo": null,
+"g": 888,
+"twh": 132.95
+},
+"gas": {
+"chp_share": 1.0,
+"eff_eo": null,
+"g": 508,
+"twh": 2.2
+},
+"oil": {
+"chp_share": 1.0,
+"eff_eo": null,
+"g": 602,
+"twh": 2.38
+}
+},
+"2003": {
+"coal": {
+"chp_share": 1.0,
+"eff_eo": null,
+"g": 885,
+"twh": 140.66
+},
+"gas": {
+"chp_share": 1.0,
+"eff_eo": null,
+"g": 507,
+"twh": 2.42
+},
+"oil": {
+"chp_share": 1.0,
+"eff_eo": null,
+"g": 611,
+"twh": 2.46
+}
+},
+"2004": {
+"coal": {
+"chp_share": 0.93,
+"eff_eo": 0.374,
+"g": 887,
+"twh": 141.12
+},
+"gas": {
+"chp_share": 1.0,
+"eff_eo": null,
+"g": 499,
+"twh": 3.23
+},
+"oil": {
+"chp_share": 0.99,
+"eff_eo": null,
+"g": 547,
+"twh": 2.91
+}
+},
+"2005": {
+"coal": {
+"chp_share": 0.93,
+"eff_eo": 0.375,
+"g": 889,
+"twh": 141.88
+},
+"gas": {
+"chp_share": 1.0,
+"eff_eo": null,
+"g": 383,
+"twh": 5.17
+},
+"oil": {
+"chp_share": 0.99,
+"eff_eo": null,
+"g": 542,
+"twh": 2.76
+}
+},
+"2006": {
+"coal": {
+"chp_share": 0.93,
+"eff_eo": 0.365,
+"g": 891,
+"twh": 147.01
+},
+"gas": {
+"chp_share": 1.0,
+"eff_eo": null,
+"g": 394,
+"twh": 4.58
+},
+"oil": {
+"chp_share": 0.99,
+"eff_eo": null,
+"g": 547,
+"twh": 2.91
+}
+},
+"2007": {
+"coal": {
+"chp_share": 0.93,
+"eff_eo": 0.364,
+"g": 893,
+"twh": 144.01
+},
+"gas": {
+"chp_share": 1.0,
+"eff_eo": null,
+"g": 390,
+"twh": 4.48
+},
+"oil": {
+"chp_share": 0.98,
+"eff_eo": null,
+"g": 530,
+"twh": 2.79
+}
+},
+"2008": {
+"coal": {
+"chp_share": 0.92,
+"eff_eo": 0.364,
+"g": 893,
+"twh": 138.9
+},
+"gas": {
+"chp_share": 1.0,
+"eff_eo": null,
+"g": 382,
+"twh": 4.68
+},
+"oil": {
+"chp_share": 0.98,
+"eff_eo": null,
+"g": 529,
+"twh": 2.73
+}
+},
+"2009": {
+"coal": {
+"chp_share": 0.96,
+"eff_eo": 0.393,
+"g": 890,
+"twh": 133.39
+},
+"gas": {
+"chp_share": 1.0,
+"eff_eo": null,
+"g": 379,
+"twh": 4.79
+},
+"oil": {
+"chp_share": 1.0,
+"eff_eo": null,
+"g": 511,
+"twh": 2.72
+}
+},
+"2010": {
+"coal": {
+"chp_share": 0.96,
+"eff_eo": 0.398,
+"g": 886,
+"twh": 136.51
+},
+"gas": {
+"chp_share": 1.0,
+"eff_eo": null,
+"g": 368,
+"twh": 4.8
+},
+"oil": {
+"chp_share": 0.99,
+"eff_eo": null,
+"g": 506,
+"twh": 2.89
+}
+},
+"2011": {
+"coal": {
+"chp_share": 0.95,
+"eff_eo": 0.388,
+"g": 894,
+"twh": 139.76
+},
+"gas": {
+"chp_share": 1.0,
+"eff_eo": null,
+"g": 372,
+"twh": 5.82
+},
+"oil": {
+"chp_share": 0.98,
+"eff_eo": null,
+"g": 504,
+"twh": 2.45
+}
+},
+"2012": {
+"coal": {
+"chp_share": 0.92,
+"eff_eo": 0.388,
+"g": 889,
+"twh": 134.57
+},
+"gas": {
+"chp_share": 1.0,
+"eff_eo": null,
+"g": 373,
+"twh": 6.26
+},
+"oil": {
+"chp_share": 0.99,
+"eff_eo": null,
+"g": 523,
+"twh": 2.04
+}
+},
+"2013": {
+"coal": {
+"chp_share": 0.91,
+"eff_eo": 0.392,
+"g": 882,
+"twh": 137.72
+},
+"gas": {
+"chp_share": 1.0,
+"eff_eo": null,
+"g": 373,
+"twh": 5.27
+},
+"oil": {
+"chp_share": 0.99,
+"eff_eo": null,
+"g": 533,
+"twh": 1.78
+}
+},
+"2014": {
+"coal": {
+"chp_share": 0.94,
+"eff_eo": 0.396,
+"g": 882,
+"twh": 129.52
+},
+"gas": {
+"chp_share": 1.0,
+"eff_eo": null,
+"g": 374,
+"twh": 5.33
+},
+"oil": {
+"chp_share": 0.99,
+"eff_eo": null,
+"g": 514,
+"twh": 1.59
+}
+},
+"2015": {
+"coal": {
+"chp_share": 0.98,
+"eff_eo": 0.405,
+"g": 879,
+"twh": 130.52
+},
+"gas": {
+"chp_share": 1.0,
+"eff_eo": null,
+"g": 364,
+"twh": 6.39
+},
+"oil": {
+"chp_share": 1.0,
+"eff_eo": null,
+"g": 532,
+"twh": 2.12
+}
+},
+"2016": {
+"coal": {
+"chp_share": 0.98,
+"eff_eo": 0.428,
+"g": 870,
+"twh": 130.32
+},
+"gas": {
+"chp_share": 1.0,
+"eff_eo": null,
+"g": 365,
+"twh": 7.83
+},
+"oil": {
+"chp_share": 1.0,
+"eff_eo": null,
+"g": 524,
+"twh": 2.3
+}
+},
+"2017": {
+"coal": {
+"chp_share": 0.98,
+"eff_eo": 0.417,
+"g": 872,
+"twh": 131.16
+},
+"gas": {
+"chp_share": 1.0,
+"eff_eo": null,
+"g": 346,
+"twh": 10.03
+},
+"oil": {
+"chp_share": 0.99,
+"eff_eo": null,
+"g": 528,
+"twh": 2.02
+}
+},
+"2018": {
+"coal": {
+"chp_share": 0.98,
+"eff_eo": 0.425,
+"g": 861,
+"twh": 130.56
+},
+"gas": {
+"chp_share": 1.0,
+"eff_eo": null,
+"g": 350,
+"twh": 12.63
+},
+"oil": {
+"chp_share": 1.0,
+"eff_eo": null,
+"g": 535,
+"twh": 1.8
+}
+},
+"2019": {
+"coal": {
+"chp_share": 0.98,
+"eff_eo": 0.426,
+"g": 852,
+"twh": 118.14
+},
+"gas": {
+"chp_share": 1.0,
+"eff_eo": null,
+"g": 347,
+"twh": 14.8
+},
+"oil": {
+"chp_share": 0.99,
+"eff_eo": null,
+"g": 536,
+"twh": 1.77
+}
+},
+"2020": {
+"coal": {
+"chp_share": 0.97,
+"eff_eo": 0.378,
+"g": 849,
+"twh": 107.4
+},
+"gas": {
+"chp_share": 1.0,
+"eff_eo": null,
+"g": 344,
+"twh": 17.29
+},
+"oil": {
+"chp_share": 0.98,
+"eff_eo": null,
+"g": 579,
+"twh": 1.75
+}
+},
+"2021": {
+"coal": {
+"chp_share": 0.97,
+"eff_eo": 0.42,
+"g": 858,
+"twh": 127.57
+},
+"gas": {
+"chp_share": 1.0,
+"eff_eo": null,
+"g": 353,
+"twh": 15.82
+},
+"oil": {
+"chp_share": 0.99,
+"eff_eo": null,
+"g": 537,
+"twh": 2.0
+}
+},
+"2022": {
+"coal": {
+"chp_share": 0.96,
+"eff_eo": 0.431,
+"g": 853,
+"twh": 124.73
+},
+"gas": {
+"chp_share": 1.0,
+"eff_eo": null,
+"g": 349,
+"twh": 11.35
+},
+"oil": {
+"chp_share": 0.99,
+"eff_eo": null,
+"g": 524,
+"twh": 2.35
+}
+},
+"2023": {
+"coal": {
+"chp_share": 0.97,
+"eff_eo": 0.418,
+"g": 840,
+"twh": 98.85
+},
+"gas": {
+"chp_share": 1.0,
+"eff_eo": null,
+"g": 347,
+"twh": 16.49
+},
+"oil": {
+"chp_share": 0.99,
+"eff_eo": null,
+"g": 537,
+"twh": 2.01
+}
+},
+"2024": {
+"coal": {
+"chp_share": 0.96,
+"eff_eo": 0.406,
+"g": 845,
+"twh": 93.5
+},
+"gas": {
+"chp_share": 0.87,
+"eff_eo": 0.575,
+"g": 348,
+"twh": 20.46
+},
+"oil": {
+"chp_share": 0.99,
+"eff_eo": null,
+"g": 530,
+"twh": 2.16
+}
+}
+},
+"PRT": {
+"2000": {
+"coal": {
+"chp_share": 0.0,
+"eff_eo": 0.392,
+"g": 868,
+"twh": 14.6
+},
+"gas": {
+"chp_share": 0.07,
+"eff_eo": 0.538,
+"g": 376,
+"twh": 7.14
+},
+"oil": {
+"chp_share": 0.38,
+"eff_eo": 0.386,
+"g": 657,
+"twh": 8.42
+}
+},
+"2001": {
+"coal": {
+"chp_share": 0.0,
+"eff_eo": 0.395,
+"g": 862,
+"twh": 13.61
+},
+"gas": {
+"chp_share": 0.13,
+"eff_eo": 0.547,
+"g": 369,
+"twh": 7.21
+},
+"oil": {
+"chp_share": 0.29,
+"eff_eo": 0.386,
+"g": 680,
+"twh": 9.34
+}
+},
+"2002": {
+"coal": {
+"chp_share": 0.0,
+"eff_eo": 0.397,
+"g": 859,
+"twh": 15.21
+},
+"gas": {
+"chp_share": 0.13,
+"eff_eo": 0.543,
+"g": 373,
+"twh": 9.04
+},
+"oil": {
+"chp_share": 0.24,
+"eff_eo": 0.392,
+"g": 673,
+"twh": 11.41
+}
+},
+"2003": {
+"coal": {
+"chp_share": 0.0,
+"eff_eo": 0.398,
+"g": 856,
+"twh": 14.53
+},
+"gas": {
+"chp_share": 0.19,
+"eff_eo": 0.527,
+"g": 387,
+"twh": 7.74
+},
+"oil": {
+"chp_share": 0.39,
+"eff_eo": 0.38,
+"g": 679,
+"twh": 6.27
+}
+},
+"2004": {
+"coal": {
+"chp_share": 0.0,
+"eff_eo": 0.396,
+"g": 860,
+"twh": 14.86
+},
+"gas": {
+"chp_share": 0.14,
+"eff_eo": 0.555,
+"g": 369,
+"twh": 11.69
+},
+"oil": {
+"chp_share": 0.44,
+"eff_eo": 0.387,
+"g": 665,
+"twh": 5.7
+}
+},
+"2005": {
+"coal": {
+"chp_share": 0.0,
+"eff_eo": 0.394,
+"g": 863,
+"twh": 15.23
+},
+"gas": {
+"chp_share": 0.14,
+"eff_eo": 0.555,
+"g": 368,
+"twh": 13.61
+},
+"oil": {
+"chp_share": 0.29,
+"eff_eo": 0.393,
+"g": 666,
+"twh": 8.79
+}
+},
+"2006": {
+"coal": {
+"chp_share": 0.0,
+"eff_eo": 0.393,
+"g": 867,
+"twh": 14.96
+},
+"gas": {
+"chp_share": 0.18,
+"eff_eo": 0.56,
+"g": 366,
+"twh": 12.34
+},
+"oil": {
+"chp_share": 0.47,
+"eff_eo": 0.393,
+"g": 644,
+"twh": 5.25
+}
+},
+"2007": {
+"coal": {
+"chp_share": 0.0,
+"eff_eo": 0.394,
+"g": 865,
+"twh": 12.4
+},
+"gas": {
+"chp_share": 0.18,
+"eff_eo": 0.562,
+"g": 365,
+"twh": 13.12
+},
+"oil": {
+"chp_share": 0.49,
+"eff_eo": 0.394,
+"g": 634,
+"twh": 4.87
+}
+},
+"2008": {
+"coal": {
+"chp_share": 0.0,
+"eff_eo": 0.394,
+"g": 865,
+"twh": 11.2
+},
+"gas": {
+"chp_share": 0.15,
+"eff_eo": 0.565,
+"g": 365,
+"twh": 15.2
+},
+"oil": {
+"chp_share": 0.48,
+"eff_eo": 0.391,
+"g": 651,
+"twh": 4.15
+}
+},
+"2009": {
+"coal": {
+"chp_share": 0.0,
+"eff_eo": 0.391,
+"g": 870,
+"twh": 12.9
+},
+"gas": {
+"chp_share": 0.2,
+"eff_eo": 0.556,
+"g": 373,
+"twh": 14.71
+},
+"oil": {
+"chp_share": 0.55,
+"eff_eo": 0.375,
+"g": 638,
+"twh": 3.29
+}
+},
+"2010": {
+"coal": {
+"chp_share": 0.0,
+"eff_eo": 0.382,
+"g": 891,
+"twh": 7.1
+},
+"gas": {
+"chp_share": 0.26,
+"eff_eo": 0.547,
+"g": 378,
+"twh": 14.9
+},
+"oil": {
+"chp_share": 0.57,
+"eff_eo": 0.391,
+"g": 589,
+"twh": 3.01
+}
+},
+"2011": {
+"coal": {
+"chp_share": 0.0,
+"eff_eo": 0.385,
+"g": 885,
+"twh": 9.85
+},
+"gas": {
+"chp_share": 0.29,
+"eff_eo": 0.548,
+"g": 375,
+"twh": 14.92
+},
+"oil": {
+"chp_share": 0.57,
+"eff_eo": 0.408,
+"g": 556,
+"twh": 2.68
+}
+},
+"2012": {
+"coal": {
+"chp_share": 0.0,
+"eff_eo": 0.387,
+"g": 880,
+"twh": 13.09
+},
+"gas": {
+"chp_share": 0.45,
+"eff_eo": 0.541,
+"g": 380,
+"twh": 10.67
+},
+"oil": {
+"chp_share": 0.47,
+"eff_eo": 0.407,
+"g": 563,
+"twh": 2.19
+}
+},
+"2013": {
+"coal": {
+"chp_share": 0.0,
+"eff_eo": 0.388,
+"g": 878,
+"twh": 11.84
+},
+"gas": {
+"chp_share": 0.77,
+"eff_eo": 0.511,
+"g": 391,
+"twh": 7.23
+},
+"oil": {
+"chp_share": 0.4,
+"eff_eo": 0.412,
+"g": 568,
+"twh": 1.7
+}
+},
+"2014": {
+"coal": {
+"chp_share": 0.0,
+"eff_eo": 0.385,
+"g": 884,
+"twh": 11.95
+},
+"gas": {
+"chp_share": 0.76,
+"eff_eo": 0.502,
+"g": 391,
+"twh": 6.83
+},
+"oil": {
+"chp_share": 0.36,
+"eff_eo": 0.401,
+"g": 612,
+"twh": 1.36
+}
+},
+"2015": {
+"coal": {
+"chp_share": 0.0,
+"eff_eo": 0.39,
+"g": 873,
+"twh": 14.73
+},
+"gas": {
+"chp_share": 0.47,
+"eff_eo": 0.538,
+"g": 380,
+"twh": 10.56
+},
+"oil": {
+"chp_share": 0.36,
+"eff_eo": 0.417,
+"g": 622,
+"twh": 1.31
+}
+},
+"2016": {
+"coal": {
+"chp_share": 0.0,
+"eff_eo": 0.383,
+"g": 888,
+"twh": 12.63
+},
+"gas": {
+"chp_share": 0.38,
+"eff_eo": 0.544,
+"g": 375,
+"twh": 12.58
+},
+"oil": {
+"chp_share": 0.32,
+"eff_eo": 0.414,
+"g": 636,
+"twh": 1.3
+}
+},
+"2017": {
+"coal": {
+"chp_share": 0.0,
+"eff_eo": 0.39,
+"g": 874,
+"twh": 14.67
+},
+"gas": {
+"chp_share": 0.26,
+"eff_eo": 0.554,
+"g": 369,
+"twh": 18.89
+},
+"oil": {
+"chp_share": 0.35,
+"eff_eo": 0.412,
+"g": 624,
+"twh": 1.28
+}
+},
+"2018": {
+"coal": {
+"chp_share": 0.0,
+"eff_eo": 0.385,
+"g": 886,
+"twh": 12.01
+},
+"gas": {
+"chp_share": 0.32,
+"eff_eo": 0.549,
+"g": 375,
+"twh": 15.61
+},
+"oil": {
+"chp_share": 0.26,
+"eff_eo": 0.413,
+"g": 653,
+"twh": 1.12
+}
+},
+"2019": {
+"coal": {
+"chp_share": 0.0,
+"eff_eo": 0.384,
+"g": 886,
+"twh": 5.53
+},
+"gas": {
+"chp_share": 0.3,
+"eff_eo": 0.552,
+"g": 373,
+"twh": 17.26
+},
+"oil": {
+"chp_share": 0.29,
+"eff_eo": 0.415,
+"g": 625,
+"twh": 1.25
+}
+},
+"2020": {
+"coal": {
+"chp_share": 0.0,
+"eff_eo": 0.365,
+"g": 932,
+"twh": 2.36
+},
+"gas": {
+"chp_share": 0.28,
+"eff_eo": 0.555,
+"g": 371,
+"twh": 17.6
+},
+"oil": {
+"chp_share": 0.37,
+"eff_eo": 0.411,
+"g": 610,
+"twh": 1.2
+}
+},
+"2021": {
+"coal": {
+"chp_share": 0.0,
+"eff_eo": 0.371,
+"g": 918,
+"twh": 0.8
+},
+"gas": {
+"chp_share": 0.26,
+"eff_eo": 0.553,
+"g": 373,
+"twh": 15.57
+},
+"oil": {
+"chp_share": 0.38,
+"eff_eo": 0.413,
+"g": 626,
+"twh": 1.23
+}
+},
+"2022": {
+"gas": {
+"chp_share": 0.17,
+"eff_eo": 0.558,
+"g": 366,
+"twh": 17.39
+},
+"oil": {
+"chp_share": 0.35,
+"eff_eo": 0.418,
+"g": 611,
+"twh": 1.28
+}
+},
+"2023": {
+"gas": {
+"chp_share": 0.2,
+"eff_eo": 0.55,
+"g": 371,
+"twh": 10.42
+},
+"oil": {
+"chp_share": 0.26,
+"eff_eo": 0.422,
+"g": 653,
+"twh": 1.24
+}
+},
+"2024": {
+"gas": {
+"chp_share": 0.35,
+"eff_eo": 0.527,
+"g": 386,
+"twh": 5.63
+},
+"oil": {
+"chp_share": 0.23,
+"eff_eo": 0.427,
+"g": 639,
+"twh": 1.15
+}
+}
+},
+"ROU": {
+"2000": {
+"coal": {
+"chp_share": 0.53,
+"eff_eo": 0.323,
+"g": 1022,
+"twh": 18.93
+},
+"gas": {
+"chp_share": 0.62,
+"eff_eo": 0.376,
+"g": 514,
+"twh": 9.0
+},
+"oil": {
+"chp_share": 0.96,
+"eff_eo": 0.33,
+"g": 671,
+"twh": 3.4
+}
+},
+"2001": {
+"coal": {
+"chp_share": 0.46,
+"eff_eo": 0.34,
+"g": 963,
+"twh": 19.69
+},
+"gas": {
+"chp_share": 0.54,
+"eff_eo": 0.383,
+"g": 501,
+"twh": 8.07
+},
+"oil": {
+"chp_share": 0.9,
+"eff_eo": 0.335,
+"g": 673,
+"twh": 5.41
+}
+},
+"2002": {
+"coal": {
+"chp_share": 0.44,
+"eff_eo": 0.335,
+"g": 987,
+"twh": 20.31
+},
+"gas": {
+"chp_share": 0.55,
+"eff_eo": 0.396,
+"g": 507,
+"twh": 8.97
+},
+"oil": {
+"chp_share": 0.79,
+"eff_eo": 0.335,
+"g": 694,
+"twh": 3.58
+}
+},
+"2003": {
+"coal": {
+"chp_share": 0.36,
+"eff_eo": 0.307,
+"g": 1065,
+"twh": 23.34
+},
+"gas": {
+"chp_share": 0.54,
+"eff_eo": 0.398,
+"g": 548,
+"twh": 9.7
+},
+"oil": {
+"chp_share": 0.92,
+"eff_eo": 0.331,
+"g": 667,
+"twh": 3.63
+}
+},
+"2004": {
+"coal": {
+"chp_share": 0.36,
+"eff_eo": 0.304,
+"g": 1089,
+"twh": 21.48
+},
+"gas": {
+"chp_share": 0.65,
+"eff_eo": 0.37,
+"g": 503,
+"twh": 10.46
+},
+"oil": {
+"chp_share": 0.75,
+"eff_eo": 0.393,
+"g": 664,
+"twh": 2.2
+}
+},
+"2005": {
+"coal": {
+"chp_share": 0.41,
+"eff_eo": 0.325,
+"g": 1005,
+"twh": 21.92
+},
+"gas": {
+"chp_share": 0.73,
+"eff_eo": 0.362,
+"g": 495,
+"twh": 9.61
+},
+"oil": {
+"chp_share": 0.79,
+"eff_eo": 0.377,
+"g": 664,
+"twh": 1.89
+}
+},
+"2006": {
+"coal": {
+"chp_share": 0.34,
+"eff_eo": 0.315,
+"g": 1056,
+"twh": 25.15
+},
+"gas": {
+"chp_share": 0.57,
+"eff_eo": 0.387,
+"g": 472,
+"twh": 11.83
+},
+"oil": {
+"chp_share": 0.75,
+"eff_eo": 0.591,
+"g": 611,
+"twh": 1.61
+}
+},
+"2007": {
+"coal": {
+"chp_share": 0.39,
+"eff_eo": 0.311,
+"g": 1082,
+"twh": 25.1
+},
+"gas": {
+"chp_share": 0.57,
+"eff_eo": 0.38,
+"g": 474,
+"twh": 11.56
+},
+"oil": {
+"chp_share": 0.67,
+"eff_eo": 0.513,
+"g": 621,
+"twh": 1.1
+}
+},
+"2008": {
+"coal": {
+"chp_share": 0.37,
+"eff_eo": 0.312,
+"g": 1083,
+"twh": 25.82
+},
+"gas": {
+"chp_share": 0.66,
+"eff_eo": 0.374,
+"g": 488,
+"twh": 9.92
+},
+"oil": {
+"chp_share": 0.86,
+"eff_eo": null,
+"g": 706,
+"twh": 0.7
+}
+},
+"2009": {
+"coal": {
+"chp_share": 0.35,
+"eff_eo": 0.303,
+"g": 1096,
+"twh": 21.75
+},
+"gas": {
+"chp_share": 0.74,
+"eff_eo": 0.383,
+"g": 437,
+"twh": 7.63
+},
+"oil": {
+"chp_share": 0.68,
+"eff_eo": 0.295,
+"g": 700,
+"twh": 1.03
+}
+},
+"2010": {
+"coal": {
+"chp_share": 0.32,
+"eff_eo": 0.328,
+"g": 1055,
+"twh": 20.68
+},
+"gas": {
+"chp_share": 0.78,
+"eff_eo": 0.362,
+"g": 422,
+"twh": 7.26
+},
+"oil": {
+"chp_share": 0.7,
+"eff_eo": 0.308,
+"g": 641,
+"twh": 0.69
+}
+},
+"2011": {
+"coal": {
+"chp_share": 0.32,
+"eff_eo": 0.314,
+"g": 1098,
+"twh": 24.78
+},
+"gas": {
+"chp_share": 0.75,
+"eff_eo": 0.374,
+"g": 419,
+"twh": 8.37
+},
+"oil": {
+"chp_share": 0.73,
+"eff_eo": 0.37,
+"g": 746,
+"twh": 0.77
+}
+},
+"2012": {
+"coal": {
+"chp_share": 0.32,
+"eff_eo": 0.328,
+"g": 1064,
+"twh": 22.9
+},
+"gas": {
+"chp_share": 0.72,
+"eff_eo": 0.417,
+"g": 438,
+"twh": 8.72
+},
+"oil": {
+"chp_share": 0.9,
+"eff_eo": null,
+"g": 655,
+"twh": 0.75
+}
+},
+"2013": {
+"coal": {
+"chp_share": 0.37,
+"eff_eo": 0.317,
+"g": 1044,
+"twh": 16.94
+},
+"gas": {
+"chp_share": 0.55,
+"eff_eo": 0.543,
+"g": 375,
+"twh": 9.26
+},
+"oil": {
+"chp_share": 0.93,
+"eff_eo": null,
+"g": 696,
+"twh": 0.56
+}
+},
+"2014": {
+"coal": {
+"chp_share": 0.32,
+"eff_eo": 0.337,
+"g": 1008,
+"twh": 17.76
+},
+"gas": {
+"chp_share": 0.59,
+"eff_eo": 0.496,
+"g": 391,
+"twh": 8.1
+},
+"oil": {
+"chp_share": 0.93,
+"eff_eo": null,
+"g": 711,
+"twh": 0.49
+}
+},
+"2015": {
+"coal": {
+"chp_share": 0.24,
+"eff_eo": 0.341,
+"g": 1015,
+"twh": 18.12
+},
+"gas": {
+"chp_share": 0.48,
+"eff_eo": 0.445,
+"g": 416,
+"twh": 9.39
+},
+"oil": {
+"chp_share": 0.97,
+"eff_eo": null,
+"g": 698,
+"twh": 0.47
+}
+},
+"2016": {
+"coal": {
+"chp_share": 0.22,
+"eff_eo": 0.338,
+"g": 1032,
+"twh": 15.88
+},
+"gas": {
+"chp_share": 0.45,
+"eff_eo": 0.502,
+"g": 401,
+"twh": 9.65
+},
+"oil": {
+"chp_share": 0.97,
+"eff_eo": null,
+"g": 664,
+"twh": 0.7
+}
+},
+"2017": {
+"coal": {
+"chp_share": 0.18,
+"eff_eo": 0.345,
+"g": 1023,
+"twh": 16.78
+},
+"gas": {
+"chp_share": 0.5,
+"eff_eo": 0.45,
+"g": 422,
+"twh": 10.66
+},
+"oil": {
+"chp_share": 0.98,
+"eff_eo": null,
+"g": 769,
+"twh": 0.63
+}
+},
+"2018": {
+"coal": {
+"chp_share": 0.17,
+"eff_eo": 0.335,
+"g": 1050,
+"twh": 15.65
+},
+"gas": {
+"chp_share": 0.46,
+"eff_eo": 0.433,
+"g": 434,
+"twh": 10.52
+},
+"oil": {
+"chp_share": 0.98,
+"eff_eo": null,
+"g": 755,
+"twh": 0.6
+}
+},
+"2019": {
+"coal": {
+"chp_share": 0.18,
+"eff_eo": 0.307,
+"g": 1155,
+"twh": 13.62
+},
+"gas": {
+"chp_share": 0.5,
+"eff_eo": 0.508,
+"g": 403,
+"twh": 8.95
+},
+"oil": {
+"chp_share": 0.97,
+"eff_eo": null,
+"g": 1034,
+"twh": 0.6
+}
+},
+"2020": {
+"coal": {
+"chp_share": 0.21,
+"eff_eo": 0.313,
+"g": 1125,
+"twh": 9.36
+},
+"gas": {
+"chp_share": 0.44,
+"eff_eo": 0.485,
+"g": 412,
+"twh": 9.46
+},
+"oil": {
+"chp_share": 0.98,
+"eff_eo": null,
+"g": 667,
+"twh": 0.6
+}
+},
+"2021": {
+"coal": {
+"chp_share": 0.14,
+"eff_eo": 0.32,
+"g": 1102,
+"twh": 10.69
+},
+"gas": {
+"chp_share": 0.41,
+"eff_eo": 0.561,
+"g": 365,
+"twh": 9.91
+},
+"oil": {
+"chp_share": 0.99,
+"eff_eo": null,
+"g": 502,
+"twh": 0.76
+}
+},
+"2022": {
+"coal": {
+"chp_share": 0.15,
+"eff_eo": 0.341,
+"g": 1048,
+"twh": 10.37
+},
+"gas": {
+"chp_share": 0.38,
+"eff_eo": 0.489,
+"g": 401,
+"twh": 9.33
+},
+"oil": {
+"chp_share": 0.99,
+"eff_eo": null,
+"g": 409,
+"twh": 1.11
+}
+},
+"2023": {
+"coal": {
+"chp_share": 0.16,
+"eff_eo": 0.33,
+"g": 1079,
+"twh": 8.06
+},
+"gas": {
+"chp_share": 0.41,
+"eff_eo": 0.452,
+"g": 425,
+"twh": 9.15
+},
+"oil": {
+"chp_share": 0.98,
+"eff_eo": null,
+"g": 444,
+"twh": 0.68
+}
+},
+"2024": {
+"coal": {
+"chp_share": 0.16,
+"eff_eo": 0.393,
+"g": 940,
+"twh": 7.96
+},
+"gas": {
+"chp_share": 0.31,
+"eff_eo": 0.503,
+"g": 411,
+"twh": 9.15
+},
+"oil": {
+"chp_share": 0.98,
+"eff_eo": null,
+"g": 626,
+"twh": 0.57
+}
+}
+},
+"SRB": {
+"2000": {
+"coal": {
+"chp_share": 0.0,
+"eff_eo": 0.257,
+"g": 1413,
+"twh": 21.43
+},
+"gas": {
+"chp_share": 0.0,
+"eff_eo": 0.347,
+"g": 583,
+"twh": 0.39
+},
+"oil": {
+"chp_share": 0.0,
+"eff_eo": 0.302,
+"g": 924,
+"twh": 0.32
+}
+},
+"2001": {
+"coal": {
+"chp_share": 0.0,
+"eff_eo": 0.269,
+"g": 1352,
+"twh": 21.86
+},
+"gas": {
+"chp_share": 0.0,
+"eff_eo": 0.347,
+"g": 582,
+"twh": 0.5
+},
+"oil": {
+"chp_share": 0.0,
+"eff_eo": 0.301,
+"g": 926,
+"twh": 0.32
+}
+},
+"2002": {
+"coal": {
+"chp_share": 0.0,
+"eff_eo": 0.263,
+"g": 1381,
+"twh": 22.56
+},
+"gas": {
+"chp_share": 0.0,
+"eff_eo": 0.347,
+"g": 582,
+"twh": 0.5
+},
+"oil": {
+"chp_share": 0.0,
+"eff_eo": 0.302,
+"g": 924,
+"twh": 0.25
+}
+},
+"2003": {
+"coal": {
+"chp_share": 0.0,
+"eff_eo": 0.276,
+"g": 1319,
+"twh": 24.71
+},
+"gas": {
+"chp_share": 0.0,
+"eff_eo": 0.354,
+"g": 570,
+"twh": 0.54
+},
+"oil": {
+"chp_share": 0.0,
+"eff_eo": 0.302,
+"g": 924,
+"twh": 0.27
+}
+},
+"2004": {
+"coal": {
+"chp_share": 0.0,
+"eff_eo": 0.28,
+"g": 1297,
+"twh": 25.74
+},
+"gas": {
+"chp_share": 0.0,
+"eff_eo": 0.354,
+"g": 570,
+"twh": 0.68
+},
+"oil": {
+"chp_share": 0.0,
+"eff_eo": 0.301,
+"g": 927,
+"twh": 0.15
+}
+},
+"2005": {
+"coal": {
+"chp_share": 0.75,
+"eff_eo": 0.298,
+"g": 1181,
+"twh": 23.38
+},
+"gas": {
+"chp_share": 1.0,
+"eff_eo": null,
+"g": 416,
+"twh": 0.32
+},
+"oil": {
+"chp_share": 0.95,
+"eff_eo": null,
+"g": 774,
+"twh": 0.68
+}
+},
+"2006": {
+"coal": {
+"chp_share": 0.77,
+"eff_eo": 0.319,
+"g": 1195,
+"twh": 25.02
+},
+"gas": {
+"chp_share": 1.0,
+"eff_eo": null,
+"g": 495,
+"twh": 0.12
+},
+"oil": {
+"chp_share": 0.87,
+"eff_eo": null,
+"g": 985,
+"twh": 0.33
+}
+},
+"2007": {
+"coal": {
+"chp_share": 0.71,
+"eff_eo": 0.351,
+"g": 1047,
+"twh": 25.58
+},
+"gas": {
+"chp_share": 0.96,
+"eff_eo": null,
+"g": 528,
+"twh": 0.4
+},
+"oil": {
+"chp_share": 0.53,
+"eff_eo": 0.304,
+"g": 745,
+"twh": 0.51
+}
+},
+"2008": {
+"coal": {
+"chp_share": 0.58,
+"eff_eo": 0.38,
+"g": 1020,
+"twh": 26.68
+},
+"gas": {
+"chp_share": 0.76,
+"eff_eo": null,
+"g": 473,
+"twh": 0.41
+},
+"oil": {
+"chp_share": 0.59,
+"eff_eo": null,
+"g": 814,
+"twh": 0.17
+}
+},
+"2009": {
+"coal": {
+"chp_share": 0.55,
+"eff_eo": 0.37,
+"g": 1031,
+"twh": 26.86
+},
+"gas": {
+"chp_share": 0.72,
+"eff_eo": null,
+"g": 745,
+"twh": 0.17
+},
+"oil": {
+"chp_share": 0.72,
+"eff_eo": null,
+"g": 1015,
+"twh": 0.1
+}
+},
+"2010": {
+"coal": {
+"chp_share": 0.6,
+"eff_eo": 0.348,
+"g": 1062,
+"twh": 25.02
+},
+"gas": {
+"chp_share": 0.74,
+"eff_eo": null,
+"g": 973,
+"twh": 0.33
+},
+"oil": {
+"chp_share": 0.73,
+"eff_eo": null,
+"g": 963,
+"twh": 0.11
+}
+},
+"2011": {
+"coal": {
+"chp_share": 0.52,
+"eff_eo": 0.363,
+"g": 1040,
+"twh": 28.71
+},
+"gas": {
+"chp_share": 0.91,
+"eff_eo": null,
+"g": 665,
+"twh": 0.5
+}
+},
+"2012": {
+"coal": {
+"chp_share": 0.57,
+"eff_eo": 0.357,
+"g": 1053,
+"twh": 26.32
+},
+"gas": {
+"chp_share": 1.0,
+"eff_eo": null,
+"g": 493,
+"twh": 0.48
+}
+},
+"2013": {
+"coal": {
+"chp_share": 0.49,
+"eff_eo": 0.363,
+"g": 1028,
+"twh": 28.67
+},
+"gas": {
+"chp_share": 1.0,
+"eff_eo": null,
+"g": 443,
+"twh": 0.3
+}
+},
+"2014": {
+"coal": {
+"chp_share": 0.2,
+"eff_eo": 0.351,
+"g": 1036,
+"twh": 22.13
+},
+"gas": {
+"chp_share": 1.0,
+"eff_eo": null,
+"g": 459,
+"twh": 0.23
+}
+},
+"2015": {
+"coal": {
+"chp_share": 0.17,
+"eff_eo": 0.351,
+"g": 1037,
+"twh": 27.16
+},
+"gas": {
+"chp_share": 1.0,
+"eff_eo": null,
+"g": 451,
+"twh": 0.22
+}
+},
+"2016": {
+"coal": {
+"chp_share": 0.19,
+"eff_eo": 0.356,
+"g": 1023,
+"twh": 27.24
+},
+"gas": {
+"chp_share": 1.0,
+"eff_eo": null,
+"g": 423,
+"twh": 0.38
+}
+},
+"2017": {
+"coal": {
+"chp_share": 0.18,
+"eff_eo": 0.345,
+"g": 1065,
+"twh": 26.46
+},
+"gas": {
+"chp_share": 1.0,
+"eff_eo": null,
+"g": 419,
+"twh": 0.55
+}
+},
+"2018": {
+"coal": {
+"chp_share": 0.18,
+"eff_eo": 0.342,
+"g": 1055,
+"twh": 25.02
+},
+"gas": {
+"chp_share": 1.0,
+"eff_eo": null,
+"g": 433,
+"twh": 0.6
+}
+},
+"2019": {
+"coal": {
+"chp_share": 0.18,
+"eff_eo": 0.348,
+"g": 1038,
+"twh": 25.58
+},
+"gas": {
+"chp_share": 1.0,
+"eff_eo": null,
+"g": 447,
+"twh": 0.67
+}
+},
+"2020": {
+"coal": {
+"chp_share": 0.15,
+"eff_eo": 0.342,
+"g": 1057,
+"twh": 26.46
+},
+"gas": {
+"chp_share": 1.0,
+"eff_eo": null,
+"g": 427,
+"twh": 0.51
+}
+},
+"2021": {
+"coal": {
+"chp_share": 0.18,
+"eff_eo": 0.335,
+"g": 1074,
+"twh": 23.77
+},
+"gas": {
+"chp_share": 1.0,
+"eff_eo": null,
+"g": 453,
+"twh": 1.07
+}
+},
+"2022": {
+"coal": {
+"chp_share": 0.16,
+"eff_eo": 0.334,
+"g": 1079,
+"twh": 23.49
+},
+"gas": {
+"chp_share": 1.0,
+"eff_eo": null,
+"g": 477,
+"twh": 1.45
+}
+},
+"2023": {
+"coal": {
+"chp_share": 0.17,
+"eff_eo": 0.339,
+"g": 1062,
+"twh": 23.54
+},
+"gas": {
+"chp_share": 1.0,
+"eff_eo": null,
+"g": 416,
+"twh": 1.97
+}
+},
+"2024": {
+"coal": {
+"chp_share": 0.16,
+"eff_eo": 0.338,
+"g": 1071,
+"twh": 23.26
+},
+"gas": {
+"chp_share": 1.0,
+"eff_eo": null,
+"g": 402,
+"twh": 1.72
+}
+}
+},
+"SVK": {
+"2000": {
+"coal": {
+"chp_share": 0.7,
+"eff_eo": 0.303,
+"g": 980,
+"twh": 5.58
+},
+"gas": {
+"chp_share": 0.83,
+"eff_eo": 0.231,
+"g": 507,
+"twh": 3.34
+},
+"oil": {
+"chp_share": 0.0,
+"eff_eo": 0.581,
+"g": 480,
+"twh": 0.2
+}
+},
+"2001": {
+"coal": {
+"chp_share": 0.67,
+"eff_eo": 0.272,
+"g": 1026,
+"twh": 5.82
+},
+"gas": {
+"chp_share": 0.88,
+"eff_eo": 0.34,
+"g": 499,
+"twh": 2.7
+},
+"oil": {
+"chp_share": 1.0,
+"eff_eo": null,
+"g": 412,
+"twh": 0.69
+}
+},
+"2002": {
+"coal": {
+"chp_share": 0.68,
+"eff_eo": 0.269,
+"g": 1067,
+"twh": 5.16
+},
+"gas": {
+"chp_share": 1.0,
+"eff_eo": null,
+"g": 411,
+"twh": 2.51
+},
+"oil": {
+"chp_share": 0.98,
+"eff_eo": null,
+"g": 413,
+"twh": 0.7
+}
+},
+"2003": {
+"coal": {
+"chp_share": 0.85,
+"eff_eo": 0.249,
+"g": 1078,
+"twh": 5.97
+},
+"gas": {
+"chp_share": 1.0,
+"eff_eo": null,
+"g": 406,
+"twh": 2.4
+},
+"oil": {
+"chp_share": 0.99,
+"eff_eo": null,
+"g": 471,
+"twh": 0.71
+}
+},
+"2004": {
+"coal": {
+"chp_share": 0.85,
+"eff_eo": 0.241,
+"g": 1044,
+"twh": 5.68
+},
+"gas": {
+"chp_share": 1.0,
+"eff_eo": null,
+"g": 406,
+"twh": 2.42
+},
+"oil": {
+"chp_share": 1.0,
+"eff_eo": null,
+"g": 418,
+"twh": 0.74
+}
+},
+"2005": {
+"coal": {
+"chp_share": 0.87,
+"eff_eo": 0.262,
+"g": 1017,
+"twh": 5.54
+},
+"gas": {
+"chp_share": 1.0,
+"eff_eo": null,
+"g": 399,
+"twh": 2.18
+},
+"oil": {
+"chp_share": 0.99,
+"eff_eo": null,
+"g": 421,
+"twh": 0.74
+}
+},
+"2006": {
+"coal": {
+"chp_share": 0.87,
+"eff_eo": 0.272,
+"g": 1006,
+"twh": 5.31
+},
+"gas": {
+"chp_share": 1.0,
+"eff_eo": null,
+"g": 380,
+"twh": 1.91
+},
+"oil": {
+"chp_share": 0.99,
+"eff_eo": null,
+"g": 449,
+"twh": 0.72
+}
+},
+"2007": {
+"coal": {
+"chp_share": 0.89,
+"eff_eo": 0.299,
+"g": 956,
+"twh": 4.8
+},
+"gas": {
+"chp_share": 1.0,
+"eff_eo": null,
+"g": 386,
+"twh": 1.62
+},
+"oil": {
+"chp_share": 0.99,
+"eff_eo": null,
+"g": 437,
+"twh": 0.71
+}
+},
+"2008": {
+"coal": {
+"chp_share": 0.86,
+"eff_eo": 0.274,
+"g": 1005,
+"twh": 4.67
+},
+"gas": {
+"chp_share": 1.0,
+"eff_eo": null,
+"g": 386,
+"twh": 1.61
+},
+"oil": {
+"chp_share": 0.99,
+"eff_eo": null,
+"g": 449,
+"twh": 0.68
+}
+},
+"2009": {
+"coal": {
+"chp_share": 0.8,
+"eff_eo": 0.273,
+"g": 1037,
+"twh": 3.85
+},
+"gas": {
+"chp_share": 0.81,
+"eff_eo": 0.435,
+"g": 398,
+"twh": 1.97
+},
+"oil": {
+"chp_share": 0.99,
+"eff_eo": null,
+"g": 661,
+"twh": 0.63
+}
+},
+"2010": {
+"coal": {
+"chp_share": 1.0,
+"eff_eo": null,
+"g": 1006,
+"twh": 3.57
+},
+"gas": {
+"chp_share": 0.73,
+"eff_eo": 0.349,
+"g": 438,
+"twh": 2.21
+},
+"oil": {
+"chp_share": 0.99,
+"eff_eo": null,
+"g": 696,
+"twh": 0.6
+}
+},
+"2011": {
+"coal": {
+"chp_share": 1.0,
+"eff_eo": null,
+"g": 1004,
+"twh": 3.55
+},
+"gas": {
+"chp_share": 0.6,
+"eff_eo": 0.505,
+"g": 386,
+"twh": 3.15
+},
+"oil": {
+"chp_share": 0.99,
+"eff_eo": null,
+"g": 714,
+"twh": 0.59
+}
+},
+"2012": {
+"coal": {
+"chp_share": 1.0,
+"eff_eo": null,
+"g": 1039,
+"twh": 3.42
+},
+"gas": {
+"chp_share": 0.7,
+"eff_eo": 0.48,
+"g": 383,
+"twh": 2.85
+},
+"oil": {
+"chp_share": 0.99,
+"eff_eo": null,
+"g": 739,
+"twh": 0.51
+}
+},
+"2013": {
+"coal": {
+"chp_share": 1.0,
+"eff_eo": null,
+"g": 1042,
+"twh": 3.07
+},
+"gas": {
+"chp_share": 0.81,
+"eff_eo": 0.43,
+"g": 390,
+"twh": 2.39
+},
+"oil": {
+"chp_share": 0.99,
+"eff_eo": null,
+"g": 737,
+"twh": 0.43
+}
+},
+"2014": {
+"coal": {
+"chp_share": 1.0,
+"eff_eo": null,
+"g": 1049,
+"twh": 2.87
+},
+"gas": {
+"chp_share": 0.78,
+"eff_eo": 0.395,
+"g": 392,
+"twh": 1.62
+},
+"oil": {
+"chp_share": 0.99,
+"eff_eo": null,
+"g": 689,
+"twh": 0.3
+}
+},
+"2015": {
+"coal": {
+"chp_share": 1.0,
+"eff_eo": null,
+"g": 1077,
+"twh": 2.83
+},
+"gas": {
+"chp_share": 0.78,
+"eff_eo": 0.397,
+"g": 396,
+"twh": 1.6
+},
+"oil": {
+"chp_share": 0.99,
+"eff_eo": null,
+"g": 693,
+"twh": 0.38
+}
+},
+"2016": {
+"coal": {
+"chp_share": 1.0,
+"eff_eo": null,
+"g": 987,
+"twh": 2.8
+},
+"gas": {
+"chp_share": 0.78,
+"eff_eo": 0.397,
+"g": 402,
+"twh": 1.52
+},
+"oil": {
+"chp_share": 1.0,
+"eff_eo": null,
+"g": 722,
+"twh": 0.47
+}
+},
+"2017": {
+"coal": {
+"chp_share": 1.0,
+"eff_eo": null,
+"g": 964,
+"twh": 2.99
+},
+"gas": {
+"chp_share": 0.86,
+"eff_eo": 0.372,
+"g": 398,
+"twh": 1.67
+},
+"oil": {
+"chp_share": 0.99,
+"eff_eo": null,
+"g": 685,
+"twh": 0.44
+}
+},
+"2018": {
+"coal": {
+"chp_share": 1.0,
+"eff_eo": null,
+"g": 940,
+"twh": 3.01
+},
+"gas": {
+"chp_share": 0.74,
+"eff_eo": 0.454,
+"g": 390,
+"twh": 1.86
+},
+"oil": {
+"chp_share": 1.0,
+"eff_eo": null,
+"g": 474,
+"twh": 0.46
+}
+},
+"2019": {
+"coal": {
+"chp_share": 1.0,
+"eff_eo": null,
+"g": 933,
+"twh": 2.34
+},
+"gas": {
+"chp_share": 0.48,
+"eff_eo": 0.53,
+"g": 380,
+"twh": 3.07
+},
+"oil": {
+"chp_share": 1.0,
+"eff_eo": null,
+"g": 481,
+"twh": 0.46
+}
+},
+"2020": {
+"coal": {
+"chp_share": 1.0,
+"eff_eo": null,
+"g": 953,
+"twh": 1.87
+},
+"gas": {
+"chp_share": 0.43,
+"eff_eo": 0.54,
+"g": 395,
+"twh": 3.57
+},
+"oil": {
+"chp_share": 1.0,
+"eff_eo": null,
+"g": 450,
+"twh": 0.41
+}
+},
+"2021": {
+"coal": {
+"chp_share": 1.0,
+"eff_eo": null,
+"g": 923,
+"twh": 1.7
+},
+"gas": {
+"chp_share": 0.44,
+"eff_eo": 0.582,
+"g": 372,
+"twh": 4.37
+},
+"oil": {
+"chp_share": 0.99,
+"eff_eo": null,
+"g": 462,
+"twh": 0.4
+}
+},
+"2022": {
+"coal": {
+"chp_share": 1.0,
+"eff_eo": null,
+"g": 1048,
+"twh": 1.62
+},
+"gas": {
+"chp_share": 0.8,
+"eff_eo": 0.464,
+"g": 391,
+"twh": 2.1
+},
+"oil": {
+"chp_share": 0.99,
+"eff_eo": null,
+"g": 484,
+"twh": 0.52
+}
+},
+"2023": {
+"coal": {
+"chp_share": 1.0,
+"eff_eo": null,
+"g": 1003,
+"twh": 1.22
+},
+"gas": {
+"chp_share": 0.52,
+"eff_eo": 0.47,
+"g": 412,
+"twh": 2.28
+},
+"oil": {
+"chp_share": 1.0,
+"eff_eo": null,
+"g": 503,
+"twh": 0.41
+}
+},
+"2024": {
+"coal": {
+"chp_share": 1.0,
+"eff_eo": null,
+"g": 767,
+"twh": 0.53
+},
+"gas": {
+"chp_share": 0.52,
+"eff_eo": 0.526,
+"g": 386,
+"twh": 2.88
+},
+"oil": {
+"chp_share": 0.99,
+"eff_eo": null,
+"g": 464,
+"twh": 0.36
+}
+}
+},
+"SVN": {
+"2000": {
+"coal": {
+"chp_share": 0.86,
+"eff_eo": 0.385,
+"g": 967,
+"twh": 4.61
+},
+"gas": {
+"chp_share": 0.99,
+"eff_eo": null,
+"g": 342,
+"twh": 0.29
+}
+},
+"2001": {
+"coal": {
+"chp_share": 0.87,
+"eff_eo": 0.363,
+"g": 978,
+"twh": 4.92
+},
+"gas": {
+"chp_share": 0.88,
+"eff_eo": null,
+"g": 395,
+"twh": 0.3
+},
+"oil": {
+"chp_share": 0.44,
+"eff_eo": null,
+"g": 794,
+"twh": 0.13
+}
+},
+"2002": {
+"coal": {
+"chp_share": 0.87,
+"eff_eo": 0.362,
+"g": 1028,
+"twh": 5.3
+},
+"gas": {
+"chp_share": 0.91,
+"eff_eo": null,
+"g": 389,
+"twh": 0.29
+}
+},
+"2003": {
+"coal": {
+"chp_share": 0.86,
+"eff_eo": 0.369,
+"g": 990,
+"twh": 5.11
+},
+"gas": {
+"chp_share": 0.73,
+"eff_eo": 0.317,
+"g": 410,
+"twh": 0.37
+}
+},
+"2004": {
+"coal": {
+"chp_share": 0.87,
+"eff_eo": 0.37,
+"g": 994,
+"twh": 5.19
+},
+"gas": {
+"chp_share": 0.89,
+"eff_eo": null,
+"g": 348,
+"twh": 0.36
+}
+},
+"2005": {
+"coal": {
+"chp_share": 0.88,
+"eff_eo": 0.363,
+"g": 981,
+"twh": 5.27
+},
+"gas": {
+"chp_share": 0.9,
+"eff_eo": null,
+"g": 337,
+"twh": 0.34
+}
+},
+"2006": {
+"coal": {
+"chp_share": 0.87,
+"eff_eo": 0.329,
+"g": 987,
+"twh": 5.44
+},
+"gas": {
+"chp_share": 0.96,
+"eff_eo": null,
+"g": 328,
+"twh": 0.37
+}
+},
+"2007": {
+"coal": {
+"chp_share": 0.87,
+"eff_eo": 0.365,
+"g": 1003,
+"twh": 5.48
+},
+"gas": {
+"chp_share": 0.85,
+"eff_eo": null,
+"g": 379,
+"twh": 0.45
+}
+},
+"2008": {
+"coal": {
+"chp_share": 0.88,
+"eff_eo": 0.381,
+"g": 992,
+"twh": 5.32
+},
+"gas": {
+"chp_share": 0.97,
+"eff_eo": null,
+"g": 381,
+"twh": 0.48
+}
+},
+"2009": {
+"coal": {
+"chp_share": 0.86,
+"eff_eo": 0.37,
+"g": 975,
+"twh": 5.13
+},
+"gas": {
+"chp_share": 0.99,
+"eff_eo": null,
+"g": 415,
+"twh": 0.59
+}
+},
+"2010": {
+"coal": {
+"chp_share": 0.89,
+"eff_eo": 0.411,
+"g": 963,
+"twh": 5.29
+},
+"gas": {
+"chp_share": 0.99,
+"eff_eo": null,
+"g": 402,
+"twh": 0.55
+}
+},
+"2011": {
+"coal": {
+"chp_share": 0.86,
+"eff_eo": 0.39,
+"g": 979,
+"twh": 5.31
+},
+"gas": {
+"chp_share": 0.99,
+"eff_eo": null,
+"g": 402,
+"twh": 0.49
+}
+},
+"2012": {
+"coal": {
+"chp_share": 0.88,
+"eff_eo": 0.399,
+"g": 964,
+"twh": 5.14
+},
+"gas": {
+"chp_share": 0.99,
+"eff_eo": null,
+"g": 400,
+"twh": 0.53
+}
+},
+"2013": {
+"coal": {
+"chp_share": 0.89,
+"eff_eo": 0.364,
+"g": 976,
+"twh": 4.88
+},
+"gas": {
+"chp_share": 0.99,
+"eff_eo": null,
+"g": 390,
+"twh": 0.51
+}
+},
+"2014": {
+"coal": {
+"chp_share": 0.97,
+"eff_eo": null,
+"g": 979,
+"twh": 3.76
+},
+"gas": {
+"chp_share": 0.99,
+"eff_eo": null,
+"g": 325,
+"twh": 0.37
+}
+},
+"2015": {
+"coal": {
+"chp_share": 1.0,
+"eff_eo": null,
+"g": 857,
+"twh": 4.38
+},
+"gas": {
+"chp_share": 0.98,
+"eff_eo": null,
+"g": 333,
+"twh": 0.4
+}
+},
+"2016": {
+"coal": {
+"chp_share": 1.0,
+"eff_eo": null,
+"g": 818,
+"twh": 5.01
+},
+"gas": {
+"chp_share": 0.99,
+"eff_eo": null,
+"g": 322,
+"twh": 0.42
+}
+},
+"2017": {
+"coal": {
+"chp_share": 1.0,
+"eff_eo": null,
+"g": 841,
+"twh": 4.82
+},
+"gas": {
+"chp_share": 0.98,
+"eff_eo": null,
+"g": 339,
+"twh": 0.47
+}
+},
+"2018": {
+"coal": {
+"chp_share": 1.0,
+"eff_eo": null,
+"g": 850,
+"twh": 4.62
+},
+"gas": {
+"chp_share": 0.98,
+"eff_eo": null,
+"g": 327,
+"twh": 0.48
+}
+},
+"2019": {
+"coal": {
+"chp_share": 1.0,
+"eff_eo": null,
+"g": 840,
+"twh": 4.48
+},
+"gas": {
+"chp_share": 0.95,
+"eff_eo": null,
+"g": 341,
+"twh": 0.53
+}
+},
+"2020": {
+"coal": {
+"chp_share": 1.0,
+"eff_eo": null,
+"g": 838,
+"twh": 4.36
+},
+"gas": {
+"chp_share": 0.91,
+"eff_eo": null,
+"g": 356,
+"twh": 0.58
+}
+},
+"2021": {
+"coal": {
+"chp_share": 1.0,
+"eff_eo": null,
+"g": 859,
+"twh": 3.85
+},
+"gas": {
+"chp_share": 0.94,
+"eff_eo": null,
+"g": 346,
+"twh": 0.52
+}
+},
+"2022": {
+"coal": {
+"chp_share": 1.0,
+"eff_eo": null,
+"g": 832,
+"twh": 3.13
+},
+"gas": {
+"chp_share": 0.98,
+"eff_eo": null,
+"g": 354,
+"twh": 0.49
+}
+},
+"2023": {
+"coal": {
+"chp_share": 1.0,
+"eff_eo": null,
+"g": 831,
+"twh": 3.15
+},
+"gas": {
+"chp_share": 0.99,
+"eff_eo": null,
+"g": 327,
+"twh": 0.5
+}
+},
+"2024": {
+"coal": {
+"chp_share": 1.0,
+"eff_eo": null,
+"g": 840,
+"twh": 3.5
+},
+"gas": {
+"chp_share": 0.92,
+"eff_eo": null,
+"g": 347,
+"twh": 0.48
+}
+}
+},
+"SWE": {
+"2000": {
+"coal": {
+"chp_share": 1.0,
+"eff_eo": null,
+"g": 670,
+"twh": 1.71
+},
+"gas": {
+"chp_share": 1.0,
+"eff_eo": null,
+"g": 413,
+"twh": 0.46
+},
+"oil": {
+"chp_share": 0.96,
+"eff_eo": null,
+"g": 456,
+"twh": 1.53
+}
+},
+"2001": {
+"coal": {
+"chp_share": 1.0,
+"eff_eo": null,
+"g": 678,
+"twh": 1.93
+},
+"gas": {
+"chp_share": 1.0,
+"eff_eo": null,
+"g": 430,
+"twh": 0.36
+},
+"oil": {
+"chp_share": 0.97,
+"eff_eo": null,
+"g": 417,
+"twh": 2.31
+}
+},
+"2002": {
+"coal": {
+"chp_share": 1.0,
+"eff_eo": null,
+"g": 651,
+"twh": 2.46
+},
+"gas": {
+"chp_share": 1.0,
+"eff_eo": null,
+"g": 455,
+"twh": 0.51
+},
+"oil": {
+"chp_share": 0.82,
+"eff_eo": 0.497,
+"g": 469,
+"twh": 2.96
+}
+},
+"2003": {
+"coal": {
+"chp_share": 1.0,
+"eff_eo": null,
+"g": 658,
+"twh": 3.02
+},
+"gas": {
+"chp_share": 1.0,
+"eff_eo": null,
+"g": 392,
+"twh": 0.7
+},
+"oil": {
+"chp_share": 0.78,
+"eff_eo": 0.458,
+"g": 477,
+"twh": 3.87
+}
+},
+"2004": {
+"coal": {
+"chp_share": 1.0,
+"eff_eo": null,
+"g": 755,
+"twh": 1.7
+},
+"gas": {
+"chp_share": 1.0,
+"eff_eo": null,
+"g": 365,
+"twh": 0.75
+},
+"oil": {
+"chp_share": 0.98,
+"eff_eo": null,
+"g": 508,
+"twh": 1.95
+}
+},
+"2005": {
+"coal": {
+"chp_share": 1.0,
+"eff_eo": null,
+"g": 772,
+"twh": 1.17
+},
+"gas": {
+"chp_share": 1.0,
+"eff_eo": null,
+"g": 370,
+"twh": 0.58
+},
+"oil": {
+"chp_share": 0.87,
+"eff_eo": 0.403,
+"g": 510,
+"twh": 1.38
+}
+},
+"2006": {
+"coal": {
+"chp_share": 1.0,
+"eff_eo": null,
+"g": 787,
+"twh": 1.33
+},
+"gas": {
+"chp_share": 1.0,
+"eff_eo": null,
+"g": 370,
+"twh": 0.58
+},
+"oil": {
+"chp_share": 0.83,
+"eff_eo": 0.387,
+"g": 507,
+"twh": 1.67
+}
+},
+"2007": {
+"coal": {
+"chp_share": 1.0,
+"eff_eo": null,
+"g": 787,
+"twh": 1.0
+},
+"gas": {
+"chp_share": 1.0,
+"eff_eo": null,
+"g": 366,
+"twh": 0.82
+},
+"oil": {
+"chp_share": 0.9,
+"eff_eo": 0.267,
+"g": 505,
+"twh": 1.08
+}
+},
+"2008": {
+"coal": {
+"chp_share": 1.0,
+"eff_eo": null,
+"g": 808,
+"twh": 1.13
+},
+"gas": {
+"chp_share": 1.0,
+"eff_eo": null,
+"g": 369,
+"twh": 0.6
+},
+"oil": {
+"chp_share": 0.81,
+"eff_eo": 0.422,
+"g": 467,
+"twh": 0.87
+}
+},
+"2009": {
+"coal": {
+"chp_share": 1.0,
+"eff_eo": null,
+"g": 796,
+"twh": 1.23
+},
+"gas": {
+"chp_share": 1.0,
+"eff_eo": null,
+"g": 361,
+"twh": 1.55
+},
+"oil": {
+"chp_share": 0.78,
+"eff_eo": 0.394,
+"g": 693,
+"twh": 0.73
+}
+},
+"2010": {
+"coal": {
+"chp_share": 1.0,
+"eff_eo": null,
+"g": 634,
+"twh": 1.77
+},
+"gas": {
+"chp_share": 1.0,
+"eff_eo": null,
+"g": 326,
+"twh": 2.88
+},
+"oil": {
+"chp_share": 0.86,
+"eff_eo": 0.326,
+"g": 522,
+"twh": 1.77
+}
+},
+"2011": {
+"coal": {
+"chp_share": 1.0,
+"eff_eo": null,
+"g": 707,
+"twh": 1.25
+},
+"gas": {
+"chp_share": 1.0,
+"eff_eo": null,
+"g": 347,
+"twh": 1.55
+},
+"oil": {
+"chp_share": 0.96,
+"eff_eo": null,
+"g": 499,
+"twh": 0.79
+}
+},
+"2012": {
+"coal": {
+"chp_share": 1.0,
+"eff_eo": null,
+"g": 753,
+"twh": 0.88
+},
+"gas": {
+"chp_share": 1.0,
+"eff_eo": null,
+"g": 371,
+"twh": 0.89
+},
+"oil": {
+"chp_share": 0.9,
+"eff_eo": null,
+"g": 542,
+"twh": 0.65
+}
+},
+"2013": {
+"coal": {
+"chp_share": 1.0,
+"eff_eo": null,
+"g": 752,
+"twh": 0.98
+},
+"gas": {
+"chp_share": 1.0,
+"eff_eo": null,
+"g": 381,
+"twh": 0.84
+},
+"oil": {
+"chp_share": 0.93,
+"eff_eo": null,
+"g": 531,
+"twh": 0.41
+}
+},
+"2014": {
+"coal": {
+"chp_share": 1.0,
+"eff_eo": null,
+"g": 781,
+"twh": 0.59
+},
+"gas": {
+"chp_share": 1.0,
+"eff_eo": null,
+"g": 385,
+"twh": 0.41
+},
+"oil": {
+"chp_share": 0.95,
+"eff_eo": null,
+"g": 522,
+"twh": 0.3
+}
+},
+"2015": {
+"coal": {
+"chp_share": 1.0,
+"eff_eo": null,
+"g": 749,
+"twh": 0.57
+},
+"gas": {
+"chp_share": 1.0,
+"eff_eo": null,
+"g": 378,
+"twh": 0.42
+},
+"oil": {
+"chp_share": 0.91,
+"eff_eo": null,
+"g": 528,
+"twh": 0.25
+}
+},
+"2016": {
+"coal": {
+"chp_share": 1.0,
+"eff_eo": null,
+"g": 746,
+"twh": 0.47
+},
+"gas": {
+"chp_share": 1.0,
+"eff_eo": null,
+"g": 377,
+"twh": 0.62
+},
+"oil": {
+"chp_share": 0.94,
+"eff_eo": null,
+"g": 534,
+"twh": 0.4
+}
+},
+"2017": {
+"coal": {
+"chp_share": 1.0,
+"eff_eo": null,
+"g": 751,
+"twh": 0.52
+},
+"gas": {
+"chp_share": 1.0,
+"eff_eo": null,
+"g": 272,
+"twh": 0.27
+},
+"oil": {
+"chp_share": 0.96,
+"eff_eo": null,
+"g": 520,
+"twh": 0.29
+}
+},
+"2018": {
+"coal": {
+"chp_share": 1.0,
+"eff_eo": null,
+"g": 762,
+"twh": 0.64
+},
+"gas": {
+"chp_share": 1.0,
+"eff_eo": null,
+"g": 377,
+"twh": 0.38
+},
+"oil": {
+"chp_share": 0.93,
+"eff_eo": null,
+"g": 550,
+"twh": 0.31
+}
+},
+"2019": {
+"coal": {
+"chp_share": 1.0,
+"eff_eo": null,
+"g": 768,
+"twh": 0.42
+},
+"gas": {
+"chp_share": 1.0,
+"eff_eo": null,
+"g": 378,
+"twh": 0.28
+},
+"oil": {
+"chp_share": 0.95,
+"eff_eo": null,
+"g": 559,
+"twh": 0.22
+}
+},
+"2020": {
+"oil": {
+"chp_share": 0.91,
+"eff_eo": null,
+"g": 635,
+"twh": 0.14
+}
+},
+"2021": {
+"coal": {
+"chp_share": 1.0,
+"eff_eo": null,
+"g": 838,
+"twh": 0.1
+},
+"gas": {
+"chp_share": 1.0,
+"eff_eo": null,
+"g": 378,
+"twh": 0.28
+},
+"oil": {
+"chp_share": 0.61,
+"eff_eo": 0.339,
+"g": 638,
+"twh": 0.35
+}
+},
+"2022": {
+"gas": {
+"chp_share": 1.0,
+"eff_eo": null,
+"g": 382,
+"twh": 0.14
+},
+"oil": {
+"chp_share": 0.48,
+"eff_eo": 0.371,
+"g": 639,
+"twh": 0.45
+}
+},
+"2023": {
+"gas": {
+"chp_share": 1.0,
+"eff_eo": null,
+"g": 379,
+"twh": 0.15
+},
+"oil": {
+"chp_share": 0.88,
+"eff_eo": null,
+"g": 547,
+"twh": 0.2
+}
+},
+"2024": {
+"gas": {
+"chp_share": 1.0,
+"eff_eo": null,
+"g": 379,
+"twh": 0.11
+},
+"oil": {
+"chp_share": 0.77,
+"eff_eo": null,
+"g": 556,
+"twh": 0.33
+}
+}
+},
+"TUR": {
+"2000": {
+"coal": {
+"chp_share": 0.01,
+"eff_eo": 0.331,
+"g": 1089,
+"twh": 37.33
+},
+"gas": {
+"chp_share": 0.07,
+"eff_eo": 0.55,
+"g": 364,
+"twh": 46.22
+},
+"oil": {
+"chp_share": 0.13,
+"eff_eo": 0.29,
+"g": 891,
+"twh": 9.31
+}
+},
+"2001": {
+"coal": {
+"chp_share": 0.01,
+"eff_eo": 0.328,
+"g": 1098,
+"twh": 37.74
+},
+"gas": {
+"chp_share": 0.07,
+"eff_eo": 0.535,
+"g": 373,
+"twh": 49.55
+},
+"oil": {
+"chp_share": 0.13,
+"eff_eo": 0.346,
+"g": 762,
+"twh": 10.37
+}
+},
+"2002": {
+"coal": {
+"chp_share": 0.01,
+"eff_eo": 0.328,
+"g": 1094,
+"twh": 31.43
+},
+"gas": {
+"chp_share": 0.07,
+"eff_eo": 0.535,
+"g": 375,
+"twh": 52.5
+},
+"oil": {
+"chp_share": 0.14,
+"eff_eo": 0.374,
+"g": 709,
+"twh": 10.74
+}
+},
+"2003": {
+"coal": {
+"chp_share": 0.01,
+"eff_eo": 0.308,
+"g": 1158,
+"twh": 31.42
+},
+"gas": {
+"chp_share": 0.05,
+"eff_eo": 0.561,
+"g": 359,
+"twh": 63.54
+},
+"oil": {
+"chp_share": 0.16,
+"eff_eo": 0.374,
+"g": 707,
+"twh": 9.2
+}
+},
+"2004": {
+"coal": {
+"chp_share": 0.01,
+"eff_eo": 0.349,
+"g": 1016,
+"twh": 33.56
+},
+"gas": {
+"chp_share": 0.08,
+"eff_eo": 0.537,
+"g": 372,
+"twh": 62.24
+},
+"oil": {
+"chp_share": 0.11,
+"eff_eo": 0.373,
+"g": 728,
+"twh": 7.67
+}
+},
+"2005": {
+"coal": {
+"chp_share": 0.01,
+"eff_eo": 0.394,
+"g": 902,
+"twh": 42.2
+},
+"gas": {
+"chp_share": 0.08,
+"eff_eo": 0.523,
+"g": 384,
+"twh": 73.44
+},
+"oil": {
+"chp_share": 0.2,
+"eff_eo": 0.379,
+"g": 700,
+"twh": 5.48
+}
+},
+"2006": {
+"coal": {
+"chp_share": 0.01,
+"eff_eo": 0.356,
+"g": 1001,
+"twh": 45.61
+},
+"gas": {
+"chp_share": 0.07,
+"eff_eo": 0.553,
+"g": 365,
+"twh": 80.69
+},
+"oil": {
+"chp_share": 0.21,
+"eff_eo": 0.349,
+"g": 774,
+"twh": 4.34
+}
+},
+"2007": {
+"coal": {
+"chp_share": 0.01,
+"eff_eo": 0.348,
+"g": 1028,
+"twh": 52.33
+},
+"gas": {
+"chp_share": 0.07,
+"eff_eo": 0.546,
+"g": 371,
+"twh": 95.03
+},
+"oil": {
+"chp_share": 0.24,
+"eff_eo": 0.365,
+"g": 703,
+"twh": 6.53
+}
+},
+"2008": {
+"coal": {
+"chp_share": 0.01,
+"eff_eo": 0.348,
+"g": 1029,
+"twh": 56.38
+},
+"gas": {
+"chp_share": 0.07,
+"eff_eo": 0.542,
+"g": 373,
+"twh": 98.69
+},
+"oil": {
+"chp_share": 0.08,
+"eff_eo": 0.372,
+"g": 738,
+"twh": 7.52
+}
+},
+"2009": {
+"coal": {
+"chp_share": 0.01,
+"eff_eo": 0.358,
+"g": 1001,
+"twh": 54.23
+},
+"gas": {
+"chp_share": 0.06,
+"eff_eo": 0.534,
+"g": 379,
+"twh": 96.09
+},
+"oil": {
+"chp_share": 0.11,
+"eff_eo": 0.337,
+"g": 812,
+"twh": 4.8
+}
+},
+"2010": {
+"coal": {
+"chp_share": 0.01,
+"eff_eo": 0.347,
+"g": 1034,
+"twh": 53.38
+},
+"gas": {
+"chp_share": 0.07,
+"eff_eo": 0.527,
+"g": 384,
+"twh": 98.14
+},
+"oil": {
+"chp_share": 0.15,
+"eff_eo": 0.345,
+"g": 794,
+"twh": 2.18
+}
+},
+"2011": {
+"coal": {
+"chp_share": 0.01,
+"eff_eo": 0.35,
+"g": 1018,
+"twh": 64.59
+},
+"gas": {
+"chp_share": 0.08,
+"eff_eo": 0.534,
+"g": 379,
+"twh": 104.05
+},
+"oil": {
+"chp_share": 0.4,
+"eff_eo": 0.319,
+"g": 788,
+"twh": 0.9
+}
+},
+"2012": {
+"coal": {
+"chp_share": 0.01,
+"eff_eo": 0.354,
+"g": 1002,
+"twh": 66.33
+},
+"gas": {
+"chp_share": 0.06,
+"eff_eo": 0.533,
+"g": 380,
+"twh": 104.5
+},
+"oil": {
+"chp_share": 0.21,
+"eff_eo": 0.398,
+"g": 681,
+"twh": 1.64
+}
+},
+"2013": {
+"coal": {
+"chp_share": 0.01,
+"eff_eo": 0.362,
+"g": 979,
+"twh": 61.92
+},
+"gas": {
+"chp_share": 0.06,
+"eff_eo": 0.546,
+"g": 371,
+"twh": 105.12
+},
+"oil": {
+"chp_share": 0.18,
+"eff_eo": 0.38,
+"g": 709,
+"twh": 1.74
+}
+},
+"2014": {
+"coal": {
+"chp_share": 0.01,
+"eff_eo": 0.356,
+"g": 993,
+"twh": 74.29
+},
+"gas": {
+"chp_share": 0.06,
+"eff_eo": 0.562,
+"g": 360,
+"twh": 120.58
+},
+"oil": {
+"chp_share": 0.17,
+"eff_eo": 0.345,
+"g": 852,
+"twh": 2.15
+}
+},
+"2015": {
+"coal": {
+"chp_share": 0.01,
+"eff_eo": 0.356,
+"g": 988,
+"twh": 74.17
+},
+"gas": {
+"chp_share": 0.07,
+"eff_eo": 0.542,
+"g": 373,
+"twh": 99.22
+},
+"oil": {
+"chp_share": 0.18,
+"eff_eo": 0.438,
+"g": 785,
+"twh": 2.22
+}
+},
+"2016": {
+"coal": {
+"chp_share": 0.01,
+"eff_eo": 0.365,
+"g": 965,
+"twh": 90.39
+},
+"gas": {
+"chp_share": 0.08,
+"eff_eo": 0.546,
+"g": 370,
+"twh": 89.23
+},
+"oil": {
+"chp_share": 0.24,
+"eff_eo": 0.421,
+"g": 637,
+"twh": 1.93
+}
+},
+"2017": {
+"coal": {
+"chp_share": 0.01,
+"eff_eo": 0.359,
+"g": 980,
+"twh": 95.38
+},
+"gas": {
+"chp_share": 0.06,
+"eff_eo": 0.576,
+"g": 353,
+"twh": 110.49
+},
+"oil": {
+"chp_share": 0.42,
+"eff_eo": 0.474,
+"g": 554,
+"twh": 1.2
+}
+},
+"2018": {
+"coal": {
+"chp_share": 0.01,
+"eff_eo": 0.368,
+"g": 953,
+"twh": 111.36
+},
+"gas": {
+"chp_share": 0.08,
+"eff_eo": 0.59,
+"g": 346,
+"twh": 92.48
+},
+"oil": {
+"chp_share": 0.99,
+"eff_eo": null,
+"g": 455,
+"twh": 0.33
+}
+},
+"2019": {
+"coal": {
+"chp_share": 0.01,
+"eff_eo": 0.364,
+"g": 965,
+"twh": 111.18
+},
+"gas": {
+"chp_share": 0.18,
+"eff_eo": 0.565,
+"g": 352,
+"twh": 57.29
+},
+"oil": {
+"chp_share": 0.98,
+"eff_eo": null,
+"g": 504,
+"twh": 0.34
+}
+},
+"2020": {
+"coal": {
+"chp_share": 0.01,
+"eff_eo": 0.373,
+"g": 939,
+"twh": 104.02
+},
+"gas": {
+"chp_share": 0.14,
+"eff_eo": 0.575,
+"g": 348,
+"twh": 70.93
+},
+"oil": {
+"chp_share": 0.98,
+"eff_eo": null,
+"g": 545,
+"twh": 0.32
+}
+},
+"2021": {
+"coal": {
+"chp_share": 0.01,
+"eff_eo": 0.366,
+"g": 961,
+"twh": 101.61
+},
+"gas": {
+"chp_share": 0.1,
+"eff_eo": 0.581,
+"g": 345,
+"twh": 111.18
+},
+"oil": {
+"chp_share": 0.97,
+"eff_eo": null,
+"g": 503,
+"twh": 0.28
+}
+},
+"2022": {
+"coal": {
+"chp_share": 0.01,
+"eff_eo": 0.367,
+"g": 957,
+"twh": 111.27
+},
+"gas": {
+"chp_share": 0.13,
+"eff_eo": 0.575,
+"g": 347,
+"twh": 75.06
+},
+"oil": {
+"chp_share": 0.23,
+"eff_eo": 0.366,
+"g": 853,
+"twh": 1.23
+}
+},
+"2023": {
+"coal": {
+"chp_share": 0.01,
+"eff_eo": 0.403,
+"g": 868,
+"twh": 117.48
+},
+"gas": {
+"chp_share": 0.13,
+"eff_eo": 0.575,
+"g": 347,
+"twh": 69.45
+},
+"oil": {
+"chp_share": 0.38,
+"eff_eo": 0.364,
+"g": 802,
+"twh": 1.21
+}
+},
+"2024": {
+"coal": {
+"chp_share": 0.01,
+"eff_eo": 0.383,
+"g": 913,
+"twh": 120.3
+},
+"gas": {
+"chp_share": 0.13,
+"eff_eo": 0.571,
+"g": 347,
+"twh": 66.98
+},
+"oil": {
+"chp_share": 0.17,
+"eff_eo": 0.414,
+"g": 703,
+"twh": 1.03
+}
+}
+},
+"UKR": {
+"2000": {
+"coal": {
+"chp_share": 0.01,
+"eff_eo": 0.313,
+"g": 1104,
+"twh": 50.26
+},
+"gas": {
+"chp_share": 0.61,
+"eff_eo": 0.32,
+"g": 479,
+"twh": 29.95
+},
+"oil": {
+"chp_share": 0.44,
+"eff_eo": 0.323,
+"g": 691,
+"twh": 1.19
+}
+},
+"2001": {
+"coal": {
+"chp_share": 0.01,
+"eff_eo": 0.35,
+"g": 988,
+"twh": 51.98
+},
+"gas": {
+"chp_share": 0.61,
+"eff_eo": 0.32,
+"g": 475,
+"twh": 30.36
+},
+"oil": {
+"chp_share": 0.37,
+"eff_eo": 0.323,
+"g": 716,
+"twh": 1.06
+}
+},
+"2002": {
+"coal": {
+"chp_share": 0.01,
+"eff_eo": 0.345,
+"g": 1002,
+"twh": 53.5
+},
+"gas": {
+"chp_share": 0.62,
+"eff_eo": 0.32,
+"g": 472,
+"twh": 30.49
+},
+"oil": {
+"chp_share": 0.32,
+"eff_eo": 0.324,
+"g": 728,
+"twh": 0.81
+}
+},
+"2003": {
+"coal": {
+"chp_share": 0.01,
+"eff_eo": 0.291,
+"g": 1184,
+"twh": 53.53
+},
+"gas": {
+"chp_share": 0.64,
+"eff_eo": 0.32,
+"g": 477,
+"twh": 34.24
+},
+"oil": {
+"chp_share": 0.2,
+"eff_eo": 0.324,
+"g": 770,
+"twh": 0.65
+}
+},
+"2004": {
+"coal": {
+"chp_share": 0.01,
+"eff_eo": 0.301,
+"g": 1156,
+"twh": 43.97
+},
+"gas": {
+"chp_share": 0.67,
+"eff_eo": 0.32,
+"g": 437,
+"twh": 37.52
+},
+"oil": {
+"chp_share": 0.04,
+"eff_eo": 0.324,
+"g": 824,
+"twh": 0.57
+}
+},
+"2005": {
+"coal": {
+"chp_share": 0.02,
+"eff_eo": 0.318,
+"g": 1083,
+"twh": 46.23
+},
+"gas": {
+"chp_share": 0.71,
+"eff_eo": 0.32,
+"g": 465,
+"twh": 34.16
+},
+"oil": {
+"chp_share": 0.12,
+"eff_eo": 0.324,
+"g": 800,
+"twh": 0.59
+}
+},
+"2006": {
+"coal": {
+"chp_share": 0.02,
+"eff_eo": 0.322,
+"g": 1067,
+"twh": 61.8
+},
+"gas": {
+"chp_share": 0.78,
+"eff_eo": 0.32,
+"g": 476,
+"twh": 24.45
+},
+"oil": {
+"chp_share": 0.06,
+"eff_eo": 0.324,
+"g": 822,
+"twh": 0.69
+}
+},
+"2007": {
+"coal": {
+"chp_share": 0.02,
+"eff_eo": 0.322,
+"g": 1065,
+"twh": 68.09
+},
+"gas": {
+"chp_share": 0.62,
+"eff_eo": 0.397,
+"g": 470,
+"twh": 22.45
+},
+"oil": {
+"chp_share": 0.55,
+"eff_eo": 0.346,
+"g": 609,
+"twh": 0.64
+}
+},
+"2008": {
+"coal": {
+"chp_share": 0.02,
+"eff_eo": 0.318,
+"g": 1077,
+"twh": 68.38
+},
+"gas": {
+"chp_share": 0.71,
+"eff_eo": 0.378,
+"g": 465,
+"twh": 19.31
+},
+"oil": {
+"chp_share": 0.47,
+"eff_eo": 0.368,
+"g": 653,
+"twh": 0.98
+}
+},
+"2009": {
+"coal": {
+"chp_share": 0.03,
+"eff_eo": 0.33,
+"g": 1031,
+"twh": 62.97
+},
+"gas": {
+"chp_share": 0.86,
+"eff_eo": 0.422,
+"g": 434,
+"twh": 11.69
+},
+"oil": {
+"chp_share": 0.43,
+"eff_eo": 0.345,
+"g": 780,
+"twh": 1.69
+}
+},
+"2010": {
+"coal": {
+"chp_share": 0.03,
+"eff_eo": 0.325,
+"g": 1051,
+"twh": 67.3
+},
+"gas": {
+"chp_share": 0.8,
+"eff_eo": 0.385,
+"g": 454,
+"twh": 15.7
+},
+"oil": {
+"chp_share": 0.49,
+"eff_eo": 0.347,
+"g": 659,
+"twh": 0.82
+}
+},
+"2011": {
+"coal": {
+"chp_share": 0.03,
+"eff_eo": 0.325,
+"g": 1053,
+"twh": 74.14
+},
+"gas": {
+"chp_share": 0.9,
+"eff_eo": 0.389,
+"g": 462,
+"twh": 18.45
+},
+"oil": {
+"chp_share": 0.4,
+"eff_eo": 0.326,
+"g": 785,
+"twh": 0.56
+}
+},
+"2012": {
+"coal": {
+"chp_share": 0.03,
+"eff_eo": 0.327,
+"g": 1044,
+"twh": 79.97
+},
+"gas": {
+"chp_share": 0.89,
+"eff_eo": 0.389,
+"g": 449,
+"twh": 16.04
+},
+"oil": {
+"chp_share": 0.47,
+"eff_eo": 0.33,
+"g": 723,
+"twh": 0.54
+}
+},
+"2013": {
+"coal": {
+"chp_share": 0.03,
+"eff_eo": 0.333,
+"g": 1027,
+"twh": 80.13
+},
+"gas": {
+"chp_share": 0.9,
+"eff_eo": 0.391,
+"g": 437,
+"twh": 13.98
+},
+"oil": {
+"chp_share": 0.34,
+"eff_eo": 0.326,
+"g": 786,
+"twh": 0.39
+}
+},
+"2014": {
+"coal": {
+"chp_share": 0.02,
+"eff_eo": 0.336,
+"g": 1020,
+"twh": 69.54
+},
+"gas": {
+"chp_share": 0.89,
+"eff_eo": 0.393,
+"g": 429,
+"twh": 12.71
+},
+"oil": {
+"chp_share": 0.23,
+"eff_eo": 0.322,
+"g": 837,
+"twh": 0.22
+}
+},
+"2015": {
+"coal": {
+"chp_share": 0.02,
+"eff_eo": 0.329,
+"g": 1039,
+"twh": 55.34
+},
+"gas": {
+"chp_share": 0.95,
+"eff_eo": 0.392,
+"g": 436,
+"twh": 10.1
+},
+"oil": {
+"chp_share": 0.36,
+"eff_eo": 0.324,
+"g": 792,
+"twh": 0.75
+}
+},
+"2016": {
+"coal": {
+"chp_share": 0.06,
+"eff_eo": 0.33,
+"g": 1027,
+"twh": 59.62
+},
+"gas": {
+"chp_share": 0.97,
+"eff_eo": 0.295,
+"g": 425,
+"twh": 9.83
+},
+"oil": {
+"chp_share": 0.85,
+"eff_eo": 0.317,
+"g": 659,
+"twh": 1.61
+}
+},
+"2017": {
+"coal": {
+"chp_share": 0.05,
+"eff_eo": 0.331,
+"g": 1028,
+"twh": 47.84
+},
+"gas": {
+"chp_share": 0.93,
+"eff_eo": 0.32,
+"g": 455,
+"twh": 7.38
+},
+"oil": {
+"chp_share": 0.82,
+"eff_eo": 0.318,
+"g": 660,
+"twh": 1.31
+}
+},
+"2018": {
+"coal": {
+"chp_share": 0.07,
+"eff_eo": 0.309,
+"g": 1094,
+"twh": 47.72
+},
+"gas": {
+"chp_share": 0.92,
+"eff_eo": 0.351,
+"g": 442,
+"twh": 10.57
+},
+"oil": {
+"chp_share": 0.61,
+"eff_eo": 0.309,
+"g": 641,
+"twh": 1.22
+}
+},
+"2019": {
+"coal": {
+"chp_share": 0.06,
+"eff_eo": 0.312,
+"g": 1086,
+"twh": 44.61
+},
+"gas": {
+"chp_share": 0.9,
+"eff_eo": 0.343,
+"g": 431,
+"twh": 11.93
+},
+"oil": {
+"chp_share": 0.1,
+"eff_eo": 0.306,
+"g": 864,
+"twh": 0.47
+}
+},
+"2020": {
+"coal": {
+"chp_share": 0.05,
+"eff_eo": 0.318,
+"g": 1066,
+"twh": 38.64
+},
+"gas": {
+"chp_share": 0.88,
+"eff_eo": 0.358,
+"g": 438,
+"twh": 14.19
+},
+"oil": {
+"chp_share": 0.61,
+"eff_eo": null,
+"g": 722,
+"twh": 0.25
+}
+}
+},
+"XKX": {
+"2000": {
+"coal": {
+"chp_share": 0.0,
+"eff_eo": 0.266,
+"g": 1365,
+"twh": 2.89
+}
+},
+"2001": {
+"coal": {
+"chp_share": 0.0,
+"eff_eo": 0.266,
+"g": 1365,
+"twh": 3.66
+}
+},
+"2002": {
+"coal": {
+"chp_share": 0.0,
+"eff_eo": 0.266,
+"g": 1365,
+"twh": 3.64
+}
+},
+"2003": {
+"coal": {
+"chp_share": 0.0,
+"eff_eo": 0.247,
+"g": 1474,
+"twh": 3.55
+}
+},
+"2004": {
+"coal": {
+"chp_share": 0.0,
+"eff_eo": 0.267,
+"g": 1360,
+"twh": 3.94
+}
+},
+"2005": {
+"coal": {
+"chp_share": 0.0,
+"eff_eo": 0.31,
+"g": 1172,
+"twh": 4.32
+}
+},
+"2006": {
+"coal": {
+"chp_share": 0.0,
+"eff_eo": 0.309,
+"g": 1175,
+"twh": 4.3
+}
+},
+"2007": {
+"coal": {
+"chp_share": 0.0,
+"eff_eo": 0.321,
+"g": 1132,
+"twh": 4.71
+}
+},
+"2008": {
+"coal": {
+"chp_share": 0.0,
+"eff_eo": 0.323,
+"g": 1126,
+"twh": 5.05
+}
+},
+"2009": {
+"coal": {
+"chp_share": 0.0,
+"eff_eo": 0.271,
+"g": 1343,
+"twh": 4.84
+}
+},
+"2010": {
+"coal": {
+"chp_share": 0.0,
+"eff_eo": 0.268,
+"g": 1354,
+"twh": 4.99
+}
+},
+"2011": {
+"coal": {
+"chp_share": 0.0,
+"eff_eo": 0.317,
+"g": 1147,
+"twh": 5.67
+}
+},
+"2012": {
+"coal": {
+"chp_share": 0.0,
+"eff_eo": 0.343,
+"g": 1060,
+"twh": 5.83
+}
+},
+"2013": {
+"coal": {
+"chp_share": 0.0,
+"eff_eo": 0.363,
+"g": 1002,
+"twh": 6.37
+}
+},
+"2014": {
+"coal": {
+"chp_share": 0.0,
+"eff_eo": 0.347,
+"g": 1046,
+"twh": 5.27
+}
+},
+"2015": {
+"coal": {
+"chp_share": 0.0,
+"eff_eo": 0.338,
+"g": 1076,
+"twh": 5.96
+}
+},
+"2016": {
+"coal": {
+"chp_share": 0.0,
+"eff_eo": 0.31,
+"g": 1174,
+"twh": 5.72
+}
+},
+"2017": {
+"coal": {
+"chp_share": 0.0,
+"eff_eo": 0.369,
+"g": 984,
+"twh": 5.73
+}
+},
+"2018": {
+"coal": {
+"chp_share": 0.0,
+"eff_eo": 0.339,
+"g": 1073,
+"twh": 5.6
+}
+},
+"2019": {
+"coal": {
+"chp_share": 0.0,
+"eff_eo": 0.348,
+"g": 1043,
+"twh": 6.02
+}
+},
+"2020": {
+"coal": {
+"chp_share": 0.0,
+"eff_eo": 0.36,
+"g": 1009,
+"twh": 6.33
+}
+},
+"2021": {
+"coal": {
+"chp_share": 0.0,
+"eff_eo": 0.361,
+"g": 1006,
+"twh": 6.44
+}
+},
+"2022": {
+"coal": {
+"chp_share": 0.0,
+"eff_eo": 0.362,
+"g": 1003,
+"twh": 6.35
+}
+},
+"2023": {
+"coal": {
+"chp_share": 0.0,
+"eff_eo": 0.369,
+"g": 987,
+"twh": 5.53
+}
+},
+"2024": {
+"coal": {
+"chp_share": 0.0,
+"eff_eo": 0.351,
+"g": 1036,
+"twh": 6.16
+}
+}
+}
+}
+}

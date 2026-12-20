@@ -1,5 +1,5 @@
 {
- "_about": "Inputs for scripts/build_dataset.py. Save the four downloads in raw/ under file_in_raw (or set GRIDOP_RAW); with these exact files (sha256) the build reproduces data/*.csv byte for byte.",
+ "_about": "Inputs for scripts/build_dataset.py. Save the four downloads (Ember, the two GEM trackers, eGRID) in raw/ under file_in_raw (or set GRIDOP_RAW); Eurostat and the EU fuel factors are included in inputs/. With these exact files (sha256) the build reproduces data/*.csv byte for byte.",
  "ember": {
   "url": "https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_yearly_global.csv",
   "last_modified": "2026-12-01T19:21:39Z",
@@ -53,5 +53,22 @@
   "doi": "10.3176/oil.2011.1S.04",
   "value": "1.01 t CO2/MWh(e), conventional oil shale, carbonate CO2 included",
   "use": "one published value, cited as a fact"
+ },
+ "eurostat": {
+  "title": "Eurostat energy balances: nrg_bal_c (fuel input to electricity and CHP plants, TJ NCV) and nrg_bal_peh (gross electricity and heat production, GWh)",
+  "api": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/",
+  "updated": "2026-12-17T23:00:00+0100",
+  "read": "2026-12-20",
+  "licence": "CC BY 4.0",
+  "files": "inputs/eurostat/ (included; sha256 in inputs/eurostat/SHA256SUMS)",
+  "use": "measured coal, gas, oil and oil shale fleet rates (scripts/step2c_eurostat.py -> inputs/eurostat_rates.json)"
+ },
+ "eu_mrr_fuel_factors": {
+  "title": "Commission Implementing Regulation (EU) 2018/2066, Annex VI, Table 1 (fuel emission factors related to NCV)",
+  "url": "https://eur-lex.europa.eu/eli/reg_impl/2018/2066/oj",
+  "read": "2026-12-20",
+  "licence": "EU legislation, free reuse under Commission Decision 2011/833/EU",
+  "file": "inputs/eu-mrr-2018-2066-annex-vi-table1.txt",
+  "use": "t CO2 per TJ for each Eurostat fuel; the same values as the IPCC 2006 defaults, taken from the EU text because the IPCC tables may not be redistributed"
  }
 }
