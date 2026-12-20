@@ -12,6 +12,8 @@ Grid electricity emission factors for **209 countries and territories, every yea
 
 Lookup, charts, method and both accuracy tables: **https://greencalculus.com/methodology/operational-grid-emission-factors/**
 
+Also on [Kaggle](https://www.kaggle.com/datasets/greencalculus/operational-grid-emission-factors-by-country), with the same files under stable names.
+
 Cite the concept DOI **10.5281/zenodo.25444050**, which always resolves to the latest version. Version 1.2.0 is 10.5281/zenodo.25444051.
 
 ## Latest figures for 20 large economies
