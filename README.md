@@ -135,7 +135,7 @@ For Spain in 2025 (a net exporter, so S = L = 7.81%): 0.1082 × 7.81 / 92.19 = 0
 
 Each row takes the loss rate for its own year. The World Bank's figures usually lag a year, so where its latest year is earlier than the row's, the latest earlier year is used (up to three years back) and named in `td_loss_rate_year_wb`. The losses are valued at the country's own operational factor, including the share that is imported electricity.
 
-The World Bank's losses include pilferage (electricity taken without being metered). Where losses are very high, such as Iraq (about 59% in 2024) and the Republic of the Congo (about 51%), much of that is not technical loss, and the figure per kWh consumed is large; check it against your utility's or regulator's technical loss figure before you report it.
+The World Bank's losses include pilferage (electricity taken without being metered); it does not say how much of each country's figure that is. Where losses are very high, such as Iraq (about 59% in 2024) and the Republic of the Congo (about 51%), the figure per kWh consumed is large; check it against your utility's or regulator's technical loss figure before you report it.
 
 The validation uses the same World Bank rates, for each government factor's own year, when it takes grid losses out of factors that count them.
 
