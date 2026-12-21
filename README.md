@@ -3,7 +3,7 @@
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25444050.svg)](https://doi.org/10.5281/zenodo.25444050)
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC%20BY%204.0-lightgrey.svg)](https://creativecommons.org/licenses/by/4.0/)
 
-Grid electricity emission factors for **209 countries and territories, every year from 2000 to 2025**, in kg CO2e per kWh generated. Every country is calculated with **one method and one boundary**: what power plants emit while they run (fuel burned, plus the gas geothermal plants release). That is the boundary the GHG Protocol uses for **location-based Scope 2**. For 36 European countries the plant emission rates are **measured** from Eurostat's energy statistics; elsewhere they are modelled from measured US plant rates and each country's own plants. Each row also gives the upstream fuel-supply figure for Scope 3 category 3, the grid loss rate, the fuel mix, the plant emission rate behind each fuel, an uncertainty range and the government factor where one exists.
+Grid electricity emission factors for **209 countries and territories, from 2000 to 2025**, in kg CO2e per kWh generated. The latest year follows Ember's data: 2025 for 95 countries, 2024 for 99 and earlier for 15. Every country is calculated with **one method and one boundary**: what power plants emit while they run (fuel burned, plus the gas geothermal plants release). That is the boundary the GHG Protocol uses for **location-based Scope 2**. For 36 European countries the plant emission rates are **measured** from Eurostat's energy statistics; elsewhere they are modelled from measured US plant rates and each country's own plants. Each row also gives the upstream fuel-supply figure for Scope 3 category 3, the grid loss rate, the fuel mix, the plant emission rate behind each fuel, an uncertainty range and the government factor where one exists.
 
 - **Built for the gaps.** We found national grid factors from only 24 governments in our database, and they draw the boundary in different places. This dataset gives every country a figure on the same basis, so sites in Kenya, Germany and Viet Nam can be compared or reported together.
 - **Checked twice.** Against 13 government factors that compare like for like, the typical gap is **3.1%** (80% within 9.0%, largest 11.2%), and every one falls inside the range its row gives. Against the European Environment Agency's figures for every EU country, which we never tuned to, the typical gap is 12.6% for 2023 and 9.2% for 2010.
@@ -14,7 +14,7 @@ Lookup, charts, method and both accuracy tables: **https://greencalculus.com/met
 
 Also on [Kaggle](https://www.kaggle.com/datasets/greencalculus/operational-grid-emission-factors-by-country), with the same files under stable names.
 
-Cite the concept DOI **10.5281/zenodo.25444050**, which always resolves to the latest version. Version 1.3.0 is 10.5281/zenodo.25446857; version 1.2.0 is 10.5281/zenodo.25444051.
+Cite the concept DOI **10.5281/zenodo.25444050**, which always resolves to the latest version. Version 1.4.0 is 10.5281/zenodo.25470426; version 1.3.0 is 10.5281/zenodo.25446857; version 1.2.0 is 10.5281/zenodo.25444051.
 
 ## Latest figures for 20 large economies
 
@@ -49,9 +49,9 @@ Poland, Türkiye, Germany and France use measured European rates (the 2025 rows 
 
 | File | Rows | What it holds |
 |---|---|---|
-| `data/grid-operational-estimates-1.3.0.csv` | 5,287 | One row per country and year, 2000–2025, 29 columns |
-| `data/validation-1.3.0.csv` | 24 | Each national government grid factor beside our estimate on the same basis, with the gap |
-| `data/validation-eea-1.3.0.csv` | 54 | The European Environment Agency's figures for the 27 EU countries, 2023 and 2010, beside our estimate, with whether each falls inside our range |
+| `data/grid-operational-estimates-1.4.0.csv` | 5,287 | One row per country and year, 2000–2025, 36 columns |
+| `data/validation-1.4.0.csv` | 24 | Each national government grid factor beside our estimate on the same basis, with the gap and the publisher's reuse terms |
+| `data/validation-eea-1.4.0.csv` | 54 | The European Environment Agency's figures for the 27 EU countries, 2023 and 2010, beside our estimate, with whether each falls inside our range |
 | `datapackage.json` | | Frictionless Data descriptor: every column, type and unit |
 | `CITATION.cff` | | How to cite, read by GitHub and Zenodo |
 | `scripts/` | | `step2c_eurostat.py` (measured European rates), `build_dataset.py` and `validate.py`, which rebuild the three CSVs |
@@ -64,6 +64,8 @@ Poland, Türkiye, Germany and France use measured European rates (the 2025 rows 
 | `iso3`, `country`, `year` | ISO 3166-1 alpha-3 code, Ember's country name, data year |
 | `operational_kg_co2e_per_kwh` | What power plants emit while they run, per kWh generated: fuel combustion (CO2, CH4, N2O) plus geothermal reservoir gas. IPCC AR5 GWP100 |
 | `operational_kg_co2_per_kwh` | The same, CO2 only, for comparing with government factors that count CO2 alone |
+| `operational_g_ch4_per_kwh`, `operational_g_n2o_per_kwh` | Methane and nitrous oxide, grams per kWh generated. See [Gases and warming potentials](#gases-and-warming-potentials) |
+| `operational_kg_co2e_ar6_per_kwh` | The operational factor with IPCC AR6 GWP100 instead of AR5 |
 | `uncertainty_pct` | ± range in percent: 17 where nothing is flagged, 20 or 30 where a flag applies. Set from the two accuracy checks |
 | `upstream_kg_co2e_per_kwh` | Well-to-tank emissions of the fuels burned, per kWh generated (Scope 3 category 3). Do not add to Scope 2 |
 | `lifecycle_ember_kg_co2e_per_kwh` | Ember's life-cycle intensity, for reference |
@@ -75,7 +77,10 @@ Poland, Türkiye, Germany and France use measured European rates (the 2025 rows 
 | `chp_capacity_share_pct` | Combined heat-and-power share of fossil capacity (Global Energy Monitor) |
 | `flags` | `chp_not_allocated` (only where rates are not measured), `geothermal_default_rate`, `geothermal_dated_rate`, `us_fleet_default_used`, `other_renewables_not_modelled` |
 | `official_kg_per_kwh`, `official_gas`, `official_source` | Government grid factor for this country and year, where one exists |
-| `boundary`, `method`, `licence` | Stated in words on every row |
+| `boundary`, `method`, `licence` | Stated in words on every row. `licence` names the exception on rows whose government figure is not openly licensed |
+| `net_imports_pct_of_demand` | Net electricity imports as a share of demand (Ember); negative = net exporter. See [Imports and exports](#imports-and-exports) |
+| `estimate_sources` | Every input behind this row's estimate, each with its licence |
+| `official_terms`, `official_reuse` | The government publisher's reuse terms, and `open` (reuse with credit allowed) or `cite_only` (quoted for comparison, not covered by this dataset's licence) |
 
 ## Method
 
@@ -92,6 +97,25 @@ Poland, Türkiye, Germany and France use measured European rates (the 2025 rows 
 9. **Upstream**: combustion emissions × the well-to-tank ratio for each fuel in the [UK Government GHG Conversion Factors 2026](https://www.gov.uk/government/collections/government-conversion-factors-for-company-reporting).
 
 IPCC default emission factors were not taken from the IPCC tables, because their terms do not allow redistribution. The fuel factors come from the EU Regulation, which prints the same values and may be reused freely. Every input carries an open licence.
+
+## Gases and warming potentials
+
+Each row gives CO2, methane (CH4) and nitrous oxide (N2O) separately, and CO2e on both AR5 and AR6 100-year warming potentials:
+
+| | CH4 | N2O |
+|---|---|---|
+| AR5 (`operational_kg_co2e_per_kwh`) | 28 | 265 |
+| AR6 (`operational_kg_co2e_ar6_per_kwh`) | 29.8 fossil, 27.0 from biomass plants | 273 |
+
+CO2 is measured or modelled for each country as the method describes. CH4 and N2O come from eGRID's measured US rates for each fuel, in proportion to that fuel's emissions, and from eGRID's biomass plants. They are therefore modelled outside the United States, but they are small: 0.7% of CO2e at coal plants, 0.4% at oil and 0.1% at gas. They weigh more only where biomass plants supply much of the power. Because of that, in the latest year the choice between AR5 and AR6 moves no country's factor by more than 0.1%. Geothermal reservoir gas is counted as CO2. Upstream figures stay on the UK government's AR5 basis.
+
+## Imports and exports
+
+The factor is generation-based: what a country's power plants emit, divided by the electricity they generate. Electricity bought from neighbours is not counted in the importer's figure, and electricity sold abroad stays in the exporter's. eGRID, Ember and most national inventories draw the line the same way.
+
+Where trade is large, what consumers draw can differ from what the country's plants generate. `net_imports_pct_of_demand` shows by how much. In the latest year, 25 countries imported more than a fifth of the electricity they used, among them Luxembourg (74%), Moldova (44%), Malta (32%), Estonia (31%), Lithuania (29%), Croatia (27%) and Hong Kong (23%). Six exported more than a fifth of their demand, among them Laos, Paraguay and Sweden. For these, check whether the government publishes a factor that counts imports, and say which basis you used.
+
+We do not publish a consumption-based variant. It needs bilateral trade flows, each trading partner's own factor and a rule for electricity that is passed straight through, and no single standard settles those choices. In the government comparison, Ireland's factor divides by electricity available for consumption, so we restate it on generation before comparing; Austria's and Norway's count imports (Austria's at the exporting countries' factors) and are listed but not scored.
 
 ## Accuracy
 
@@ -127,7 +151,7 @@ pip install openpyxl
 #   Ember yearly electricity data (global CSV), eGRID2023 rev2 metric workbook,
 #   GEM Global Coal Plant Tracker (July 2026) and Global Oil and Gas Plant Tracker (August 2026)
 python3 scripts/step2c_eurostat.py # optional: rebuilds inputs/eurostat_rates.json from inputs/eurostat/
-python3 scripts/build_dataset.py   # writes data/grid-operational-estimates-1.3.0.csv
+python3 scripts/build_dataset.py   # writes data/grid-operational-estimates-1.4.0.csv
 python3 scripts/validate.py        # writes both validation CSVs and prints the accuracy figures
 ```
 
@@ -159,25 +183,27 @@ With the input files named in `inputs/sources.json`, the output matches the publ
 | Plamus et al. (2011), Oil Shale 28(1S), doi:10.3176/oil.2011.1S.04 | Jordan's oil shale rate (one value cited) | Cited as a fact |
 | European Environment Agency, GHG emission intensity of electricity generation | Second accuracy check only | CC BY 4.0 |
 
-Only country-level figures are published. No plant-level records are redistributed.
+Only country-level figures are published. No plant-level records are redistributed. Each row lists the inputs behind its estimate, with their licences, in `estimate_sources`.
+
+**Government figures.** The `official_*` columns quote each government's grid factor beside the estimate, with its source, for comparison. They keep their publishers' terms, given in `official_terms`, and are not covered by this dataset's licence. Eleven publishers allow reuse with credit (`official_reuse` = `open`): Australia, Canada, Finland, France, Germany, Japan, the Netherlands, Singapore, South Korea, Taiwan and the United Kingdom. For the other 13 we found no open licence (`cite_only`): cite the publisher, and get the figure from them before republishing it. Terms for every publisher we read are at https://greencalculus.com/guides/emission-factor-licences/
 
 ## How to cite
 
-> GreenCalculus (2026). *Operational Grid Emission Factors by Country, 2000–2025* (Version 1.3.0) [Data set]. Zenodo. https://doi.org/10.5281/zenodo.25444050
+> GreenCalculus (2026). *Operational Grid Emission Factors by Country, 2000–2025* (Version 1.4.0) [Data set]. Zenodo. https://doi.org/10.5281/zenodo.25444050
 
 ```bibtex
 @dataset{greencalculus_gridop_2026,
   author    = {Say, Jeremiah and {GreenCalculus}},
   title     = {Operational Grid Emission Factors by Country, 2000--2025},
   year      = {2026},
-  version   = {1.3.0},
+  version   = {1.4.0},
   publisher = {Zenodo},
   doi       = {10.5281/zenodo.25444050},
   url       = {https://doi.org/10.5281/zenodo.25444050}
 }
 ```
 
-Licence: [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Use it, change it, build paid products on it; credit "GreenCalculus operational grid emission factors" with the DOI or a link to the method page.
+Licence: [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), except the government figures in the `official_*` columns, which keep their publishers' terms (see above). Use it, change it, build paid products on it; credit "GreenCalculus operational grid emission factors" with the DOI or a link to the method page.
 
 ## Updates
 

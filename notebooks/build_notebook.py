@@ -8,7 +8,7 @@ C = []
 C.append(md(r'''
 # Grid emission factors by country: a Scope 2 guide with code
 
-**Which grid emission factor should you use for a country with no government figure, and how much can you trust it?** This notebook answers that with the [Operational Grid Emission Factors by Country](https://www.kaggle.com/datasets/greencalculus/operational-grid-emission-factors-by-country) dataset: 209 countries and territories, every year from 2000 to 2025, all calculated with one method and one boundary.
+**Which grid emission factor should you use for a country with no government figure, and how much can you trust it?** This notebook answers that with the [Operational Grid Emission Factors by Country](https://www.kaggle.com/datasets/greencalculus/operational-grid-emission-factors-by-country) dataset: 209 countries and territories, from 2000 to 2025 (latest year 2025 or 2024 for most), all calculated with one method and one boundary.
 
 What you will get, all in runnable code:
 

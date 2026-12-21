@@ -4,13 +4,15 @@ eGRID 2023 rev2 metric (public domain), GEM GCPT July 2026 + GOGPT Aug 2026 (CC 
 Writes data/grid-operational-estimates-<ver>.csv; run validate.py next."""
 import openpyxl, csv, json, os, statistics as st
 from collections import defaultdict
-VER = '1.3.0'
+VER = '1.4.0'
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__))); H = os.path.join(ROOT, 'inputs')
 OUTD = os.path.join(ROOT, 'data'); os.makedirs(OUTD, exist_ok=True)
 R = os.environ.get('GRIDOP_RAW', os.path.join(ROOT, 'raw')) + os.sep  # downloaded inputs, see inputs/sources.json
 EMBER = os.path.join(os.environ.get('GRIDOP_RAW', os.path.join(ROOT, 'raw')), 'ember_release_generation_yearly_global_2026-12-01.csv')  # Ember in-place reissue of 1 Dec 2026 (Last-Modified 2026-12-01T19:21:39Z), the file MB cites since v2026.342
 YEARS = range(2000, 2026)
 GWP = {'CH4': 28, 'N2O': 265}  # AR5, as eGRID
+# AR6 GWP100 (IPCC AR6 WG1 Table 7.15): fossil CH4 29.8, non-fossil CH4 27.0 (biomass plants), N2O 273 (v1.4.0)
+GWP6 = {'CH4_fossil': 29.8, 'CH4_bio': 27.0, 'N2O': 273}
 # Upstream (well-to-tank) per unit of combustion, DEFRA/DESNZ 2026 (OGL v3), gross CV, read 20 Dec 2026:
 WTT_RATIO = {'coal': 0.05629 / 0.32247,   # 'WTT- fuels'!D135 / 'Fuels'!D136 coal (electricity generation)
              'gas': 0.03021 / 0.18231,    # 'WTT- fuels'!D41 / 'Fuels'!D42 natural gas
@@ -25,12 +27,22 @@ us = {}
 for k, v in zip(_h, _v): us.setdefault(k, v)  # header repeats some names (e.g. USGCH4RT): keep the first
 assert abs(us['USCC2ERT'] - 1018.125612) < 1e-6 and abs(us['USGC2ERT'] - 408.2527008) < 1e-6, us['USCC2ERT']
 EG = {'coal': (us['USCC2ERT'], us['USCCO2RT']), 'gas': (us['USGC2ERT'], us['USGCO2RT']), 'oil': (us['USOC2ERT'], us['USOCO2RT'])}
+# v1.4.0: CH4 and N2O as shares of each fuel's CO2e rate (eGRID kg/MWh = g/kWh); every fuel rate, measured or modelled,
+# is CO2e built with these same proportions, so splitting it back is exact
+def _split(c):  # CH4 and N2O scaled (under 1%) so CO2 + 28 CH4 + 265 N2O = eGRID's published CO2e exactly
+    k = (us[f'US{c}C2ERT'] - us[f'US{c}CO2RT']) / (GWP['CH4'] * us[f'US{c}CH4RT'] + GWP['N2O'] * us[f'US{c}N2ORT'])
+    assert abs(k - 1) < 0.01, (c, k)  # coal 0.05%, gas 0.7%, oil 0.03%: rounding in the published rates
+    return us[f'US{c}CH4RT'] * k / us[f'US{c}C2ERT'], us[f'US{c}N2ORT'] * k / us[f'US{c}C2ERT']
+GASSPLIT = {k: _split(c) for k, c in (('coal', 'C'), ('gas', 'G'), ('oil', 'O'))}
+for k, c in (('coal', 'C'), ('gas', 'G'), ('oil', 'O')):
+    assert abs(us[f'US{c}CO2RT'] + GWP['CH4'] * us[f'US{c}CH4RT'] + GWP['N2O'] * us[f'US{c}N2ORT'] - us[f'US{c}C2ERT']) < 0.01 * us[f'US{c}C2ERT'], k
 ix, it = sheet('PLNT23'); chp, bio = set(), [0, 0, 0, 0]
 for r in it:
     if r[ix['CHPFLAG']] == 'Yes': chp.add(r[ix['ORISPL']])
     if r[ix['PLFUELCT']] == 'BIOMASS' and (r[ix['PLNGENAN']] or 0) > 0:
         bio[0] += r[ix['PLNGENAN']]; bio[1] += r[ix['PLCH4AN']] or 0; bio[2] += r[ix['PLN2OAN']] or 0; bio[3] += r[ix['PLHTIANT']] or 0
 BIO = (bio[1] * GWP['CH4'] + bio[2] * GWP['N2O']) / bio[0]   # kg/MWh = g CO2e/kWh (PLCH4AN/PLN2OAN in kg)
+BIO_CH4, BIO_N2O = bio[1] / bio[0], bio[2] / bio[0]            # g/kWh each (v1.4.0)
 assert 5 < BIO < 40, BIO  # biogenic CO2 is outside the scopes
 BIO_HR = bio[3] / bio[0] / 3.6          # kWh fuel per kWh electricity (PLHTIANT GJ / PLNGENAN MWh)
 BIO_WTT = 7.92 * BIO_HR                  # g CO2e/kWh e: DEFRA 2026 'WTT- bioenergy'!D65 wood chips 0.00792 kg/kWh fuel (pellets D67 = 0.03744)
@@ -148,6 +160,22 @@ for F in json.load(open(os.path.join(H, 'td_losses.json')))['factors']:
     k = F.get('key') or F['factor']['key']
     if k.endswith('.loss_rate'): loss[k.split('.')[1].upper()] = F['factor']['value']
 
+# ---------- reuse terms (v1.4.0): each official figure carries its publisher's terms; each estimate names its inputs and their licences
+OL = json.load(open(os.path.join(H, 'official_licences.json'), encoding='utf-8'))['sources']
+def estimate_sources(cs, gs, os_, geo_src, up, has_loss):
+    b = (cs, gs, os_)
+    s = ['Ember Yearly Electricity Data (CC BY 4.0)', 'EPA eGRID2023 (US public domain)']
+    if 'gem' in b[0]: s.append('GEM Global Coal Plant Tracker (CC BY 4.0)')
+    if 'gem' in b[1] or 'gem' in b[2]: s.append('GEM Global Oil and Gas Plant Tracker (CC BY 4.0)')
+    if any(x.startswith(('eurostat', 'oil_shale_eurostat')) for x in b):
+        s += ['Eurostat energy balances (CC BY 4.0)', 'EU Regulation 2018/2066 Annex VI (EU reuse, Decision 2011/833/EU)']
+    if b[2].startswith('oil_shale'): s.append('Plamus et al. 2011, doi:10.3176/oil.2011.1S.04 (one value, cited)')
+    if geo_src == 'NZL': s.append('NZ Greenhouse Gas Inventory 1990-2024 (CC BY 4.0)')
+    elif geo_src and geo_src != 'USA': s.append('ESMAP Technical Report 009/16 (CC BY 3.0 IGO)')
+    if up: s.append('DESNZ 2026 conversion factors, well-to-tank (OGL v3)')
+    if has_loss: s.append('World Bank EG.ELC.LOSS.ZS (CC BY 4.0)')
+    return '; '.join(s)
+
 # ---------- geothermal: direct CO2e from reservoir gas (v1.1.0)
 GEO = json.load(open(os.path.join(H, 'geothermal_rates.json'), encoding='utf-8'))
 def geo_rate(iso):
@@ -180,6 +208,10 @@ def es_rate(iso, y, fu):
             return v['g'] * EG[k][0] / EG[k][1]
     return None
 
+def dec(x, n=5):  # v1.4.0: plain decimals, never 8e-05, with the same digits round() gives
+    t = f'{round(x, n):.{n}f}'.rstrip('0')
+    return t + '0' if t.endswith('.') else t
+
 # ---------- build rows
 rows = []
 for (iso, y), g in sorted(gen_e.items()):
@@ -202,6 +234,11 @@ for (iso, y), g in sorted(gen_e.items()):
     e = (sum(g.get(f, 0) * r for f, r in parts.items()) + geo * geo_g) / T
     eco2 = (sum(g.get(f, 0) * r * (EG[k][1] / EG[k][0]) for f, r, k in (('Coal', cr, 'coal'), ('Gas', gr, 'gas'), ('Other fossil', orr, 'oil'))) + geo * geo_g) / T
     fossil = sum(g.get(f, 0) for f in ('Coal', 'Gas', 'Other fossil')) / T
+    FR = (('Coal', cr, 'coal'), ('Gas', gr, 'gas'), ('Other fossil', orr, 'oil'))
+    ch4_f = sum(g.get(f, 0) * r * GASSPLIT[k][0] for f, r, k in FR) / T; ch4_b = g.get('Bioenergy', 0) * BIO_CH4 / T
+    n2o = (sum(g.get(f, 0) * r * GASSPLIT[k][1] for f, r, k in FR) + g.get('Bioenergy', 0) * BIO_N2O) / T
+    assert abs(eco2 + GWP['CH4'] * (ch4_f + ch4_b) + GWP['N2O'] * n2o - e) < 1e-6 * max(e, 1), (iso, y)
+    e6 = eco2 + GWP6['CH4_fossil'] * ch4_f + GWP6['CH4_bio'] * ch4_b + GWP6['N2O'] * n2o
     flags = []
     ch = chp_share(iso, y)
     measured = all(b.startswith(('eurostat', 'oil_shale_eurostat')) for b, f in ((cs, 'Coal'), (gs, 'Gas'), (os_, 'Other fossil')) if g.get(f, 0) / T > 0.05)
@@ -217,9 +254,9 @@ for (iso, y), g in sorted(gen_e.items()):
     lc = life.get((iso, y))
     o = off.get(iso)
     rows.append(dict(iso3=iso, country=iso_name[iso], year=y,
-        operational_kg_co2e_per_kwh=round(e / 1000, 5), operational_kg_co2_per_kwh=round(eco2 / 1000, 5),
-        uncertainty_pct=unc, upstream_kg_co2e_per_kwh=round(up / 1000, 5),
-        lifecycle_ember_kg_co2e_per_kwh=round(lc / 1000, 5) if lc is not None else '',
+        operational_kg_co2e_per_kwh=dec(e / 1000), operational_kg_co2_per_kwh=dec(eco2 / 1000),
+        uncertainty_pct=unc, upstream_kg_co2e_per_kwh=dec(up / 1000),
+        lifecycle_ember_kg_co2e_per_kwh=dec(lc / 1000) if lc is not None else '',
         td_loss_rate_pct_latest_wb=loss.get(iso, ''), fossil_share_pct=round(fossil * 100, 1), coal_share_pct=round(g.get('Coal', 0) / T * 100, 1), gas_share_pct=round(g.get('Gas', 0) / T * 100, 1),
         oil_share_pct=round(g.get('Other fossil', 0) / T * 100, 1), bio_share_pct=round(g.get('Bioenergy', 0) / T * 100, 1),
         geothermal_share_pct=round(geo / T * 100, 1), geothermal_rate_g=round(geo_g, 1) if geo_src else '', geothermal_rate_basis=geo_src,
@@ -227,8 +264,15 @@ for (iso, y), g in sorted(gen_e.items()):
         chp_capacity_share_pct=round(ch * 100), flags=';'.join(flags),
         official_kg_per_kwh=o['value'] if o and o['year'] == y else '', official_gas=o['gas'] if o and o['year'] == y else '',
         official_source=o['source'] if o and o['year'] == y else '',
-        boundary='operational (combustion at the generator, plus reservoir gas from geothermal plants); generation basis; T&D losses and imports excluded; AR5 GWP100',
-        method='GreenCalculus operational grid factors v' + VER, licence='CC BY 4.0'))
+        boundary='operational (combustion at the generator, plus reservoir gas from geothermal plants); generation basis; T&D losses and imports excluded; AR5 GWP100 (AR6 in operational_kg_co2e_ar6_per_kwh)',
+        method='GreenCalculus operational grid factors v' + VER,
+        licence='CC BY 4.0' if not (o and o['year'] == y) or OL[o['source']]['reuse'] == 'open' else 'CC BY 4.0, except official_kg_per_kwh (see official_reuse)',
+        operational_g_ch4_per_kwh=dec(ch4_f + ch4_b), operational_g_n2o_per_kwh=dec(n2o),
+        operational_kg_co2e_ar6_per_kwh=dec(e6 / 1000),
+        net_imports_pct_of_demand=round(g['Net imports'] / g['Demand'] * 100, 1) if g.get('Demand') and 'Net imports' in g else '',
+        estimate_sources=estimate_sources(cs, gs, os_, geo_src, up, iso in loss),
+        official_terms=OL[o['source']]['terms'] if o and o['year'] == y else '',
+        official_reuse=OL[o['source']]['reuse'] if o and o['year'] == y else ''))
 fn = os.path.join(OUTD, f'grid-operational-estimates-{VER}.csv')
 with open(fn, 'w', newline='') as f:
     w = csv.DictWriter(f, fieldnames=list(rows[0])); w.writeheader(); w.writerows(rows)

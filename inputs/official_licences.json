@@ -1,0 +1,125 @@
+{
+ "_about": "Reuse terms of each government publisher whose figure appears in the official_* columns, as recorded in the GreenCalculus licence register (https://greencalculus.com/guides/emission-factor-licences/), exported 21 Dec 2026. open = the publisher's terms allow reuse with credit; cite_only = no open licence confirmed, so the figure is quoted for comparison with a citation and is not covered by this dataset's CC BY 4.0 licence.",
+ "sources": {
+  "ADEME_BASE_CARBONE_2026": {
+   "publisher": "Agence de la transition écologique (ADEME)",
+   "terms": "Licence Ouverte / Open Licence (Etalab)",
+   "reuse": "open"
+  },
+  "CBS_ELEKTRICITEIT_2024": {
+   "publisher": "Centraal Bureau voor de Statistiek (CBS)",
+   "terms": "CC BY 4.0",
+   "reuse": "open"
+  },
+  "CEA_CO2_BASELINE_V22": {
+   "publisher": "Central Electricity Authority (CEA), Ministry of Power, Government of India",
+   "terms": "Government of India website terms (not confirmed)",
+   "reuse": "cite_only"
+  },
+  "CNMC_ETIQUETADO_2025": {
+   "publisher": "Comisión Nacional de los Mercados y la Competencia (CNMC)",
+   "terms": "No CNMC reuse terms found (not confirmed)",
+   "reuse": "cite_only"
+  },
+  "DCCEEW_NGA_2026": {
+   "publisher": "Department of Climate Change, Energy, the Environment and Water (DCCEEW), Australian Government",
+   "terms": "Creative Commons Attribution 4.0 International (CC BY 4.0)",
+   "reuse": "open"
+  },
+  "DEFRA_2026": {
+   "publisher": "Department for Energy Security and Net Zero (DESNZ)",
+   "terms": "Open Government Licence v3.0",
+   "reuse": "open"
+  },
+  "DFFE_ZAF_GEF_2024": {
+   "publisher": "Department of Forestry, Fisheries and the Environment (DFFE), Republic of South Africa; data from NERSA and Eskom",
+   "terms": "not confirmed (gov.za copyright page not found on 2026-11-13)",
+   "reuse": "cite_only"
+  },
+  "ECCC_NIR_2026": {
+   "publisher": "Environment and Climate Change Canada (ECCC)",
+   "terms": "Open Government Licence - Canada",
+   "reuse": "open"
+  },
+  "EMA_SES_2026": {
+   "publisher": "Energy Market Authority of Singapore (EMA)",
+   "terms": "EMA Terms of Use of Datasets (Singapore Open Data Licence v1.0 terms)",
+   "reuse": "open"
+  },
+  "KOBIZE_WSKAZNIKI_EE_2024": {
+   "publisher": "Krajowy Ośrodek Bilansowania i Zarządzania Emisjami (KOBiZE), Instytut Ochrony Środowiska – Państwowy Instytut Badawczy",
+   "terms": "not stated in the PDF",
+   "reuse": "cite_only"
+  },
+  "MCEE_KOR_GRID_EF_2023": {
+   "publisher": "Ministry of Climate, Energy and Environment of Korea (기후에너지환경부), with the Greenhouse Gas Inventory and Research Center (GIR); approved by the National GHG Statistics Management Committee",
+   "terms": "Korea Open Government License (KOGL) Type 1: attribution",
+   "reuse": "open"
+  },
+  "MCTI_FATOR_MEDIO_2026_10": {
+   "publisher": "Ministério da Ciência, Tecnologia e Inovação (MCTI), Brazil",
+   "terms": "not confirmed for the data file",
+   "reuse": "cite_only"
+  },
+  "MEE_CHN_GRID_EF_2023": {
+   "publisher": "Ministry of Ecology and Environment (生态环境部) and National Bureau of Statistics (国家统计局), People's Republic of China; computed by the National Center for Climate Change Strategy and International Cooperation",
+   "terms": "MEE website statement (网站声明): all rights reserved",
+   "reuse": "cite_only"
+  },
+  "METI_ENECHO_NATIONAL_AVG_FY2023": {
+   "publisher": "Agency for Natural Resources and Energy (資源エネルギー庁), Ministry of Economy, Trade and Industry (METI), with the Ministry of the Environment",
+   "terms": "Public Data License 1.0 (公共データ利用規約 第1.0版, PDL1.0)",
+   "reuse": "open"
+  },
+  "MFE_MEASURING_EMISSIONS_2026": {
+   "publisher": "Ministry for the Environment (Manatū Mō Te Taiao), New Zealand",
+   "terms": "not confirmed (copyright page behind a CAPTCHA on 2026-11-13)",
+   "reuse": "cite_only"
+  },
+  "MMA_HUELLACHILE_FE_2025": {
+   "publisher": "Ministerio del Medio Ambiente de Chile (HuellaChile programme), citing the Ministerio de Energía SEN emission factor (Energía Abierta)",
+   "terms": "not stated",
+   "reuse": "cite_only"
+  },
+  "MOEAEA_TWN_GRID_EF_114": {
+   "publisher": "Energy Administration, Ministry of Economic Affairs (經濟部能源署), Taiwan",
+   "terms": "Open Government Data License, version 1.0 (政府資料開放授權條款-第1版)",
+   "reuse": "open"
+  },
+  "NVE_STROMDEKLARASJONER": {
+   "publisher": "Norwegian Water Resources and Energy Directorate (NVE)",
+   "terms": "not confirmed for this file (NLOD is stated for data on api.nve.no)",
+   "reuse": "cite_only"
+  },
+  "SEAI_CONVERSION_FACTORS_2025": {
+   "publisher": "Sustainable Energy Authority of Ireland (SEAI)",
+   "terms": "© Sustainable Energy Authority of Ireland; site terms allow information and personal use only",
+   "reuse": "cite_only"
+  },
+  "SEMARNAT_FESEN_2024": {
+   "publisher": "Secretaría de Medio Ambiente y Recursos Naturales (SEMARNAT), Registro Nacional de Emisiones, value notified by the Comisión Reguladora de Energía (CRE)",
+   "terms": "gob.mx Términos y Condiciones (mixed; see basis)",
+   "reuse": "cite_only"
+  },
+  "STATFIN_EHK_14QT": {
+   "publisher": "Statistics Finland (Tilastokeskus)",
+   "terms": "CC BY 4.0 — Statistics Finland open data and public web content",
+   "reuse": "open"
+  },
+  "TGO_CFO_EF_2026_02": {
+   "publisher": "Thailand Greenhouse Gas Management Organization (Public Organization) (TGO)",
+   "terms": "not stated on the document",
+   "reuse": "cite_only"
+  },
+  "UBA_AT_REP0948": {
+   "publisher": "Umweltbundesamt GmbH (Environment Agency Austria)",
+   "terms": "© Umweltbundesamt GmbH, all rights reserved",
+   "reuse": "cite_only"
+  },
+  "UBA_STROMMIX_2026": {
+   "publisher": "Umweltbundesamt (UBA, German Environment Agency)",
+   "terms": "UBA data: free use under section 12a EGovG with source credit; UBA texts: CC BY-NC-ND 4.0",
+   "reuse": "open"
+  }
+ }
+}

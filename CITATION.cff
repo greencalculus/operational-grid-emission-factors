@@ -3,7 +3,7 @@ message: "If you use this dataset, please cite it as below. Generation data come
 type: dataset
 title: "Operational Grid Emission Factors by Country, 2000-2025"
 abstract: >
-  Grid electricity emission factors for 209 countries and territories, every year from 2000 to 2025, in kg CO2e
+  Grid electricity emission factors for 209 countries and territories, from 2000 to 2025 (latest year 2025 or 2024 for most), in kg CO2e
   per kWh generated, calculated with one method and one boundary everywhere: what power plants emit while they run
   (fuel combustion plus geothermal reservoir gas), the location-based Scope 2 boundary of the GHG Protocol. Built
   from Ember generation by fuel, fleet emission rates measured from Eurostat energy balances for 36 European
@@ -23,6 +23,9 @@ identifiers:
     value: "10.5281/zenodo.25444050"
     description: "Concept DOI (always the latest version)"
   - type: doi
+    value: "10.5281/zenodo.25470426"
+    description: "Version 1.4.0 (separate CH4 and N2O, AR6 CO2e, publisher reuse terms, input sources and net imports on every row; factor values as 1.3.0)"
+  - type: doi
     value: "10.5281/zenodo.25446857"
     description: "Version 1.3.0 (Ember 1 Dec 2026, Eurostat 17 Dec 2026, GEM July/August 2026)"
   - type: doi
@@ -31,8 +34,8 @@ identifiers:
   - type: url
     value: "https://greencalculus.com/methodology/operational-grid-emission-factors/"
     description: "Method page with country lookup and both accuracy tables"
-version: "1.3.0"
-date-released: "2026-12-20"
+version: "1.4.0"
+date-released: "2026-12-21"
 url: "https://greencalculus.com/methodology/operational-grid-emission-factors/"
 repository-code: "https://github.com/greencalculus/operational-grid-emission-factors"
 license: CC-BY-4.0
