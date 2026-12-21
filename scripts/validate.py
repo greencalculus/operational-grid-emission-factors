@@ -1,6 +1,6 @@
 """Validation table: dataset estimate vs every official national factor, put on the same basis."""
 import csv, json, os, statistics as st
-ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__))); H = os.path.join(ROOT, 'inputs'); VER = '1.4.0'
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__))); H = os.path.join(ROOT, 'inputs'); VER = '1.4.1'
 OL = json.load(open(os.path.join(H, 'official_licences.json'), encoding='utf-8'))['sources']  # v1.4.0: publisher reuse terms
 rows = {(r['iso3'], int(r['year'])): r for r in csv.DictReader(open(os.path.join(ROOT, 'data', f'grid-operational-estimates-{VER}.csv')))}
 EMBER = os.path.join(os.environ.get('GRIDOP_RAW', os.path.join(ROOT, 'raw')), 'ember_release_generation_yearly_global_2026-12-01.csv')
@@ -8,8 +8,13 @@ gen = {}
 for x in csv.DictReader(open(EMBER)):
     if x['Area type'] == 'Country or economy' and x['ISO 3 code'] and x['Generation (TWh)'] and x['Electricity source'] in ('Total generation', 'Net imports'):
         gen.setdefault((x['ISO 3 code'], int(x['Year'])), {})[x['Electricity source']] = float(x['Generation (TWh)'])
-loss = {(F.get('key') or F['factor']['key']).split('.')[1].upper(): F['factor']['value'] / 100
-        for F in json.load(open(os.path.join(H, 'td_losses.json')))['factors'] if (F.get('key') or F['factor']['key']).endswith('.loss_rate')}
+# v1.4.1: World Bank loss rate for the government factor's own year (latest earlier year, at most 3 back), not a 5-year average
+WB_LOSS = {iso: {int(y): v for y, v in s.items()} for iso, s in json.load(open(os.path.join(H, 'wb_td_losses.json')))['series'].items()}
+def loss_at(iso, y):
+    s = WB_LOSS.get(iso, {})
+    for yy in range(y, y - 4, -1):
+        if yy in s: return s[yy] / 100
+    raise SystemExit(f'no World Bank loss rate for {iso} {y} or the 3 years before')
 CLASS = {  # read from each official row's boundary text, 20 Dec 2026
     'AUT': ('flag', 'imports counted at exporters\' factors; 6% losses in'), 'NOR': ('flag', 'imports counted'),
     'ZAF': ('flag', 'imports counted; per kWh consumed'), 'DEU': ('flag', 'per kWh consumed'), 'FRA': ('flag', 'per kWh delivered'),
@@ -34,10 +39,11 @@ for fn in ('official_factors.json',):
         est = float(r['operational_kg_co2_per_kwh'] if G.get('gas') == 'CO2' else r['operational_kg_co2e_per_kwh'])
         cls, why = CLASS.get(iso, ('clean', 'generation basis'))
         v = G['value']; adj = v
-        if cls == 'losses': adj = v * (1 - loss.get(iso, 0))
+        if cls == 'losses': adj = v * (1 - loss_at(iso, y))
         if cls == 'publisher_same_basis': adj = PUBLISHED_SAME_BASIS[iso]
         if cls == 'imports_denominator':
-            g = gen[(iso, y)]; adj = v * (g['Total generation'] + g.get('Net imports', 0)) * (1 - loss.get(iso, 0)) / g['Total generation']
+            # losses are a share of the country's own generation (World Bank), so they come off as loss x generation (v1.4.1)
+            g = gen[(iso, y)]; adj = v * (g['Total generation'] + g.get('Net imports', 0) - loss_at(iso, y) * g['Total generation']) / g['Total generation']
         gap = (est - adj) / adj * 100 if adj > 0.05 else None
         out.append(dict(iso3=iso, year=y, official=v, gas=G.get('gas'), official_source=F['source']['id'], comparison=cls, note=why,
                         official_same_basis=round(adj, 4), estimate=round(est, 4), gap_pct='' if gap is None else round(gap, 1),

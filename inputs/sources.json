@@ -70,5 +70,14 @@
   "licence": "EU legislation, free reuse under Commission Decision 2011/833/EU",
   "file": "inputs/eu-mrr-2018-2066-annex-vi-table1.txt",
   "use": "t CO2 per TJ for each Eurostat fuel; the same values as the IPCC 2006 defaults, taken from the EU text because the IPCC tables may not be redistributed"
+ },
+ "world_bank_td_losses": {
+  "page": "https://data.worldbank.org/indicator/EG.ELC.LOSS.ZS",
+  "indicator": "EG.ELC.LOSS.ZS",
+  "world_bank_lastupdated": "2026-12-16",
+  "retrieved": "2026-12-21",
+  "licence": "CC BY 4.0",
+  "file": "wb_td_losses.json",
+  "use": "grid loss rate for each row's year (td_loss_rate_pct_wb) and the latest year; losses taken out of consumption-based government factors in validation"
  }
 }

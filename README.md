@@ -3,10 +3,10 @@
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25444050.svg)](https://doi.org/10.5281/zenodo.25444050)
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC%20BY%204.0-lightgrey.svg)](https://creativecommons.org/licenses/by/4.0/)
 
-Grid electricity emission factors for **209 countries and territories, from 2000 to 2025**, in kg CO2e per kWh generated. The latest year follows Ember's data: 2025 for 95 countries, 2024 for 99 and earlier for 15. Every country is calculated with **one method and one boundary**: what power plants emit while they run (fuel burned, plus the gas geothermal plants release). That is the boundary the GHG Protocol uses for **location-based Scope 2**. For 36 European countries the plant emission rates are **measured** from Eurostat's energy statistics; elsewhere they are modelled from measured US plant rates and each country's own plants. Each row also gives the upstream fuel-supply figure for Scope 3 category 3, the grid loss rate, the fuel mix, the plant emission rate behind each fuel, an uncertainty range and the government factor where one exists.
+Grid electricity emission factors for **209 countries and territories, from 2000 to 2025**, in kg CO2e per kWh generated. The latest year follows Ember's data: 2025 for 95 countries, 2024 for 99 and earlier for 15. Every country is calculated with **one method and one boundary**: what power plants emit while they run (fuel burned, plus the gas geothermal plants release). That is the boundary the GHG Protocol uses for **location-based Scope 2**. For 36 European countries the plant emission rates are **measured** from Eurostat's energy statistics; elsewhere they are modelled from measured US plant rates and each country's own plants. Each row also gives the upstream fuel-supply figure for Scope 3 category 3, the grid loss rate for that year and the emissions it adds per kWh consumed, the fuel mix, the plant emission rate behind each fuel, an uncertainty range and the government factor where one exists.
 
 - **Built for the gaps.** We found national grid factors from only 24 governments in our database, and they draw the boundary in different places. This dataset gives every country a figure on the same basis, so sites in Kenya, Germany and Viet Nam can be compared or reported together.
-- **Checked twice.** Against 13 government factors that compare like for like, the typical gap is **3.1%** (80% within 9.0%, largest 11.2%), and every one falls inside the range its row gives. Against the European Environment Agency's figures for every EU country, which we never tuned to, the typical gap is 12.6% for 2023 and 9.2% for 2010.
+- **Checked twice.** Against 13 government factors that compare like for like, the typical gap is **3.1%** (80% within 9.0%, largest 11.4%), and every one falls inside the range its row gives. Against the European Environment Agency's figures for every EU country, which we never tuned to, the typical gap is 12.6% for 2023 and 9.2% for 2010.
 - **Open and reproducible.** Every input has an open licence. The scripts in this repository rebuild the published CSV byte for byte from the original downloads.
 - **Not life-cycle.** Life-cycle carbon intensities add fuel supply and plant construction and use typical values per fuel. Here the upstream part is a separate column, so it is never double counted against Scope 3.
 
@@ -14,7 +14,7 @@ Lookup, charts, method and both accuracy tables: **https://greencalculus.com/met
 
 Also on [Kaggle](https://www.kaggle.com/datasets/greencalculus/operational-grid-emission-factors-by-country), with the same files under stable names.
 
-Cite the concept DOI **10.5281/zenodo.25444050**, which always resolves to the latest version. Version 1.4.0 is 10.5281/zenodo.25470426; version 1.3.0 is 10.5281/zenodo.25446857; version 1.2.0 is 10.5281/zenodo.25444051.
+Cite the concept DOI **10.5281/zenodo.25444050**, which always resolves to the latest version. Version 1.4.1 is 10.5281/zenodo.25487337; version 1.4.0 is 10.5281/zenodo.25470426; version 1.3.0 is 10.5281/zenodo.25446857; version 1.2.0 is 10.5281/zenodo.25444051.
 
 ## Latest figures for 20 large economies
 
@@ -49,12 +49,12 @@ Poland, Türkiye, Germany and France use measured European rates (the 2025 rows 
 
 | File | Rows | What it holds |
 |---|---|---|
-| `data/grid-operational-estimates-1.4.0.csv` | 5,287 | One row per country and year, 2000–2025, 36 columns |
-| `data/validation-1.4.0.csv` | 24 | Each national government grid factor beside our estimate on the same basis, with the gap and the publisher's reuse terms |
-| `data/validation-eea-1.4.0.csv` | 54 | The European Environment Agency's figures for the 27 EU countries, 2023 and 2010, beside our estimate, with whether each falls inside our range |
-| `datapackage.json` | | Frictionless Data descriptor: every column, type and unit |
+| `data/grid-operational-estimates-1.4.1.csv` | 5,287 | One row per country and year, 2000–2025, 41 columns |
+| `data/validation-1.4.1.csv` | 24 | Each national government grid factor beside our estimate on the same basis, with the gap and the publisher's reuse terms |
+| `data/validation-eea-1.4.1.csv` | 54 | The European Environment Agency's figures for the 27 EU countries, 2023 and 2010, beside our estimate, with whether each falls inside our range |
+| `datapackage.json` | | Frictionless Data descriptor: every column, type and unit, and each file's size and SHA-256, written by `scripts/datapackage.py` |
 | `CITATION.cff` | | How to cite, read by GitHub and Zenodo |
-| `scripts/` | | `step2c_eurostat.py` (measured European rates), `build_dataset.py` and `validate.py`, which rebuild the three CSVs |
+| `scripts/` | | `step2c_eurostat.py` (measured European rates), `build_dataset.py` and `validate.py`, which rebuild the three CSVs, and `datapackage.py`, which writes and checks the descriptor |
 | `inputs/` | | Eurostat's energy balance files, the EU fuel factors, rates, comparison figures and the source list the scripts read (see below) |
 
 ## Columns
@@ -69,7 +69,10 @@ Poland, Türkiye, Germany and France use measured European rates (the 2025 rows 
 | `uncertainty_pct` | ± range in percent: 17 where nothing is flagged, 20 or 30 where a flag applies. Set from the two accuracy checks |
 | `upstream_kg_co2e_per_kwh` | Well-to-tank emissions of the fuels burned, per kWh generated (Scope 3 category 3). Do not add to Scope 2 |
 | `lifecycle_ember_kg_co2e_per_kwh` | Ember's life-cycle intensity, for reference |
-| `td_loss_rate_pct_latest_wb` | World Bank transmission and distribution losses, % of output, latest year available |
+| `td_loss_rate_pct_wb`, `td_loss_rate_year_wb` | World Bank transmission and distribution losses, % of output, for this row's year, and the year used. Where the World Bank has no figure for that year, the latest earlier year up to three years back; otherwise blank |
+| `td_loss_pct_of_supply` | Losses as a share of the electricity the grid carries: for a net importer, `td_loss_rate_pct_wb` × generation / (generation + net imports); otherwise equal to `td_loss_rate_pct_wb` |
+| `td_loss_kg_co2e_per_kwh_consumed` | Emissions from grid losses per kWh consumed at the point of use: `operational_kg_co2e_per_kwh` × S / (100 − S), with S = `td_loss_pct_of_supply`. Scope 3 category 3; see [Grid losses](#grid-losses) |
+| `td_loss_rate_pct_latest_wb`, `td_loss_rate_latest_year_wb` | The World Bank's latest reported loss rate for the country, and its year |
 | `fossil_share_pct`, `coal_share_pct`, `gas_share_pct`, `oil_share_pct`, `bio_share_pct`, `geothermal_share_pct` | Share of generation by source (Ember). Oil means oil and other fossil fuels |
 | `coal_rate_g`, `gas_rate_g`, `oil_rate_g` | Fleet emission rate used for each fuel, g CO2e per kWh |
 | `geothermal_rate_g`, `geothermal_rate_basis` | Reservoir-gas rate used, and whether it is a national figure (ISO3 code) or the ESMAP global average (`default`) |
@@ -117,13 +120,32 @@ Where trade is large, what consumers draw can differ from what the country's pla
 
 We do not publish a consumption-based variant. It needs bilateral trade flows, each trading partner's own factor and a rule for electricity that is passed straight through, and no single standard settles those choices. In the government comparison, Ireland's factor divides by electricity available for consumption, so we restate it on generation before comparing; Austria's and Norway's count imports (Austria's at the exporting countries' factors) and are listed but not scored.
 
+## Grid losses
+
+The World Bank reports transmission and distribution losses as a share of the country's own generation ("a share of the total output", indicator EG.ELC.LOSS.ZS, from IEA statistics). Two steps turn that into a figure per kWh consumed.
+
+1. **Share of the electricity the grid carries.** A net importer's grid also carries the imports, so the losses, L × generation, are divided by generation + net imports (Ember's figures for the loss rate's year). This is `td_loss_pct_of_supply`. For exporters and countries that do not trade it equals the World Bank rate. Without this step, import-dependent grids look absurd: Benin's 2024 rate is 60.9% of its own generation, but with half its demand imported its losses are 29.2% of what the grid carries.
+2. **Per kWh consumed.** If a share S of what the grid carries is lost, delivering 1 kWh takes 1 / (1 − S) kWh, so the losses per kWh consumed are S / (1 − S) kWh, not S. With S in percent:
+
+```
+td_loss_kg_co2e_per_kwh_consumed = operational_kg_co2e_per_kwh × S / (100 − S)
+```
+
+For Spain in 2025 (a net exporter, so S = L = 7.81%): 0.1082 × 7.81 / 92.19 = 0.00917 kg CO2e per kWh consumed. Multiply metered consumption by this figure and report it under Scope 3 category 3. If the standard you report under prescribes another loss method, use that.
+
+Each row takes the loss rate for its own year. The World Bank's figures usually lag a year, so where its latest year is earlier than the row's, the latest earlier year is used (up to three years back) and named in `td_loss_rate_year_wb`. The losses are valued at the country's own operational factor, including the share that is imported electricity.
+
+The World Bank's losses include pilferage (electricity taken without being metered). Where losses are very high, such as Iraq (about 59% in 2024) and the Republic of the Congo (about 51%), much of that is not technical loss, and the figure per kWh consumed is large; check it against your utility's or regulator's technical loss figure before you report it.
+
+The validation uses the same World Bank rates, for each government factor's own year, when it takes grid losses out of factors that count them.
+
 ## Accuracy
 
 **Against government factors.** We compared the estimate with all 24 national government grid factors in the GreenCalculus database, after putting each on the same boundary where the publisher says how: grid losses taken out, imports taken out of the denominator, CO2 compared with CO2. For the United Kingdom we used the government's own figure for UK generation, which leaves out imports. For the **13 that compare like for like**:
 
 | Median gap | Mean gap | 80% within | Largest | Average lean |
 |---|---|---|---|---|
-| 3.1% | 4.2% | 9.0% | 11.2% (Canada) | −0.3% |
+| 3.1% | 4.4% | 9.0% | 11.4% (Canada) | −0.5% |
 
 Spain's government factor (0.107) is within 1.1% of our measured figure. Nine factors use a boundary that cannot be converted (imports at exporters' factors, consumption basis, heat allocation in CHP plants) and are listed but not scored. Two below 0.05 kg/kWh are compared in grams. The United States is left out because the plant rates come from eGRID; eGRID's 2023 national average is 0.350 and the method gives 0.343.
 
@@ -136,7 +158,7 @@ Spain's government factor (0.107) is within 1.1% of our measured figure. Nine fa
 - **The government publishes a grid factor**: use it for location-based Scope 2. Use this dataset beside it to compare countries.
 - **No government factor**: use the operational estimate, cite the version and the DOI, give its range, and say it is an estimate.
 - **Comparing countries on one basis**, for example ranking sites or modelling a move: use the operational estimate everywhere.
-- **Scope 3 category 3**: use `upstream_kg_co2e_per_kwh` and the loss rate. Keep both out of the Scope 2 line.
+- **Scope 3 category 3**: use `upstream_kg_co2e_per_kwh` and `td_loss_kg_co2e_per_kwh_consumed`. Keep both out of the Scope 2 line.
 - **Market-based Scope 2**: use supplier factors, certificates or a residual mix, not a grid average.
 
 ## Worked example notebook
@@ -151,8 +173,9 @@ pip install openpyxl
 #   Ember yearly electricity data (global CSV), eGRID2023 rev2 metric workbook,
 #   GEM Global Coal Plant Tracker (July 2026) and Global Oil and Gas Plant Tracker (August 2026)
 python3 scripts/step2c_eurostat.py # optional: rebuilds inputs/eurostat_rates.json from inputs/eurostat/
-python3 scripts/build_dataset.py   # writes data/grid-operational-estimates-1.4.0.csv
+python3 scripts/build_dataset.py   # writes data/grid-operational-estimates-1.4.1.csv
 python3 scripts/validate.py        # writes both validation CSVs and prints the accuracy figures
+python3 scripts/datapackage.py     # writes each file's size and SHA-256 into datapackage.json (--check only compares)
 ```
 
 With the input files named in `inputs/sources.json`, the output matches the published CSVs byte for byte. Global Energy Monitor's plant-level files are not redistributed here; download them from Global Energy Monitor, free, under CC BY 4.0. `inputs/` holds what the scripts read beyond those downloads: Eurostat's ten energy balance files and the measured rates built from them, the EU fuel factor table, geothermal rates with their sources, the EEA comparison figures, the World Bank loss rates and the 24 government factors used for validation.
@@ -189,14 +212,14 @@ Only country-level figures are published. No plant-level records are redistribut
 
 ## How to cite
 
-> GreenCalculus (2026). *Operational Grid Emission Factors by Country, 2000–2025* (Version 1.4.0) [Data set]. Zenodo. https://doi.org/10.5281/zenodo.25444050
+> GreenCalculus (2026). *Operational Grid Emission Factors by Country, 2000–2025* (Version 1.4.1) [Data set]. Zenodo. https://doi.org/10.5281/zenodo.25444050
 
 ```bibtex
 @dataset{greencalculus_gridop_2026,
   author    = {Say, Jeremiah and {GreenCalculus}},
   title     = {Operational Grid Emission Factors by Country, 2000--2025},
   year      = {2026},
-  version   = {1.4.0},
+  version   = {1.4.1},
   publisher = {Zenodo},
   doi       = {10.5281/zenodo.25444050},
   url       = {https://doi.org/10.5281/zenodo.25444050}
@@ -208,6 +231,8 @@ Licence: [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), except the g
 ## Updates
 
 A weekly check compares the inputs with what Ember, Eurostat and Global Energy Monitor publish. When any of them changes, the release is rebuilt, both checks are run again, and a rebuild that compares worse with the government factors is held for review. New Zealand's inventory is re-read each April and the EEA comparison each December. Every release is a new version under the same concept DOI, and earlier versions stay downloadable so past reports can be reproduced.
+
+**1.4.1 (21 December 2026).** Grid losses by year. 1.4.0's `td_loss_rate_pct_latest_wb` held one five-year average per country (2019–2023 or 2020–2024) although its description said "latest year"; it now holds the latest year, and new columns give the rate for each row's year, its year, the share of the electricity the grid carries (the World Bank rate is a share of the country's own generation, which overstates losses in import-dependent grids) and the emissions from losses per kWh consumed, read from the World Bank series updated on 16 December 2026. 1.4.0's `datapackage.json` also declared the sizes and checksums of the 1.3.0 files; they are now computed by `scripts/datapackage.py`, and a check on every push fails if they differ from the files. Operational, upstream, gas and AR6 values are unchanged. In the validation, losses are now taken out at the rate for the government factor's own year, and for Ireland as a share of its own generation: Canada moves from 11.2% to 11.4%, South Korea from −0.1% to −0.6% and Ireland from −1.1% to −2.8%; the median (3.1%) and 80th percentile (9.0%) are unchanged.
 
 The same figures are in the GreenCalculus API, with no key needed to read them: `https://api.greencalculus.com/v1/factors?section=grid_operational` (keys `grid.<iso3>.electricity.operational_estimate` and `grid.<iso3>.electricity.upstream_estimate`). Get started in one minute: https://greencalculus.com/developers/?ref=github
 

@@ -4,7 +4,7 @@ eGRID 2023 rev2 metric (public domain), GEM GCPT July 2026 + GOGPT Aug 2026 (CC 
 Writes data/grid-operational-estimates-<ver>.csv; run validate.py next."""
 import openpyxl, csv, json, os, statistics as st
 from collections import defaultdict
-VER = '1.4.0'
+VER = '1.4.1'
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__))); H = os.path.join(ROOT, 'inputs')
 OUTD = os.path.join(ROOT, 'data'); os.makedirs(OUTD, exist_ok=True)
 R = os.environ.get('GRIDOP_RAW', os.path.join(ROOT, 'raw')) + os.sep  # downloaded inputs, see inputs/sources.json
@@ -146,7 +146,7 @@ def go_rate_fast(iso, fu, y):
     global go_units
     saved = go_units; go_units = go_by_iso.get(iso, []); r = go_rate(iso, fu, y); go_units = saved; return r
 
-# ---------- official factors + losses (GreenCalculus API exports, 20 Dec 2026: inputs/official_factors.json, inputs/td_losses.json)
+# ---------- official factors (GreenCalculus API export, 20 Dec 2026: inputs/official_factors.json) and World Bank losses
 off = {}
 for fn in ('official_factors.json',):
     for F in json.load(open(os.path.join(H, fn)))['factors']:
@@ -155,10 +155,20 @@ for fn in ('official_factors.json',):
             ry = str(G.get('reference_year') or '2024'); y = int(''.join(c for c in ry if c.isdigit())[:4] or 2024)
             off[k.split('.')[1].upper()] = dict(value=G['value'], year=min(y, 2025), gas=G.get('gas'),
                                                  source=F['source']['id'], boundary=G.get('basis', ''))
-loss = {}
-for F in json.load(open(os.path.join(H, 'td_losses.json')))['factors']:
-    k = F.get('key') or F['factor']['key']
-    if k.endswith('.loss_rate'): loss[k.split('.')[1].upper()] = F['factor']['value']
+# v1.4.1: World Bank loss rates by year (inputs/wb_td_losses.json, every reported year as the API returns it).
+# 1.4.0 carried one 5-year average per country from the GreenCalculus API under a 'latest year' label.
+WB_LOSS = json.load(open(os.path.join(H, 'wb_td_losses.json')))['series']
+loss = {iso: {int(y): v for y, v in s.items()} for iso, s in WB_LOSS.items()}
+LOSS_CARRY = 3   # a row with no loss figure for its own year takes the latest earlier year, at most 3 years back
+def loss_for(iso, y):
+    s = loss.get(iso, {})
+    for yy in range(y, y - LOSS_CARRY - 1, -1):
+        if yy in s: return s[yy], yy
+    return None, None
+def loss_latest(iso):
+    s = loss.get(iso)
+    if not s: return None, None
+    y = max(s); return s[y], y
 
 # ---------- reuse terms (v1.4.0): each official figure carries its publisher's terms; each estimate names its inputs and their licences
 OL = json.load(open(os.path.join(H, 'official_licences.json'), encoding='utf-8'))['sources']
@@ -253,11 +263,20 @@ for (iso, y), g in sorted(gen_e.items()):
     unc = 30 if ('geothermal_default_rate' in flags or 'chp_not_allocated' in flags) else 20 if flags else 17
     lc = life.get((iso, y))
     o = off.get(iso)
+    L, Ly = loss_for(iso, y)   # World Bank: % of the country's own generation ("share of the total output")
+    # Losses = L x generation. A net importer's grid also carries the imports, so the share of the electricity supplied
+    # is L x generation / (generation + net imports); for exporters and non-traders it stays L. Per kWh consumed:
+    # Ls / (100 - Ls). Generation and imports are taken from the loss rate's own year (v1.4.1).
+    Ls = None
+    if L is not None:
+        gl = gen_e.get((iso, Ly)) or g
+        G_, D_ = gl.get('Total generation') or T, gl.get('Demand') or 0
+        Ls = L * G_ / max(G_, D_)
     rows.append(dict(iso3=iso, country=iso_name[iso], year=y,
         operational_kg_co2e_per_kwh=dec(e / 1000), operational_kg_co2_per_kwh=dec(eco2 / 1000),
         uncertainty_pct=unc, upstream_kg_co2e_per_kwh=dec(up / 1000),
         lifecycle_ember_kg_co2e_per_kwh=dec(lc / 1000) if lc is not None else '',
-        td_loss_rate_pct_latest_wb=loss.get(iso, ''), fossil_share_pct=round(fossil * 100, 1), coal_share_pct=round(g.get('Coal', 0) / T * 100, 1), gas_share_pct=round(g.get('Gas', 0) / T * 100, 1),
+        td_loss_rate_pct_latest_wb=dec(loss_latest(iso)[0], 2) if iso in loss else '', fossil_share_pct=round(fossil * 100, 1), coal_share_pct=round(g.get('Coal', 0) / T * 100, 1), gas_share_pct=round(g.get('Gas', 0) / T * 100, 1),
         oil_share_pct=round(g.get('Other fossil', 0) / T * 100, 1), bio_share_pct=round(g.get('Bioenergy', 0) / T * 100, 1),
         geothermal_share_pct=round(geo / T * 100, 1), geothermal_rate_g=round(geo_g, 1) if geo_src else '', geothermal_rate_basis=geo_src,
         coal_rate_g=round(cr), gas_rate_g=round(gr), oil_rate_g=round(orr), rate_basis=f'coal:{cs} gas:{gs} oil:{os_}',
@@ -272,7 +291,11 @@ for (iso, y), g in sorted(gen_e.items()):
         net_imports_pct_of_demand=round(g['Net imports'] / g['Demand'] * 100, 1) if g.get('Demand') and 'Net imports' in g else '',
         estimate_sources=estimate_sources(cs, gs, os_, geo_src, up, iso in loss),
         official_terms=OL[o['source']]['terms'] if o and o['year'] == y else '',
-        official_reuse=OL[o['source']]['reuse'] if o and o['year'] == y else ''))
+        official_reuse=OL[o['source']]['reuse'] if o and o['year'] == y else '',
+        td_loss_rate_latest_year_wb=loss_latest(iso)[1] or '',
+        td_loss_rate_pct_wb=dec(L, 2) if L is not None else '', td_loss_rate_year_wb=Ly or '',
+        td_loss_pct_of_supply=dec(Ls, 2) if Ls is not None else '',
+        td_loss_kg_co2e_per_kwh_consumed=dec(e / 1000 * Ls / (100 - Ls)) if Ls is not None else ''))
 fn = os.path.join(OUTD, f'grid-operational-estimates-{VER}.csv')
 with open(fn, 'w', newline='') as f:
     w = csv.DictWriter(f, fieldnames=list(rows[0])); w.writeheader(); w.writerows(rows)

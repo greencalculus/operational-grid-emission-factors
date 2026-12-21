@@ -23,6 +23,9 @@ identifiers:
     value: "10.5281/zenodo.25444050"
     description: "Concept DOI (always the latest version)"
   - type: doi
+    value: "10.5281/zenodo.25487337"
+    description: "Version 1.4.1 (grid loss rate for each year and losses per kWh consumed; datapackage sizes and checksums corrected; factor values as 1.4.0)"
+  - type: doi
     value: "10.5281/zenodo.25470426"
     description: "Version 1.4.0 (separate CH4 and N2O, AR6 CO2e, publisher reuse terms, input sources and net imports on every row; factor values as 1.3.0)"
   - type: doi
@@ -34,7 +37,7 @@ identifiers:
   - type: url
     value: "https://greencalculus.com/methodology/operational-grid-emission-factors/"
     description: "Method page with country lookup and both accuracy tables"
-version: "1.4.0"
+version: "1.4.1"
 date-released: "2026-12-21"
 url: "https://greencalculus.com/methodology/operational-grid-emission-factors/"
 repository-code: "https://github.com/greencalculus/operational-grid-emission-factors"

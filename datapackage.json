@@ -1,10 +1,10 @@
 {
   "name": "operational-grid-emission-factors",
   "title": "Operational Grid Emission Factors by Country, 2000-2025",
-  "version": "1.4.0",
+  "version": "1.4.1",
   "id": "https://doi.org/10.5281/zenodo.25444050",
   "homepage": "https://greencalculus.com/methodology/operational-grid-emission-factors/",
-  "description": "Grid electricity emission factors for 209 countries and territories, 2000-2025, kg CO2e per kWh generated, one method and one boundary (location-based Scope 2), with uncertainty, upstream (Scope 3 category 3) and loss rates. European coal, gas and oil rates measured from Eurostat energy balances. Checked against government factors and EEA figures.",
+  "description": "Grid electricity emission factors for 209 countries and territories, 2000-2025, kg CO2e per kWh generated, one method and one boundary (location-based Scope 2), with uncertainty, upstream (Scope 3 category 3) and grid loss rates by year. European coal, gas and oil rates measured from Eurostat energy balances. Checked against government factors and EEA figures.",
   "keywords": [
     "grid emission factors",
     "electricity emission factors",
@@ -79,15 +79,15 @@
   "created": "2026-12-20",
   "resources": [
     {
-      "name": "grid-operational-estimates-1.4.0",
-      "path": "data/grid-operational-estimates-1.4.0.csv",
+      "name": "grid-operational-estimates-1.4.1",
+      "path": "data/grid-operational-estimates-1.4.1.csv",
       "title": "Operational grid emission factors by country and year",
       "description": "One row per country and year, 2000-2025",
       "format": "csv",
       "mediatype": "text/csv",
       "encoding": "utf-8",
-      "bytes": 1871745,
-      "hash": "sha256:85ca222eb6de2e0e72d292b08c8048f8a32ac36d1a94a42d5aa71f37e1bcf3ce",
+      "bytes": 3487242,
+      "hash": "sha256:32040323e02f9ca78cae5ddc60ac26550f0ca2b76596a1e05cd63f9dc5813a4c",
       "schema": {
         "fields": [
           {
@@ -133,7 +133,7 @@
           {
             "name": "td_loss_rate_pct_latest_wb",
             "type": "number",
-            "description": "World Bank transmission and distribution losses, % of output, latest year available"
+            "description": "World Bank transmission and distribution losses (EG.ELC.LOSS.ZS), % of output, for the latest year the World Bank reports for this country (year in td_loss_rate_latest_year_wb). In 1.4.0 this column held a five-year average from 2019-2023 or 2020-2024"
           },
           {
             "name": "fossil_share_pct",
@@ -276,20 +276,45 @@
                 ""
               ]
             }
+          },
+          {
+            "name": "td_loss_rate_latest_year_wb",
+            "type": "integer",
+            "description": "Year of td_loss_rate_pct_latest_wb"
+          },
+          {
+            "name": "td_loss_rate_pct_wb",
+            "type": "number",
+            "description": "World Bank transmission and distribution losses, % of output, for this row's year; where the World Bank has no figure for that year, the latest earlier year up to 3 years back (year in td_loss_rate_year_wb). Blank if none"
+          },
+          {
+            "name": "td_loss_rate_year_wb",
+            "type": "integer",
+            "description": "Year of td_loss_rate_pct_wb"
+          },
+          {
+            "name": "td_loss_pct_of_supply",
+            "type": "number",
+            "description": "Grid losses as a share of the electricity the grid carries, percent. The World Bank rate is a share of the country's own generation, so for a net importer it is td_loss_rate_pct_wb x generation / (generation + net imports), with Ember's figures for the loss rate's year; for exporters and countries that do not trade it equals td_loss_rate_pct_wb"
+          },
+          {
+            "name": "td_loss_kg_co2e_per_kwh_consumed",
+            "type": "number",
+            "description": "Grid losses per kWh consumed at the point of use: operational_kg_co2e_per_kwh x S / (100 - S), with S = td_loss_pct_of_supply (delivering 1 kWh takes 1 / (1 - S/100) kWh). Scope 3 category 3; not part of Scope 2. Blank where td_loss_rate_pct_wb is blank"
           }
         ]
       }
     },
     {
-      "name": "validation-1.4.0",
-      "path": "data/validation-1.4.0.csv",
+      "name": "validation-1.4.1",
+      "path": "data/validation-1.4.1.csv",
       "title": "Validation against government grid factors",
       "description": "Each national government factor beside the estimate on the same basis",
       "format": "csv",
       "mediatype": "text/csv",
       "encoding": "utf-8",
-      "bytes": 2351,
-      "hash": "sha256:72cc2b89f6dcd0bc6684374250a9b89cc2618aae502ce31434cbd79a206c2427",
+      "bytes": 2552,
+      "hash": "sha256:7783104fa4ba61dad87ad36d6d4a526dec139137c80e58d5e71f27e9ca58f90e",
       "schema": {
         "fields": [
           {
@@ -304,11 +329,13 @@
           },
           {
             "name": "official",
-            "type": "number"
+            "type": "number",
+            "description": "The government grid factor as published, kg per kWh (CO2 or CO2e, see gas)"
           },
           {
             "name": "gas",
-            "type": "string"
+            "type": "string",
+            "description": "CO2 or CO2e, as the publisher states it"
           },
           {
             "name": "official_source",
@@ -317,23 +344,28 @@
           },
           {
             "name": "comparison",
-            "type": "string"
+            "type": "string",
+            "description": "How the figure was put on this dataset's basis: clean = already generation basis; losses = grid losses taken out with the World Bank loss rate for that year; imports_denominator = imports and losses taken out of the denominator; publisher_same_basis = the publisher's own figure on this basis; flag = cannot be converted, listed but not scored"
           },
           {
             "name": "note",
-            "type": "string"
+            "type": "string",
+            "description": "The publisher's boundary in words"
           },
           {
             "name": "official_same_basis",
-            "type": "number"
+            "type": "number",
+            "description": "The government factor on this dataset's basis (generation, no grid losses, no imports), kg per kWh"
           },
           {
             "name": "estimate",
-            "type": "number"
+            "type": "number",
+            "description": "This dataset's operational factor for the same country and year, kg per kWh, CO2 or CO2e to match the government figure"
           },
           {
             "name": "gap_pct",
-            "type": "number"
+            "type": "number",
+            "description": "(estimate - official_same_basis) / official_same_basis, percent. Blank where the government figure is under 0.05 kg per kWh"
           },
           {
             "name": "official_reuse",
@@ -350,8 +382,8 @@
       }
     },
     {
-      "name": "validation-eea-1.4.0",
-      "path": "data/validation-eea-1.4.0.csv",
+      "name": "validation-eea-1.4.1",
+      "path": "data/validation-eea-1.4.1.csv",
       "title": "Second check against the European Environment Agency",
       "description": "EEA 2023 and 2010 country intensities beside the estimate (different boundary, reported not scored)",
       "format": "csv",
@@ -373,15 +405,18 @@
           },
           {
             "name": "eea_g_co2e_per_kwh",
-            "type": "number"
+            "type": "number",
+            "description": "European Environment Agency emission intensity of electricity generation, g CO2e per kWh (main power producers, gross output)"
           },
           {
             "name": "estimate_g",
-            "type": "number"
+            "type": "number",
+            "description": "This dataset's operational factor for the same country and year, g CO2e per kWh"
           },
           {
             "name": "gap_pct",
-            "type": "number"
+            "type": "number",
+            "description": "(estimate_g - eea_g_co2e_per_kwh) / eea_g_co2e_per_kwh, percent. Blank where the EEA figure is under 60 g per kWh"
           },
           {
             "name": "flags",
@@ -395,7 +430,8 @@
           },
           {
             "name": "within_range",
-            "type": "string"
+            "type": "string",
+            "description": "yes if the gap is inside this row's uncertainty_pct, no if not; blank where gap_pct is blank"
           }
         ]
       }
