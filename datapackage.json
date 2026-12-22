@@ -1,7 +1,7 @@
 {
   "name": "operational-grid-emission-factors",
   "title": "Operational Grid Emission Factors by Country, 2000-2025",
-  "version": "1.4.1",
+  "version": "1.4.2",
   "id": "https://doi.org/10.5281/zenodo.25444050",
   "homepage": "https://greencalculus.com/methodology/operational-grid-emission-factors/",
   "description": "Grid electricity emission factors for 209 countries and territories, 2000-2025, kg CO2e per kWh generated, one method and one boundary (location-based Scope 2), with uncertainty, upstream (Scope 3 category 3) and grid loss rates by year. European coal, gas and oil rates measured from Eurostat energy balances. Checked against government factors and EEA figures.",
@@ -79,15 +79,15 @@
   "created": "2026-12-20",
   "resources": [
     {
-      "name": "grid-operational-estimates-1.4.1",
-      "path": "data/grid-operational-estimates-1.4.1.csv",
+      "name": "grid-operational-estimates-1.4.2",
+      "path": "data/grid-operational-estimates-1.4.2.csv",
       "title": "Operational grid emission factors by country and year",
       "description": "One row per country and year, 2000-2025",
       "format": "csv",
       "mediatype": "text/csv",
       "encoding": "utf-8",
-      "bytes": 3487242,
-      "hash": "sha256:32040323e02f9ca78cae5ddc60ac26550f0ca2b76596a1e05cd63f9dc5813a4c",
+      "bytes": 3549053,
+      "hash": "sha256:20a78c1ac38d584dabf1eb78f725611fff325b773ad9839c92dae8727177e6d9",
       "schema": {
         "fields": [
           {
@@ -300,14 +300,24 @@
           {
             "name": "td_loss_kg_co2e_per_kwh_consumed",
             "type": "number",
-            "description": "Grid losses per kWh consumed at the point of use: operational_kg_co2e_per_kwh x S / (100 - S), with S = td_loss_pct_of_supply (delivering 1 kWh takes 1 / (1 - S/100) kWh). Scope 3 category 3; not part of Scope 2. Blank where td_loss_rate_pct_wb is blank"
+            "description": "Generation part of the emissions from grid losses, kg CO2e per kWh consumed at the point of use: operational_kg_co2e_per_kwh x S / (100 - S), with S = td_loss_pct_of_supply (delivering 1 kWh takes 1 / (1 - S/100) kWh). For Scope 3 category 3 use td_loss_total_kg_co2e_per_kwh_consumed, which adds the upstream part. Blank where td_loss_rate_pct_wb is blank"
+          },
+          {
+            "name": "td_loss_upstream_kg_co2e_per_kwh_consumed",
+            "type": "number",
+            "description": "Upstream part of the emissions from grid losses, kg CO2e per kWh consumed: upstream_kg_co2e_per_kwh x S / (100 - S), with S = td_loss_pct_of_supply. The fuel supply chain of the electricity that is lost. Blank where td_loss_rate_pct_wb is blank"
+          },
+          {
+            "name": "td_loss_total_kg_co2e_per_kwh_consumed",
+            "type": "number",
+            "description": "Emissions from grid losses, kg CO2e per kWh consumed: td_loss_kg_co2e_per_kwh_consumed + td_loss_upstream_kg_co2e_per_kwh_consumed, the sum of the two published figures. Losses valued at generation plus upstream fuel chain, as in GHG Protocol Scope 3 Technical Guidance formula 3.3. Scope 3 category 3; not part of Scope 2. Blank where td_loss_rate_pct_wb is blank"
           }
         ]
       }
     },
     {
-      "name": "validation-1.4.1",
-      "path": "data/validation-1.4.1.csv",
+      "name": "validation-1.4.2",
+      "path": "data/validation-1.4.2.csv",
       "title": "Validation against government grid factors",
       "description": "Each national government factor beside the estimate on the same basis",
       "format": "csv",
@@ -382,8 +392,8 @@
       }
     },
     {
-      "name": "validation-eea-1.4.1",
-      "path": "data/validation-eea-1.4.1.csv",
+      "name": "validation-eea-1.4.2",
+      "path": "data/validation-eea-1.4.2.csv",
       "title": "Second check against the European Environment Agency",
       "description": "EEA 2023 and 2010 country intensities beside the estimate (different boundary, reported not scored)",
       "format": "csv",

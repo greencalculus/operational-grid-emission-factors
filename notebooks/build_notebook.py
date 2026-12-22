@@ -80,7 +80,7 @@ def grid_factor(country, year=None):
         'upstream_kg_co2e_per_kwh (Scope 3.3)': r['upstream_kg_co2e_per_kwh'],
         'grid_losses_pct_of_supply (year)': (f"{r['td_loss_pct_of_supply']:.1f} ({int(r['td_loss_rate_year_wb'])})"
                                              if pd.notna(r['td_loss_pct_of_supply']) else 'none reported'),
-        'grid_losses_kg_co2e_per_kwh_consumed (Scope 3.3)': r['td_loss_kg_co2e_per_kwh_consumed'],
+        'grid_losses_kg_co2e_per_kwh_consumed (Scope 3.3)': r['td_loss_total_kg_co2e_per_kwh_consumed'],
         'ember_lifecycle_kg_co2e_per_kwh': r['lifecycle_ember_kg_co2e_per_kwh'],
         'plant_rate_sources': r['rate_basis'],
         'flags': r['flags'] if isinstance(r['flags'], str) else '',
@@ -124,8 +124,9 @@ for s in sites.itertuples():
         'factor used': f"{factor:.3f} ({'government, ' + r['official_gas'] if use_gov else 'operational estimate ±' + str(f['range_pct']) + '%'})",
         'Scope 2 tCO2e': kwh * factor / 1000, 'low': kwh * lo / 1000, 'high': kwh * hi / 1000,
         'Scope 3.3 upstream tCO2e': kwh * r['upstream_kg_co2e_per_kwh'] / 1000,
-        # S = losses as a share of what the grid carries: delivering 1 kWh takes 1 / (1 - S) kWh, so S / (1 - S) kWh is lost per kWh consumed
-        'Scope 3.3 grid losses tCO2e': kwh * factor * r['td_loss_pct_of_supply'] / (100 - r['td_loss_pct_of_supply']) / 1000,
+        # S = losses as a share of what the grid carries: delivering 1 kWh takes 1 / (1 - S) kWh, so S / (1 - S) kWh is lost per kWh consumed.
+        # The lost electricity carries its generation emissions and its upstream fuel chain (GHG Protocol Scope 3 guidance, formula 3.3).
+        'Scope 3.3 grid losses tCO2e': kwh * (factor + r['upstream_kg_co2e_per_kwh']) * r['td_loss_pct_of_supply'] / (100 - r['td_loss_pct_of_supply']) / 1000,
     })
 report = pd.DataFrame(rows)
 total = report.select_dtypes('number').sum()
@@ -138,7 +139,7 @@ report.round(1)
 C.append(md(r'''
 Two things to notice. First, where the government counts CO2 only (India, Brazil), the dataset also has a CO2-only operational figure, `operational_kg_co2_per_kwh`, if you need to compare like with like. Second, the range matters most where a site is large: report the low and high totals beside the central figure, and say which factors are estimates.
 
-Grid losses are the extra electricity generated to deliver each kWh. The World Bank rate is a share of the country's own generation; `td_loss_pct_of_supply` (S) restates it as a share of everything the grid carries, imports included, and each kWh consumed carries S / (1 − S) kWh of losses, at the same factor as the Scope 2 line. With the operational estimate this is the `td_loss_kg_co2e_per_kwh_consumed` column. If your reporting standard prescribes another loss method, use that.
+Grid losses are the extra electricity generated to deliver each kWh. The World Bank rate is a share of the country's own generation; `td_loss_pct_of_supply` (S) restates it as a share of everything the grid carries, imports included, and each kWh consumed carries S / (1 − S) kWh of losses. The lost electricity is valued at the Scope 2 factor plus its upstream fuel chain. With the operational estimate this is the `td_loss_total_kg_co2e_per_kwh_consumed` column. If your reporting standard prescribes another loss method, use that.
 '''))
 
 C.append(md(r'''

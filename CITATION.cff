@@ -8,7 +8,7 @@ abstract: >
   (fuel combustion plus geothermal reservoir gas), the location-based Scope 2 boundary of the GHG Protocol. Built
   from Ember generation by fuel, fleet emission rates measured from Eurostat energy balances for 36 European
   countries, and elsewhere US EPA eGRID measured plant rates adjusted with Global Energy Monitor plant trackers, with
-  an uncertainty range, a separate upstream (Scope 3 category 3) figure and the grid loss rate on every row. Checked
+  an uncertainty range, a separate upstream (Scope 3 category 3) figure, the grid loss rate and the emissions from grid losses on every row. Checked
   against 13 like-for-like government grid factors (median gap 3.1%, 80% within 9.0%) and against the European
   Environment Agency's figures for every EU country (median gap 12.6% for 2023, 9.2% for 2010). Every input is openly licensed and the scripts rebuild the
   published files byte for byte.
@@ -37,8 +37,8 @@ identifiers:
   - type: url
     value: "https://greencalculus.com/methodology/operational-grid-emission-factors/"
     description: "Method page with country lookup and both accuracy tables"
-version: "1.4.1"
-date-released: "2026-12-21"
+version: "1.4.2"
+date-released: "2026-12-22"
 url: "https://greencalculus.com/methodology/operational-grid-emission-factors/"
 repository-code: "https://github.com/greencalculus/operational-grid-emission-factors"
 license: CC-BY-4.0

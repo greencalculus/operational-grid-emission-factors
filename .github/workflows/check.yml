@@ -1,7 +1,7 @@
 name: check
 on: [push, pull_request]
 jobs:
-  datapackage:
+  release:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
@@ -10,3 +10,7 @@ jobs:
           python-version: '3.12'
       - name: datapackage.json matches the CSVs (version, paths, bytes, SHA-256, columns)
         run: python3 scripts/datapackage.py --check
+      - name: every derived column recomputed from the published ones; every README figure recomputed from the data
+        run: python3 scripts/release_check.py
+      - name: the checks still catch each past mistake when it is planted
+        run: python3 scripts/test_release_check.py

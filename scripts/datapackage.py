@@ -1,4 +1,4 @@
-"""Write or check datapackage.json against the files in data/ (v1.4.1).
+"""Write or check datapackage.json against the files in data/.
 
     python3 scripts/datapackage.py          # sets version, paths, byte counts and SHA-256 from the files on disk
     python3 scripts/datapackage.py --check  # changes nothing; exits 1 if anything declared differs from the files

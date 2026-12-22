@@ -4,7 +4,7 @@ eGRID 2023 rev2 metric (public domain), GEM GCPT July 2026 + GOGPT Aug 2026 (CC 
 Writes data/grid-operational-estimates-<ver>.csv; run validate.py next."""
 import openpyxl, csv, json, os, statistics as st
 from collections import defaultdict
-VER = '1.4.1'
+VER = '1.4.2'
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__))); H = os.path.join(ROOT, 'inputs')
 OUTD = os.path.join(ROOT, 'data'); os.makedirs(OUTD, exist_ok=True)
 R = os.environ.get('GRIDOP_RAW', os.path.join(ROOT, 'raw')) + os.sep  # downloaded inputs, see inputs/sources.json
@@ -296,6 +296,13 @@ for (iso, y), g in sorted(gen_e.items()):
         td_loss_rate_pct_wb=dec(L, 2) if L is not None else '', td_loss_rate_year_wb=Ly or '',
         td_loss_pct_of_supply=dec(Ls, 2) if Ls is not None else '',
         td_loss_kg_co2e_per_kwh_consumed=dec(e / 1000 * Ls / (100 - Ls)) if Ls is not None else ''))
+    # v1.4.2: the electricity lost on the grid also had fuel extracted, processed and transported for it. GHG Protocol
+    # Scope 3 Technical Guidance, formula 3.3, values losses at the life-cycle factor (generation + upstream fuel chain),
+    # so the upstream part gets its own column and the total is the sum of the two published parts, digit for digit.
+    r_ = rows[-1]
+    r_['td_loss_upstream_kg_co2e_per_kwh_consumed'] = dec(up / 1000 * Ls / (100 - Ls)) if Ls is not None else ''
+    r_['td_loss_total_kg_co2e_per_kwh_consumed'] = (dec(float(r_['td_loss_kg_co2e_per_kwh_consumed']) + float(r_['td_loss_upstream_kg_co2e_per_kwh_consumed']))
+                                                    if Ls is not None else '')
 fn = os.path.join(OUTD, f'grid-operational-estimates-{VER}.csv')
 with open(fn, 'w', newline='') as f:
     w = csv.DictWriter(f, fieldnames=list(rows[0])); w.writeheader(); w.writerows(rows)

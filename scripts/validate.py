@@ -1,6 +1,6 @@
 """Validation table: dataset estimate vs every official national factor, put on the same basis."""
 import csv, json, os, statistics as st
-ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__))); H = os.path.join(ROOT, 'inputs'); VER = '1.4.1'
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__))); H = os.path.join(ROOT, 'inputs'); VER = '1.4.2'
 OL = json.load(open(os.path.join(H, 'official_licences.json'), encoding='utf-8'))['sources']  # v1.4.0: publisher reuse terms
 rows = {(r['iso3'], int(r['year'])): r for r in csv.DictReader(open(os.path.join(ROOT, 'data', f'grid-operational-estimates-{VER}.csv')))}
 EMBER = os.path.join(os.environ.get('GRIDOP_RAW', os.path.join(ROOT, 'raw')), 'ember_release_generation_yearly_global_2026-12-01.csv')
