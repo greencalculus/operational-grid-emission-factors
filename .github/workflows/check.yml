@@ -10,7 +10,7 @@ jobs:
           python-version: '3.12'
       - name: datapackage.json matches the CSVs (version, paths, bytes, SHA-256, columns)
         run: python3 scripts/datapackage.py --check
-      - name: every derived column recomputed from the published ones; every README figure recomputed from the data
+      - name: factor, gas, upstream and loss columns recomputed from the published ones; README figures from the data recomputed
         run: python3 scripts/release_check.py
       - name: the checks still catch each past mistake when it is planted
         run: python3 scripts/test_release_check.py

@@ -5,10 +5,13 @@
     python3 scripts/release_check.py --publish       # also requires the version DOI and release date to be filled in
 
 It reads only published files, never the build script's variables, so it tests what a user receives:
-  1. Formulas. Every derived column is recomputed from the other published columns (and from the World Bank
-     input for loss rates) and must agree within the rounding of the published digits.
+  1. Formulas. The operational factor, the gas, upstream, range and loss columns are recomputed from the other
+     published columns (loss rates also from the World Bank input) and must agree within the rounding of the
+     published digits. Columns copied from inputs (plant rates, CHP share, net imports, Ember's life-cycle figure)
+     are not recomputed here; the build reproduces them from the raw downloads.
   2. Definitions. Every column must have an entry in DEFINITIONS.md, which names the source or standard it follows.
-  3. Documents. Every figure README.md quotes (tables, worked examples, counts, accuracy) is recomputed from the data.
+  3. Documents. The figures README.md takes from the data files (tables, worked examples, counts, accuracy) are
+     recomputed. Figures it quotes from inputs, such as eGRID plant rates, are not.
 Exit code 1 if anything disagrees. Runs on every push (.github/workflows/check.yml). See RELEASE-CHECKLIST.md."""
 import csv, glob, hashlib, json, os, re, statistics as st, sys
 

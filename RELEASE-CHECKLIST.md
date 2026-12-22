@@ -22,13 +22,13 @@ Collect the changes for a release and publish them together. Leave at least one 
 
 ```bash
 python3 scripts/datapackage.py --check     # sizes, checksums and columns match the descriptor
-python3 scripts/release_check.py           # every derived column recomputed from published columns; every README figure recomputed from the data
+python3 scripts/release_check.py           # factor, gas, upstream and loss columns recomputed from published columns; README figures that come from the data recomputed
 python3 scripts/test_release_check.py      # the checks still catch each past mistake when it is planted
 ```
 
 All three run on every push. When a reviewer or user reports something the checks did not catch, plant it in `test_release_check.py` first, extend `release_check.py` until it is caught, and then fix it.
 
-A new figure in the README needs a line in `release_check.py` that recomputes it.
+A new figure in the README that comes from the data files needs a line in `release_check.py` that recomputes it. A figure quoted from an input is checked by hand against the input and listed in step 4.
 
 ## 4. What has been said elsewhere
 
