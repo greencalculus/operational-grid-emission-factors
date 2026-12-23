@@ -4,7 +4,7 @@ eGRID 2023 rev2 metric (public domain), GEM GCPT July 2026 + GOGPT Aug 2026 (CC 
 Writes data/grid-operational-estimates-<ver>.csv; run validate.py next."""
 import openpyxl, csv, json, os, statistics as st
 from collections import defaultdict
-VER = '1.4.2'
+VER = '1.4.3'
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__))); H = os.path.join(ROOT, 'inputs')
 OUTD = os.path.join(ROOT, 'data'); os.makedirs(OUTD, exist_ok=True)
 R = os.environ.get('GRIDOP_RAW', os.path.join(ROOT, 'raw')) + os.sep  # downloaded inputs, see inputs/sources.json
@@ -210,13 +210,16 @@ def oil_rate(iso, y, of_twh, orr):
 ES = json.load(open(os.path.join(H, 'eurostat_rates.json')))['rates']
 def es_rate(iso, y, fu):
     r = ES.get(iso)
-    if not r: return None
+    if not r: return None, None
     for d in (0, -1, 1, -2, 2):          # nearest measured year; 2025 takes 2024
         v = r.get(str(y + d), {}).get(fu)
         if v:  # CO2 only from Eurostat x EU MRR factors; CH4 + N2O added with eGRID's measured CO2e/CO2 ratio per fuel
             k = 'coal' if fu in ('coal', 'oil_shale') else fu
-            return v['g'] * EG[k][0] / EG[k][1]
-    return None
+            return v['g'] * EG[k][0] / EG[k][1], y + d   # v1.4.3: also the year the measurement is for
+    return None, None
+# v1.4.3: a generation-based factor of zero says nothing about the electricity a country imports. Rows whose published
+# factor is 0 while net imports are at least this share of demand carry the warning `zero_factor_net_importer`.
+IMPORT_WARN_PCT = 25
 
 def dec(x, n=5):  # v1.4.0: plain decimals, never 8e-05, with the same digits round() gives
     t = f'{round(x, n):.{n}f}'.rstrip('0')
@@ -232,12 +235,13 @@ for (iso, y), g in sorted(gen_e.items()):
     orr, os_ = go_rate_fast(iso, 'oil', y) if g.get('Other fossil') else (EG['oil'][0], 'n/a')
     orr, shale = oil_rate(iso, y, g.get('Other fossil', 0), orr)
     if shale: os_ = 'oil_shale'
-    m = es_rate(iso, y, 'coal')
-    if m and g.get('Coal'): cr, cs = m, 'eurostat'
-    m = es_rate(iso, y, 'gas')
-    if m and g.get('Gas'): gr, gs = m, 'eurostat'
-    m = es_rate(iso, y, 'oil_shale') if shale else es_rate(iso, y, 'oil')
-    if m and g.get('Other fossil'): orr, os_ = m, ('oil_shale_eurostat' if shale else 'eurostat')
+    ry = {}   # v1.4.3: year of each measured rate actually used
+    m, my = es_rate(iso, y, 'coal')
+    if m and g.get('Coal'): cr, cs, ry['coal'] = m, 'eurostat', my
+    m, my = es_rate(iso, y, 'gas')
+    if m and g.get('Gas'): gr, gs, ry['gas'] = m, 'eurostat', my
+    m, my = es_rate(iso, y, 'oil_shale') if shale else es_rate(iso, y, 'oil')
+    if m and g.get('Other fossil'): orr, os_, ry['oil'] = m, ('oil_shale_eurostat' if shale else 'eurostat'), my
     parts = {'Coal': cr, 'Gas': gr, 'Other fossil': orr, 'Bioenergy': BIO}
     geo_g, geo_src = geo_rate(iso)
     geo = g.get('Other renewables', 0) if geo_src else 0
@@ -296,6 +300,9 @@ for (iso, y), g in sorted(gen_e.items()):
         td_loss_rate_pct_wb=dec(L, 2) if L is not None else '', td_loss_rate_year_wb=Ly or '',
         td_loss_pct_of_supply=dec(Ls, 2) if Ls is not None else '',
         td_loss_kg_co2e_per_kwh_consumed=dec(e / 1000 * Ls / (100 - Ls)) if Ls is not None else ''))
+    NEW143 = dict(measured_rate_years=' '.join(f'{f}:{ry[f]}' for f in ('coal', 'gas', 'oil') if f in ry))
+    r_ = rows[-1]; ni = r_['net_imports_pct_of_demand']
+    NEW143['warnings'] = 'zero_factor_net_importer' if float(r_['operational_kg_co2e_per_kwh']) == 0 and ni != '' and ni >= IMPORT_WARN_PCT else ''
     # v1.4.2: the electricity lost on the grid also had fuel extracted, processed and transported for it. GHG Protocol
     # Scope 3 Technical Guidance, formula 3.3, values losses at the life-cycle factor (generation + upstream fuel chain),
     # so the upstream part gets its own column and the total is the sum of the two published parts, digit for digit.
@@ -303,6 +310,7 @@ for (iso, y), g in sorted(gen_e.items()):
     r_['td_loss_upstream_kg_co2e_per_kwh_consumed'] = dec(up / 1000 * Ls / (100 - Ls)) if Ls is not None else ''
     r_['td_loss_total_kg_co2e_per_kwh_consumed'] = (dec(float(r_['td_loss_kg_co2e_per_kwh_consumed']) + float(r_['td_loss_upstream_kg_co2e_per_kwh_consumed']))
                                                     if Ls is not None else '')
+    r_.update(NEW143)   # v1.4.3 columns go last, so the 43 earlier columns keep their order
 fn = os.path.join(OUTD, f'grid-operational-estimates-{VER}.csv')
 with open(fn, 'w', newline='') as f:
     w = csv.DictWriter(f, fieldnames=list(rows[0])); w.writeheader(); w.writerows(rows)

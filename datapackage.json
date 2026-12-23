@@ -1,7 +1,7 @@
 {
   "name": "operational-grid-emission-factors",
   "title": "Operational Grid Emission Factors by Country, 2000-2025",
-  "version": "1.4.2",
+  "version": "1.4.3",
   "id": "https://doi.org/10.5281/zenodo.25444050",
   "homepage": "https://greencalculus.com/methodology/operational-grid-emission-factors/",
   "description": "Grid electricity emission factors for 209 countries and territories, 2000-2025, kg CO2e per kWh generated, one method and one boundary (location-based Scope 2), with uncertainty, upstream (Scope 3 category 3) and grid loss rates by year. European coal, gas and oil rates measured from Eurostat energy balances. Checked against government factors and EEA figures.",
@@ -79,15 +79,15 @@
   "created": "2026-12-20",
   "resources": [
     {
-      "name": "grid-operational-estimates-1.4.2",
-      "path": "data/grid-operational-estimates-1.4.2.csv",
+      "name": "grid-operational-estimates-1.4.3",
+      "path": "data/grid-operational-estimates-1.4.3.csv",
       "title": "Operational grid emission factors by country and year",
       "description": "One row per country and year, 2000-2025",
       "format": "csv",
       "mediatype": "text/csv",
       "encoding": "utf-8",
-      "bytes": 3549053,
-      "hash": "sha256:20a78c1ac38d584dabf1eb78f725611fff325b773ad9839c92dae8727177e6d9",
+      "bytes": 3580762,
+      "hash": "sha256:ad4b219fd4b184626aeecc167eec9cecb6900eb5242f190bf03f2780c06e1876",
       "schema": {
         "fields": [
           {
@@ -311,13 +311,23 @@
             "name": "td_loss_total_kg_co2e_per_kwh_consumed",
             "type": "number",
             "description": "Emissions from grid losses, kg CO2e per kWh consumed: td_loss_kg_co2e_per_kwh_consumed + td_loss_upstream_kg_co2e_per_kwh_consumed, the sum of the two published figures. Losses valued at generation plus upstream fuel chain, as in GHG Protocol Scope 3 Technical Guidance formula 3.3. Scope 3 category 3; not part of Scope 2. Blank where td_loss_rate_pct_wb is blank"
+          },
+          {
+            "name": "measured_rate_years",
+            "type": "string",
+            "description": "Year of the Eurostat energy balance each measured fuel rate was taken from, space-separated, e.g. coal:2024 gas:2024 oil:2023; one entry for each fuel whose rate_basis is eurostat or oil_shale_eurostat. The row's own year where Eurostat reports the fuel for it, otherwise the nearest year within two (earlier or later). Blank where no rate is measured"
+          },
+          {
+            "name": "warnings",
+            "type": "string",
+            "description": "zero_factor_net_importer where operational_kg_co2e_per_kwh is 0 and net_imports_pct_of_demand is 25 or more: the factor describes the country's own plants, not the electricity it imports. Blank otherwise. Does not change uncertainty_pct"
           }
         ]
       }
     },
     {
-      "name": "validation-1.4.2",
-      "path": "data/validation-1.4.2.csv",
+      "name": "validation-1.4.3",
+      "path": "data/validation-1.4.3.csv",
       "title": "Validation against government grid factors",
       "description": "Each national government factor beside the estimate on the same basis",
       "format": "csv",
@@ -392,8 +402,8 @@
       }
     },
     {
-      "name": "validation-eea-1.4.2",
-      "path": "data/validation-eea-1.4.2.csv",
+      "name": "validation-eea-1.4.3",
+      "path": "data/validation-eea-1.4.3.csv",
       "title": "Second check against the European Environment Agency",
       "description": "EEA 2023 and 2010 country intensities beside the estimate (different boundary, reported not scored)",
       "format": "csv",

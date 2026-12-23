@@ -194,6 +194,38 @@ def _():
             if max(s) != lat or rd(round(s[lat], 2), 2) != rd(num(r['td_loss_rate_pct_latest_wb']), 2): out.append(f'{tag(r)}: latest {lat} {r["td_loss_rate_pct_latest_wb"]}, World Bank latest {max(s)} {s[max(s)]}')
     return out
 
+ES = None
+_es = os.path.join(ROOT, 'inputs', 'eurostat_rates.json')
+if os.path.exists(_es): ES = json.load(open(_es, encoding='utf-8'))['rates']
+NEAREST = (0, -1, 1, -2, 2)     # the order the build tries years in
+def rate_years(r): return [(f, int(y)) for f, y in (x.split(':') for x in r['measured_rate_years'].split())]
+@check('measured rate years: one year for each fuel with a Eurostat rate, within two years of the row, the nearest year Eurostat reports')
+def _():
+    out = []
+    for r in ROWS:
+        basis = dict(x.split(':', 1) for x in r['rate_basis'].split())
+        want = [f for f in ('coal', 'gas', 'oil') if 'eurostat' in basis[f]]
+        got = rate_years(r)
+        if [f for f, _ in got] != want: out.append(f"{tag(r)}: years for {[f for f, _ in got]}, rate_basis has Eurostat rates for {want}"); continue
+        y = int(r['year'])
+        for f, my in got:
+            if abs(my - y) > 2: out.append(f'{tag(r)}: {f} rate from {my}, more than two years from the row')
+            if ES:
+                key = 'oil_shale' if basis[f] == 'oil_shale_eurostat' else f
+                s = ES.get(r['iso3'], {})
+                first = next((y + d for d in NEAREST if s.get(str(y + d), {}).get(key)), None)
+                if first != my: out.append(f'{tag(r)}: {f} rate said to be from {my}, the nearest Eurostat year is {first}')
+    return out
+
+IMPORT_WARN_PCT = 25
+def warned(r):
+    ni = num(r['net_imports_pct_of_demand'])
+    return num(r['operational_kg_co2e_per_kwh']) == 0 and ni is not None and ni >= IMPORT_WARN_PCT
+@check('warnings: zero_factor_net_importer exactly where the factor is 0 and net imports are 25% of demand or more')
+def _():
+    return [f"{tag(r)}: warnings {r['warnings']!r}, factor {r['operational_kg_co2e_per_kwh']}, net imports {r['net_imports_pct_of_demand']}"
+            for r in ROWS if r['warnings'] != ('zero_factor_net_importer' if warned(r) else '')]
+
 @check('losses: share of supply = World Bank rate x (1 - net import share) for net importers, the World Bank rate otherwise')
 def _():
     out = []
@@ -416,6 +448,30 @@ if not PKG:
         words = {10: 'Ten', 11: 'Eleven', 12: 'Twelve'}; op = sum(v['official_reuse'] == 'open' for v in VAL); co = sum(v['official_reuse'] == 'cite_only' for v in VAL)
         lic = section('Sources and licences')
         need(out, f'{words.get(op, op)} publishers allow reuse with credit', lic, 'open publishers'); need(out, f'For the other {co} we found no open licence', lic, 'cite-only publishers')
+        return out
+
+    @check('README warnings and measured rate years: counts, countries and examples recomputed from the data')
+    def _():
+        out = []; w = [r for r in ROWS if r['warnings']]; names = sorted({r['country'] for r in w})
+        words = {4: 'four', 5: 'five', 6: 'six', 7: 'seven', 8: 'eight'}
+        imp = section('Imports and exports'); lso = BY[('LSO', 2024)]
+        need(out, f"In {len(w)} country-years, in {words.get(len(names), len(names))} countries ({', '.join(names[:-1])} and {names[-1]}), the factor is 0 while net imports were {IMPORT_WARN_PCT}% of demand or more", imp, 'warned rows')
+        need(out, f"Lesotho's 2024 factor is {num(lso['operational_kg_co2e_per_kwh']):.0f} with net imports at {lso['net_imports_pct_of_demand']}% of demand", imp, 'Lesotho example')
+        if not lso['warnings']: out.append('Lesotho 2024 is the README example but carries no warning')
+        d = [my - int(r['year']) for r in ROWS for _, my in rate_years(r)]
+        same, early, late = sum(x == 0 for x in d), sum(x < 0 for x in d), sum(x > 0 for x in d)
+        need(out, f"the row's own year for {same:,} of the {len(d):,} measured fuel rates, an earlier year for {early:,} and a later year for {late:,}", section('Method'), 'measured rate years')
+        last = {}
+        for r in ROWS:
+            if r['measured_rate_years']: last[r['iso3']] = (r['country'], int(r['year']))
+        gone = sorted((c, y) for i, (c, y) in last.items() if 'eurostat' not in LATEST[i]['rate_basis'])
+        short = {'United Kingdom': 'the United Kingdom'}
+        txt = [f"{short.get(c, c)} ({'rows ' if n == 0 else ''}to {y})" for n, (c, y) in enumerate(gone)]
+        need(out, f"{['No', 'One', 'Two', 'Three', 'Four', 'Five'][len(gone)]} more have measured rates in earlier years only: {', '.join(txt[:-1])} and {txt[-1]}.", section('Method'), 'countries measured in earlier years only')
+        note = re.search(r'^\*\*' + re.escape(VER) + r' \(.*$', section('Updates'), re.M)
+        if note and VER == '1.4.3':
+            need(out, f'marks the {len(w)} country-years', note.group(0), 'version note: warned rows')
+            need(out, f'{early + late:,} of the {len(d):,} come from another year than the row\'s, {late:,} of them a later one', note.group(0), 'version note: measured rate years')
         return out
 
     @check('version: build, validation, descriptor, citation file, README citation and version note all say the same')

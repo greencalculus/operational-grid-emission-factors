@@ -40,7 +40,7 @@ identifiers:
   - type: url
     value: "https://greencalculus.com/methodology/operational-grid-emission-factors/"
     description: "Method page with country lookup and both accuracy tables"
-version: "1.4.2"
+version: "1.4.3"
 date-released: "2026-12-23"
 url: "https://greencalculus.com/methodology/operational-grid-emission-factors/"
 repository-code: "https://github.com/greencalculus/operational-grid-emission-factors"

@@ -43,6 +43,8 @@ Read on 22 December 2026 for this file: both GHG Protocol documents, the World B
 | `td_loss_kg_co2e_per_kwh_consumed` | Generation part of loss emissions per kWh consumed: `operational_kg_co2e_per_kwh` × S ÷ (100 − S) | Delivering 1 kWh takes 1 ÷ (1 − S) kWh. One of the two parts of the Scope 3 guidance's life-cycle factor | losses, generation part |
 | `td_loss_upstream_kg_co2e_per_kwh_consumed` | Upstream part: `upstream_kg_co2e_per_kwh` × S ÷ (100 − S) | The other part of the life-cycle factor in formula 3.3 | losses, upstream part |
 | `td_loss_total_kg_co2e_per_kwh_consumed` | The two parts added, digit for digit. The grid-loss figure for Scope 3 category 3 | Scope 3 guidance, activity C and formula 3.3: lost electricity valued at the life-cycle factor | losses, total; worked cases |
+| `measured_rate_years` | For each fuel whose entry in `rate_basis` is `eurostat` or `oil_shale_eurostat`, the year of the Eurostat energy balance its rate was measured from, written `coal:2024 gas:2024 oil:2023`. It is the row's own year where Eurostat reports the fuel for that year; otherwise the nearest year within two, tried in the order one year earlier, one later, two earlier, two later. Blank where no rate is measured | README, Method, step 2; `es_rate` in `scripts/build_dataset.py` | measured rate years |
+| `warnings` | `zero_factor_net_importer` where `operational_kg_co2e_per_kwh` is 0 and `net_imports_pct_of_demand` is 25 or more; blank otherwise. It does not change `uncertainty_pct` | Scope 2 Guidance: a generation-only factor describes the country's own plants, not the electricity it imports. The 25% line is ours, not a standard's | warnings |
 
 ## `validation`
 
@@ -74,3 +76,5 @@ Read on 22 December 2026 for this file: both GHG Protocol documents, the World B
 - **Gross trade.** S uses net imports. A grid with large imports and exports in the same year carries more than generation plus net imports.
 - **Gross or net generation.** We have not established whether the IEA output behind the World Bank rate and Ember's generation are measured at the same point (before or after power plants' own use). S is a ratio of the two only for net importers.
 - **Upstream ratios** are UK supply-chain ratios applied to every country, on AR5.
+- **Measured rates from a later year.** A loss rate never comes from a later year than its row. A measured fuel rate can: where Eurostat has no figure for the row's year or the year before, the rate comes from up to two years later. `measured_rate_years` shows each case.
+- **Importers whose factor is not zero.** `warnings` marks only rows whose factor is exactly 0. A large importer whose own plants emit a little is not marked; `net_imports_pct_of_demand` identifies it.

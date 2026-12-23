@@ -49,9 +49,9 @@ Poland, Türkiye, Germany and France use measured European rates (the 2025 rows 
 
 | File | Rows | What it holds |
 |---|---|---|
-| `data/grid-operational-estimates-1.4.2.csv` | 5,287 | One row per country and year, 2000–2025, 43 columns |
-| `data/validation-1.4.2.csv` | 24 | Each national government grid factor beside our estimate on the same basis, with the gap and the publisher's reuse terms |
-| `data/validation-eea-1.4.2.csv` | 54 | The European Environment Agency's figures for the 27 EU countries, 2023 and 2010, beside our estimate, with whether each falls inside our range |
+| `data/grid-operational-estimates-1.4.3.csv` | 5,287 | One row per country and year, 2000–2025, 45 columns |
+| `data/validation-1.4.3.csv` | 24 | Each national government grid factor beside our estimate on the same basis, with the gap and the publisher's reuse terms |
+| `data/validation-eea-1.4.3.csv` | 54 | The European Environment Agency's figures for the 27 EU countries, 2023 and 2010, beside our estimate, with whether each falls inside our range |
 | `datapackage.json` | | Frictionless Data descriptor: every column, type and unit, and each file's size and SHA-256, written by `scripts/datapackage.py` |
 | `CITATION.cff` | | How to cite, read by GitHub and Zenodo |
 | `scripts/` | | `step2c_eurostat.py` (measured European rates), `build_dataset.py` and `validate.py`, which rebuild the three CSVs, `datapackage.py`, which writes and checks the descriptor, and `release_check.py`, which tests every release (see `RELEASE-CHECKLIST.md`) |
@@ -81,11 +81,13 @@ Poland, Türkiye, Germany and France use measured European rates (the 2025 rows 
 | `coal_rate_g`, `gas_rate_g`, `oil_rate_g` | Fleet emission rate used for each fuel, g CO2e per kWh |
 | `geothermal_rate_g`, `geothermal_rate_basis` | Reservoir-gas rate used, and whether it is a national figure (ISO3 code) or the ESMAP global average (`default`) |
 | `rate_basis` | Where each rate came from: `eurostat` = measured from Eurostat energy balances, `oil_shale_eurostat` = measured oil shale, `gem` = this country's plants (Global Energy Monitor), `us_default` = US fleet rate, `oil_shale` = published oil shale measurement |
+| `measured_rate_years` | The year each measured (Eurostat) fuel rate was taken from, written `coal:2024 gas:2024 oil:2023`. Blank where no rate is measured. See [Method](#method), step 2 |
 | `chp_capacity_share_pct` | Combined heat-and-power share of fossil capacity (Global Energy Monitor) |
 | `flags` | `chp_not_allocated` (only where rates are not measured), `geothermal_default_rate`, `geothermal_dated_rate`, `us_fleet_default_used`, `other_renewables_not_modelled` |
 | `official_kg_per_kwh`, `official_gas`, `official_source` | Government grid factor for this country and year, where one exists |
 | `boundary`, `method`, `licence` | Stated in words on every row. `licence` names the exception on rows whose government figure is not openly licensed |
 | `net_imports_pct_of_demand` | Net electricity imports as a share of demand (Ember); negative = net exporter. See [Imports and exports](#imports-and-exports) |
+| `warnings` | `zero_factor_net_importer`: the factor is 0 while net imports are 25% of demand or more. See [Imports and exports](#imports-and-exports). Does not change `uncertainty_pct` |
 | `estimate_sources` | Every input behind this row's estimate, each with its licence |
 | `official_terms`, `official_reuse` | The government publisher's reuse terms, and `open` (reuse with credit allowed) or `cite_only` (quoted for comparison, not covered by this dataset's licence) |
 
@@ -94,7 +96,7 @@ Poland, Türkiye, Germany and France use measured European rates (the 2025 rows 
 **Operational factor = Σ (share of generation by fuel × that country's fleet emission rate for the fuel) ÷ total generation.**
 
 1. **Generation by fuel**: [Ember yearly electricity data](https://ember-energy.org/data/yearly-electricity-data/), release file of 1 December 2026 (CC BY 4.0).
-2. **Measured rates, 36 European countries** (26 EU members, Norway, Türkiye, Georgia, Moldova, Ukraine, Serbia, Bosnia and Herzegovina, Montenegro, North Macedonia and Kosovo): [Eurostat energy balances](https://ec.europa.eu/eurostat/web/energy/database) (CC BY 4.0, release of 17 December 2026) give the fuel burnt in power and heat-and-power plants (`nrg_bal_c`, TJ by fuel) and the electricity and heat they produced (`nrg_bal_peh`). CO2 = fuel × the factors printed in [EU Regulation 2018/2066, Annex VI](https://eur-lex.europa.eu/eli/reg_impl/2018/2066/oj); heat-and-power plants are split between electricity and heat by the GHG Protocol's efficiency method (reference efficiencies 35% and 80%); methane and nitrous oxide are added with eGRID's measured CO2e/CO2 ratio for the fuel. Coal, gas, oil and Estonia's oil shale are measured this way wherever Eurostat reports them, from the nearest year within two (2025 uses 2024).
+2. **Measured rates, 36 European countries** (26 EU members, Norway, Türkiye, Georgia, Moldova, Ukraine, Serbia, Bosnia and Herzegovina, Montenegro, North Macedonia and Kosovo): [Eurostat energy balances](https://ec.europa.eu/eurostat/web/energy/database) (CC BY 4.0, release of 17 December 2026) give the fuel burnt in power and heat-and-power plants (`nrg_bal_c`, TJ by fuel) and the electricity and heat they produced (`nrg_bal_peh`). CO2 = fuel × the factors printed in [EU Regulation 2018/2066, Annex VI](https://eur-lex.europa.eu/eli/reg_impl/2018/2066/oj); heat-and-power plants are split between electricity and heat by the GHG Protocol's efficiency method (reference efficiencies 35% and 80%); methane and nitrous oxide are added with eGRID's measured CO2e/CO2 ratio for the fuel. Coal, gas, oil and Estonia's oil shale are measured this way wherever Eurostat reports them, from the nearest year within two (2025 uses 2024). `measured_rate_years` names the year used for each fuel: the row's own year for 2,119 of the 2,268 measured fuel rates, an earlier year for 129 and a later year for 20. The 36 countries are those measured in their latest year. Three more have measured rates in earlier years only: Albania (rows to 2006), Luxembourg (to 2023) and the United Kingdom (to 2021).
 3. **Modelled coal, elsewhere**: the US coal fleet rate measured in [US EPA eGRID2023](https://www.epa.gov/egrid) (1,018 g CO2e/kWh, largely from continuous emission monitors), scaled for each country by the generation-weighted heat rate and coal emission factor of its units in Global Energy Monitor's [Global Coal Plant Tracker](https://globalenergymonitor.org/projects/global-coal-plant-tracker/) (July 2026), against the same calculation for the US fleet.
 4. **Modelled gas and oil, elsewhere**: each country's capacity by technology (combined cycle, gas turbine, steam turbine, engine) from the [Global Oil and Gas Plant Tracker](https://globalenergymonitor.org/projects/global-oil-gas-plant-tracker/) (August 2026), times eGRID's measured US rate for each technology at electricity-only plants, weighted by how much each technology typically runs.
 5. **Oil shale outside Estonia**: Jordan's Attarat plant (from 2023) uses 1,010 g CO2/kWh, measured in full-scale tests of Estonian oil shale boilers ([Plamus et al. 2011](https://doi.org/10.3176/oil.2011.1S.04)).
@@ -121,6 +123,8 @@ CO2 is measured or modelled for each country as the method describes. CH4 and N2
 The factor is generation-based: what a country's power plants emit, divided by the electricity they generate. Electricity bought from neighbours is not counted in the importer's figure, and electricity sold abroad stays in the exporter's. eGRID, Ember and most national inventories draw the line the same way.
 
 Where trade is large, what consumers draw can differ from what the country's plants generate. `net_imports_pct_of_demand` shows by how much. In the latest year, 25 countries imported more than a fifth of the electricity they used, among them Luxembourg (74%), Moldova (44%), Malta (32%), Estonia (31%), Lithuania (29%), Croatia (27%) and Hong Kong (23%). Six exported more than a fifth of their demand, among them Laos, Paraguay and Sweden. For these, check whether the government publishes a factor that counts imports, and say which basis you used.
+
+A factor of zero does not mean the electricity used is free of emissions. In 39 country-years, in six countries (Albania, Burundi, Congo, Lesotho, Namibia and Nepal), the factor is 0 while net imports were 25% of demand or more. Lesotho's 2024 factor is 0 with net imports at 91.2% of demand. These rows carry `zero_factor_net_importer` in the `warnings` column. The factor is right for what the country's own plants emit and says nothing about the imported share. The 25% line is ours, not a standard's.
 
 We do not publish a consumption-based variant. It needs bilateral trade flows, each trading partner's own factor and a rule for electricity that is passed straight through, and no single standard settles those choices. In the government comparison, Ireland's factor divides by electricity available for consumption, so we restate it on generation before comparing; Austria's and Norway's count imports (Austria's at the exporting countries' factors) and are listed but not scored.
 
@@ -185,7 +189,7 @@ pip install openpyxl
 #   Ember yearly electricity data (global CSV), eGRID2023 rev2 metric workbook,
 #   GEM Global Coal Plant Tracker (July 2026) and Global Oil and Gas Plant Tracker (August 2026)
 python3 scripts/step2c_eurostat.py # optional: rebuilds inputs/eurostat_rates.json from inputs/eurostat/
-python3 scripts/build_dataset.py   # writes data/grid-operational-estimates-1.4.2.csv
+python3 scripts/build_dataset.py   # writes data/grid-operational-estimates-1.4.3.csv
 python3 scripts/validate.py        # writes both validation CSVs and prints the accuracy figures
 python3 scripts/datapackage.py     # writes each file's size and SHA-256 into datapackage.json (--check only compares)
 python3 scripts/release_check.py   # recomputes the factor, gas, upstream and loss columns from the published ones and the README figures that come from the data
@@ -226,14 +230,14 @@ Only country-level figures are published. No plant-level records are redistribut
 
 ## How to cite
 
-> GreenCalculus (2026). *Operational Grid Emission Factors by Country, 2000–2025* (Version 1.4.2) [Data set]. Zenodo. https://doi.org/10.5281/zenodo.25444050
+> GreenCalculus (2026). *Operational Grid Emission Factors by Country, 2000–2025* (Version 1.4.3) [Data set]. Zenodo. https://doi.org/10.5281/zenodo.25444050
 
 ```bibtex
 @dataset{greencalculus_gridop_2026,
   author    = {Say, Jeremiah and {GreenCalculus}},
   title     = {Operational Grid Emission Factors by Country, 2000--2025},
   year      = {2026},
-  version   = {1.4.2},
+  version   = {1.4.3},
   publisher = {Zenodo},
   doi       = {10.5281/zenodo.25444050},
   url       = {https://doi.org/10.5281/zenodo.25444050}
@@ -245,6 +249,8 @@ Licence: [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), except the g
 ## Updates
 
 A weekly check compares the inputs with what Ember, Eurostat and Global Energy Monitor publish. When any of them changes, the release is rebuilt, both checks are run again, and a rebuild that compares worse with the government factors is held for review. New Zealand's inventory is re-read each April and the EEA comparison each December. Every release is a new version under the same concept DOI, and earlier versions stay downloadable so past reports can be reproduced.
+
+**1.4.3 (23 December 2026).** Two columns that make existing figures easier to read. `warnings` marks the 39 country-years where the factor is 0 while net imports are 25% of demand or more (see [Imports and exports](#imports-and-exports)). `measured_rate_years` gives the year each measured European fuel rate was taken from: 149 of the 2,268 come from another year than the row's, 20 of them a later one. No existing figure changed.
 
 **1.4.2 (23 December 2026).** Upstream emissions in grid losses. Up to 1.4.1, `td_loss_kg_co2e_per_kwh_consumed` valued the lost electricity at the operational factor only. The GHG Protocol's Scope 3 guidance (formula 3.3) values losses at the life-cycle factor, so two columns are added: `td_loss_upstream_kg_co2e_per_kwh_consumed` and `td_loss_total_kg_co2e_per_kwh_consumed`. Use the total for Scope 3 category 3. For Spain in 2025 it is 0.01084 against 0.00917 for the generation part alone; across countries the upstream part adds a median of 18%. No existing value changed. New in the repository: `DEFINITIONS.md`, which gives each column's formula and the source or standard it follows; `scripts/release_check.py`, which on every push recomputes the factor, gas, upstream and loss columns from the published ones and the figures this README takes from the data files; and `RELEASE-CHECKLIST.md`.
 
