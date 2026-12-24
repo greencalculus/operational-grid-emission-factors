@@ -86,8 +86,8 @@
       "format": "csv",
       "mediatype": "text/csv",
       "encoding": "utf-8",
-      "bytes": 3580762,
-      "hash": "sha256:ad4b219fd4b184626aeecc167eec9cecb6900eb5242f190bf03f2780c06e1876",
+      "bytes": 3590417,
+      "hash": "sha256:ec956cbbabfc33b1d0e35bc4ec47f8a751c242c342ba7f74ce6e0061430bd583",
       "schema": {
         "fields": [
           {
@@ -320,7 +320,7 @@
           {
             "name": "warnings",
             "type": "string",
-            "description": "zero_factor_net_importer where operational_kg_co2e_per_kwh is 0 and net_imports_pct_of_demand is 25 or more: the factor describes the country's own plants, not the electricity it imports. Blank otherwise. Does not change uncertainty_pct"
+            "description": "near_zero_factor_net_importer where operational_kg_co2e_per_kwh is under 0.01 and net_imports_pct_of_demand is above 0; high_net_imports where net_imports_pct_of_demand is 25 or more, whatever the factor. The factor describes the country's own plants, not the electricity it imports. A row can carry both, joined with a semicolon. Blank otherwise, and blank where there is no net import figure. Does not change uncertainty_pct"
           }
         ]
       }

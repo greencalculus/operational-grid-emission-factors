@@ -217,9 +217,20 @@ def es_rate(iso, y, fu):
             k = 'coal' if fu in ('coal', 'oil_shale') else fu
             return v['g'] * EG[k][0] / EG[k][1], y + d   # v1.4.3: also the year the measurement is for
     return None, None
-# v1.4.3: a generation-based factor of zero says nothing about the electricity a country imports. Rows whose published
-# factor is 0 while net imports are at least this share of demand carry the warning `zero_factor_net_importer`.
+# v1.4.3: a generation-based factor says nothing about the electricity a country imports. Two warnings, both worked out
+# from published columns so anyone can recompute them:
+#   near_zero_factor_net_importer  published factor below NEAR_ZERO_KG while published net imports are above 0.
+#                                  Not "exactly 0": 0.00001 misleads as much as 0, and a country's hydro years would
+#                                  otherwise gain and lose the warning on a rounding digit.
+#   high_net_imports               published net imports at least IMPORT_WARN_PCT of demand, whatever the factor.
+# A row can carry both, joined with ';' like `flags`.
+NEAR_ZERO_KG = 0.01
 IMPORT_WARN_PCT = 25
+def import_warnings(factor, ni):
+    if ni == '' or ni is None: return ''
+    factor, ni = float(factor), float(ni)
+    return ';'.join(w for w, on in (('near_zero_factor_net_importer', factor < NEAR_ZERO_KG and ni > 0),
+                                    ('high_net_imports', ni >= IMPORT_WARN_PCT)) if on)
 
 def dec(x, n=5):  # v1.4.0: plain decimals, never 8e-05, with the same digits round() gives
     t = f'{round(x, n):.{n}f}'.rstrip('0')
@@ -302,7 +313,7 @@ for (iso, y), g in sorted(gen_e.items()):
         td_loss_kg_co2e_per_kwh_consumed=dec(e / 1000 * Ls / (100 - Ls)) if Ls is not None else ''))
     NEW143 = dict(measured_rate_years=' '.join(f'{f}:{ry[f]}' for f in ('coal', 'gas', 'oil') if f in ry))
     r_ = rows[-1]; ni = r_['net_imports_pct_of_demand']
-    NEW143['warnings'] = 'zero_factor_net_importer' if float(r_['operational_kg_co2e_per_kwh']) == 0 and ni != '' and ni >= IMPORT_WARN_PCT else ''
+    NEW143['warnings'] = import_warnings(r_['operational_kg_co2e_per_kwh'], ni)
     # v1.4.2: the electricity lost on the grid also had fuel extracted, processed and transported for it. GHG Protocol
     # Scope 3 Technical Guidance, formula 3.3, values losses at the life-cycle factor (generation + upstream fuel chain),
     # so the upstream part gets its own column and the total is the sum of the two published parts, digit for digit.

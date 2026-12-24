@@ -217,14 +217,16 @@ def _():
                 if first != my: out.append(f'{tag(r)}: {f} rate said to be from {my}, the nearest Eurostat year is {first}')
     return out
 
-IMPORT_WARN_PCT = 25
-def warned(r):
+NEAR_ZERO_KG = 0.01; IMPORT_WARN_PCT = 25
+def warned(r):   # the warnings a row should carry, from its two published columns alone
     ni = num(r['net_imports_pct_of_demand'])
-    return num(r['operational_kg_co2e_per_kwh']) == 0 and ni is not None and ni >= IMPORT_WARN_PCT
-@check('warnings: zero_factor_net_importer exactly where the factor is 0 and net imports are 25% of demand or more')
+    if ni is None: return ''
+    return ';'.join(w for w, on in (('near_zero_factor_net_importer', num(r['operational_kg_co2e_per_kwh']) < NEAR_ZERO_KG and ni > 0),
+                                    ('high_net_imports', ni >= IMPORT_WARN_PCT)) if on)
+@check('warnings: near_zero_factor_net_importer exactly where the factor is under 0.01 and net imports are above 0; high_net_imports exactly where net imports are 25% of demand or more')
 def _():
-    return [f"{tag(r)}: warnings {r['warnings']!r}, factor {r['operational_kg_co2e_per_kwh']}, net imports {r['net_imports_pct_of_demand']}"
-            for r in ROWS if r['warnings'] != ('zero_factor_net_importer' if warned(r) else '')]
+    return [f"{tag(r)}: warnings {r['warnings']!r}, expected {warned(r)!r} (factor {r['operational_kg_co2e_per_kwh']}, net imports {r['net_imports_pct_of_demand']})"
+            for r in ROWS if r['warnings'] != warned(r)]
 
 @check('losses: share of supply = World Bank rate x (1 - net import share) for net importers, the World Bank rate otherwise')
 def _():
@@ -452,12 +454,21 @@ if not PKG:
 
     @check('README warnings and measured rate years: counts, countries and examples recomputed from the data')
     def _():
-        out = []; w = [r for r in ROWS if r['warnings']]; names = sorted({r['country'] for r in w})
-        words = {4: 'four', 5: 'five', 6: 'six', 7: 'seven', 8: 'eight'}
-        imp = section('Imports and exports'); lso = BY[('LSO', 2024)]
-        need(out, f"In {len(w)} country-years, in {words.get(len(names), len(names))} countries ({', '.join(names[:-1])} and {names[-1]}), the factor is 0 while net imports were {IMPORT_WARN_PCT}% of demand or more", imp, 'warned rows')
-        need(out, f"Lesotho's 2024 factor is {num(lso['operational_kg_co2e_per_kwh']):.0f} with net imports at {lso['net_imports_pct_of_demand']}% of demand", imp, 'Lesotho example')
-        if not lso['warnings']: out.append('Lesotho 2024 is the README example but carries no warning')
+        out = []; w = [r for r in ROWS if r['warnings']]
+        has = lambda r, k: k in r['warnings'].split(';')
+        nz = [r for r in ROWS if has(r, 'near_zero_factor_net_importer')]; hi = [r for r in ROWS if has(r, 'high_net_imports')]
+        names = sorted({r['country'] for r in nz}); both = sum(has(r, 'near_zero_factor_net_importer') and has(r, 'high_net_imports') for r in ROWS)
+        imp = section('Imports and exports'); lso, cod, lux, bwa = (BY[k] for k in (('LSO', 2024), ('COD', 2024), ('LUX', 2025), ('BWA', 2024)))
+        need(out, f"the factor is under {NEAR_ZERO_KG} kg CO2e per kWh while net imports are above zero. It marks {len(nz)} country-years in {len(names)} countries: {', '.join(names[:-1])} and {names[-1]}.", imp, 'near-zero rows')
+        need(out, f"net imports are {IMPORT_WARN_PCT}% of demand or more, whatever the factor. It marks {len(hi)} country-years in {len({r['iso3'] for r in hi})} countries, {sum(has(r, 'high_net_imports') for r in LATEST.values())} of them in their latest year.", imp, 'high-import rows')
+        need(out, f"In all, {len(w)} country-years carry a warning, {both} of them both.", imp, 'rows with a warning')
+        need(out, f"Lesotho's 2024 factor is {num(lso['operational_kg_co2e_per_kwh']):.0f} with net imports at {lso['net_imports_pct_of_demand']}% of demand, and the 2024 factor of Congo (DRC) is {cod['operational_kg_co2e_per_kwh']} with {cod['net_imports_pct_of_demand']}%", imp, 'Lesotho and Congo (DRC) examples')
+        need(out, f"Luxembourg's 2025 factor is {lux['operational_kg_co2e_per_kwh']} with net imports at {lux['net_imports_pct_of_demand']}% of demand", imp, 'Luxembourg example')
+        need(out, f"Botswana's 2024 factor is {bwa['operational_kg_co2e_per_kwh']} with {bwa['net_imports_pct_of_demand']}%", imp, 'Botswana example')
+        for r, k in ((lso, 'near_zero_factor_net_importer'), (cod, 'near_zero_factor_net_importer'), (lux, 'high_net_imports'), (bwa, 'high_net_imports')):
+            if not has(r, k): out.append(f'{tag(r)} is a README example of {k} but does not carry it')
+        if has(lux, 'near_zero_factor_net_importer') or has(bwa, 'near_zero_factor_net_importer'): out.append('Luxembourg or Botswana is given as a factor that is not near zero, but carries that warning')
+        if any(r['warnings'] for r in ROWS if r['net_imports_pct_of_demand'] == ''): out.append('a row with no net import figure carries a warning; the README says none does')
         d = [my - int(r['year']) for r in ROWS for _, my in rate_years(r)]
         same, early, late = sum(x == 0 for x in d), sum(x < 0 for x in d), sum(x > 0 for x in d)
         need(out, f"the row's own year for {same:,} of the {len(d):,} measured fuel rates, an earlier year for {early:,} and a later year for {late:,}", section('Method'), 'measured rate years')
@@ -470,7 +481,7 @@ if not PKG:
         need(out, f"{['No', 'One', 'Two', 'Three', 'Four', 'Five'][len(gone)]} more have measured rates in earlier years only: {', '.join(txt[:-1])} and {txt[-1]}.", section('Method'), 'countries measured in earlier years only')
         note = re.search(r'^\*\*' + re.escape(VER) + r' \(.*$', section('Updates'), re.M)
         if note and VER == '1.4.3':
-            need(out, f'marks the {len(w)} country-years', note.group(0), 'version note: warned rows')
+            need(out, f'marks {len(nz)} country-years where the factor is under {NEAR_ZERO_KG} while net imports are above zero, and {len(hi)} where net imports are {IMPORT_WARN_PCT}% of demand or more', note.group(0), 'version note: warned rows')
             need(out, f'{early + late:,} of the {len(d):,} come from another year than the row\'s, {late:,} of them a later one', note.group(0), 'version note: measured rate years')
         return out
 
