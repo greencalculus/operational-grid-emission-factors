@@ -220,10 +220,10 @@ def _():
 NEAR_ZERO_KG = 0.01; IMPORT_WARN_PCT = 25
 def warned(r):   # the warnings a row should carry, from its two published columns alone
     ni = num(r['net_imports_pct_of_demand'])
-    if ni is None: return ''
+    if ni is None: return 'net_import_data_missing'
     return ';'.join(w for w, on in (('near_zero_factor_net_importer', num(r['operational_kg_co2e_per_kwh']) < NEAR_ZERO_KG and ni > 0),
                                     ('high_net_imports', ni >= IMPORT_WARN_PCT)) if on)
-@check('warnings: near_zero_factor_net_importer exactly where the factor is under 0.01 and net imports are above 0; high_net_imports exactly where net imports are 25% of demand or more')
+@check('warnings: near_zero_factor_net_importer exactly where the factor is under 0.01 and net imports are above 0; high_net_imports exactly where net imports are 25% of demand or more; net_import_data_missing exactly where there is no net import figure')
 def _():
     return [f"{tag(r)}: warnings {r['warnings']!r}, expected {warned(r)!r} (factor {r['operational_kg_co2e_per_kwh']}, net imports {r['net_imports_pct_of_demand']})"
             for r in ROWS if r['warnings'] != warned(r)]
@@ -461,17 +461,40 @@ if not PKG:
         imp = section('Imports and exports'); lso, cod, lux, bwa = (BY[k] for k in (('LSO', 2024), ('COD', 2024), ('LUX', 2025), ('BWA', 2024)))
         need(out, f"the factor is under {NEAR_ZERO_KG} kg CO2e per kWh while net imports are above zero. It marks {len(nz)} country-years in {len(names)} countries: {', '.join(names[:-1])} and {names[-1]}.", imp, 'near-zero rows')
         need(out, f"net imports are {IMPORT_WARN_PCT}% of demand or more, whatever the factor. It marks {len(hi)} country-years in {len({r['iso3'] for r in hi})} countries, {sum(has(r, 'high_net_imports') for r in LATEST.values())} of them in their latest year.", imp, 'high-import rows')
-        need(out, f"In all, {len(w)} country-years carry a warning, {both} of them both.", imp, 'rows with a warning')
+        miss = [r for r in ROWS if has(r, 'net_import_data_missing')]; per = {}
+        for r in miss: per.setdefault(r['country'], []).append(int(r['year']))
+        need(out, f"In all, {len(w) - len(miss)} country-years carry one or both of the first two warnings ({both} carry both), and {len(miss)} others carry the third.", imp, 'rows with a warning')
+        span = {}
+        for c, ys in per.items():
+            if len(ys) != max(ys) - min(ys) + 1: out.append(f'{c}: the years with no net import figure are not one unbroken run; the README sentence needs rewriting')
+            span.setdefault((min(ys), max(ys)), []).append(c)
+        join = lambda cs: ', '.join(sorted(cs)[:-1]) + ' and ' + sorted(cs)[-1] if len(cs) > 1 else cs[0]
+        txt = [f"{a if a == b else f'{a} to {b}'} for {join(cs)}" for (a, b), cs in sorted(span.items())]
+        need(out, f"It marks {len(miss)} country-years in {len(per)} countries and territories: {', and '.join(txt)}.", imp, 'rows with no net import figure')
+        lat = [r['country'] for r in LATEST.values() if has(r, 'net_import_data_missing')]
+        need(out, f"It is on the latest row of {len(lat)} of the {len(per)}: {join(lat)}.", imp, 'latest rows with no net import figure')
         need(out, f"Lesotho's 2024 factor is {num(lso['operational_kg_co2e_per_kwh']):.0f} with net imports at {lso['net_imports_pct_of_demand']}% of demand, and the 2024 factor of Congo (DRC) is {cod['operational_kg_co2e_per_kwh']} with {cod['net_imports_pct_of_demand']}%", imp, 'Lesotho and Congo (DRC) examples')
         need(out, f"Luxembourg's 2025 factor is {lux['operational_kg_co2e_per_kwh']} with net imports at {lux['net_imports_pct_of_demand']}% of demand", imp, 'Luxembourg example')
         need(out, f"Botswana's 2024 factor is {bwa['operational_kg_co2e_per_kwh']} with {bwa['net_imports_pct_of_demand']}%", imp, 'Botswana example')
         for r, k in ((lso, 'near_zero_factor_net_importer'), (cod, 'near_zero_factor_net_importer'), (lux, 'high_net_imports'), (bwa, 'high_net_imports')):
             if not has(r, k): out.append(f'{tag(r)} is a README example of {k} but does not carry it')
         if has(lux, 'near_zero_factor_net_importer') or has(bwa, 'near_zero_factor_net_importer'): out.append('Luxembourg or Botswana is given as a factor that is not near zero, but carries that warning')
-        if any(r['warnings'] for r in ROWS if r['net_imports_pct_of_demand'] == ''): out.append('a row with no net import figure carries a warning; the README says none does')
         d = [my - int(r['year']) for r in ROWS for _, my in rate_years(r)]
         same, early, late = sum(x == 0 for x in d), sum(x < 0 for x in d), sum(x > 0 for x in d)
-        need(out, f"the row's own year for {same:,} of the {len(d):,} measured fuel rates, an earlier year for {early:,} and a later year for {late:,}", section('Method'), 'measured rate years')
+        e25 = sum(my < int(r['year']) == 2025 for r in ROWS for _, my in rate_years(r))
+        need(out, f"the row's own year for {same:,} of the {len(d):,} measured fuel rates, an earlier year for {early:,} ({e25} of them rows for 2025) and a later year for {late:,}", section('Method'), 'measured rate years')
+        gap = DEFS[DEFS.index('**Measured rates from a later year.**'):]; gap = gap[:gap.index('\n- **')]
+        long = {'Bosnia Herzegovina': 'Bosnia and Herzegovina'}; want, have = {}, {}
+        for r in ROWS:
+            for f, my in rate_years(r):
+                if my > int(r['year']): want.setdefault(long.get(r['country'], r['country']), set()).add(f"{f} {r['year']} from {my}")
+        for c, cases in re.findall(r'([A-Z][A-Za-z ]+?) \(((?:(?:coal|gas|oil) \d{4} from \d{4}(?:, )?)+)\)', gap):
+            have.setdefault(c, set()).update(cases.split(', '))
+        if have != want:
+            out.append('DEFINITIONS.md list of rates from a later year differs from the data: ' + '; '.join(
+                f"{c}: listed {sorted(have.get(c, []))}, data {sorted(want.get(c, []))}" for c in sorted(set(have) | set(want)) if have.get(c) != want.get(c)))
+        need(out, f'The {late} are:', gap, 'DEFINITIONS.md count of rates from a later year')
+        if max(d) > 2 or min(d) < -2: out.append('a measured rate is more than two years from its row; DEFINITIONS.md says never')
         last = {}
         for r in ROWS:
             if r['measured_rate_years']: last[r['iso3']] = (r['country'], int(r['year']))
@@ -481,8 +504,19 @@ if not PKG:
         need(out, f"{['No', 'One', 'Two', 'Three', 'Four', 'Five'][len(gone)]} more have measured rates in earlier years only: {', '.join(txt[:-1])} and {txt[-1]}.", section('Method'), 'countries measured in earlier years only')
         note = re.search(r'^\*\*' + re.escape(VER) + r' \(.*$', section('Updates'), re.M)
         if note and VER == '1.4.3':
-            need(out, f'marks {len(nz)} country-years where the factor is under {NEAR_ZERO_KG} while net imports are above zero, and {len(hi)} where net imports are {IMPORT_WARN_PCT}% of demand or more', note.group(0), 'version note: warned rows')
+            need(out, f'marks {len(nz)} country-years where the factor is under {NEAR_ZERO_KG} while net imports are above zero, and {len(hi)} where net imports are {IMPORT_WARN_PCT}% of demand or more, and {len(miss)} that have no net import figure', note.group(0), 'version note: warned rows')
             need(out, f'{early + late:,} of the {len(d):,} come from another year than the row\'s, {late:,} of them a later one', note.group(0), 'version note: measured rate years')
+        return out
+
+    ACK = ("Reviewed by Be Green My Friend (BGMF), methodological reviewer and early implementation partner for this dataset. "
+           "BGMF's review led to the corrected grid-loss formula in version 1.4.1, the upstream part of grid losses in version 1.4.2, "
+           "and the import warnings and measured-rate years in version 1.4.3. The review represents a technical and methodological review "
+           "from an implementation perspective. It does not constitute certification or independent assurance of the dataset, and any "
+           "remaining errors are the responsibility of GreenCalculus.")
+    @check('acknowledgement: the wording BGMF approved on 24 December 2026, word for word')
+    def _():
+        out = []; need(out, ACK, section('Acknowledgement'), 'README acknowledgement')
+        need(out, 'Import warnings and measured-rate years added after review by Be Green My Friend (BGMF).', section('Updates'), 'version note credit')
         return out
 
     @check('version: build, validation, descriptor, citation file, README citation and version note all say the same')
